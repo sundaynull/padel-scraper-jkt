@@ -582,7 +582,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2079_4306_20:00,2079,I On Padel Cempaka Putih,4306,Court 1,2026-11-30,20:00 - 21:00,250000,Available
 2079_4306_21:00,2079,I On Padel Cempaka Putih,4306,Court 1,2026-11-30,21:00 - 22:00,250000,Available
 2079_4306_22:00,2079,I On Padel Cempaka Putih,4306,Court 1,2026-11-30,22:00 - 23:00,100000,Available
-2079_4306_23:00,2079,I On Padel Cempaka Putih,4306,Court 1,2026-11-30,23:00 - 00:00,100000,Available
 2079_5740_11:00,2079,I On Padel Cempaka Putih,5740,Court 2,2026-11-30,11:00 - 12:00,100000,Booked
 2079_5740_12:00,2079,I On Padel Cempaka Putih,5740,Court 2,2026-11-30,12:00 - 13:00,100000,Booked
 2079_5740_13:00,2079,I On Padel Cempaka Putih,5740,Court 2,2026-11-30,13:00 - 14:00,100000,Booked
@@ -595,7 +594,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2079_5740_20:00,2079,I On Padel Cempaka Putih,5740,Court 2,2026-11-30,20:00 - 21:00,250000,Available
 2079_5740_21:00,2079,I On Padel Cempaka Putih,5740,Court 2,2026-11-30,21:00 - 22:00,250000,Available
 2079_5740_22:00,2079,I On Padel Cempaka Putih,5740,Court 2,2026-11-30,22:00 - 23:00,100000,Available
-2079_5740_23:00,2079,I On Padel Cempaka Putih,5740,Court 2,2026-11-30,23:00 - 00:00,100000,Available
 2079_5741_11:00,2079,I On Padel Cempaka Putih,5741,Court 3,2026-11-30,11:00 - 12:00,100000,Booked
 2079_5741_12:00,2079,I On Padel Cempaka Putih,5741,Court 3,2026-11-30,12:00 - 13:00,100000,Booked
 2079_5741_13:00,2079,I On Padel Cempaka Putih,5741,Court 3,2026-11-30,13:00 - 14:00,100000,Available
@@ -608,7 +606,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2079_5741_20:00,2079,I On Padel Cempaka Putih,5741,Court 3,2026-11-30,20:00 - 21:00,250000,Available
 2079_5741_21:00,2079,I On Padel Cempaka Putih,5741,Court 3,2026-11-30,21:00 - 22:00,250000,Available
 2079_5741_22:00,2079,I On Padel Cempaka Putih,5741,Court 3,2026-11-30,22:00 - 23:00,100000,Available
-2079_5741_23:00,2079,I On Padel Cempaka Putih,5741,Court 3,2026-11-30,23:00 - 00:00,100000,Available
 3256_7813_11:00,3256,AbsoluteFit Padel,7813,Blue Court,2026-11-30,11:00 - 12:00,200000,Available
 3256_7813_12:00,3256,AbsoluteFit Padel,7813,Blue Court,2026-11-30,12:00 - 13:00,200000,Available
 3256_7813_13:00,3256,AbsoluteFit Padel,7813,Blue Court,2026-11-30,13:00 - 14:00,200000,Available
@@ -728,7 +725,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1401_2699_20:00,1401,Ocean Padel,2699,Lapangan Padel 1,2026-11-30,20:00 - 21:00,130000,Booked
 1401_2699_21:00,1401,Ocean Padel,2699,Lapangan Padel 1,2026-11-30,21:00 - 22:00,130000,Booked
 1401_2699_22:00,1401,Ocean Padel,2699,Lapangan Padel 1,2026-11-30,22:00 - 23:00,130000,Available
-1401_2699_23:00,1401,Ocean Padel,2699,Lapangan Padel 1,2026-11-30,23:00 - 00:00,130000,Available
 2059_12800_11:00,2059,Athletiqs Airdome,12800,MAHJONG (MANUAL),2026-11-30,11:00 - 12:00,150000,Available
 2059_12800_12:00,2059,Athletiqs Airdome,12800,MAHJONG (MANUAL),2026-11-30,12:00 - 13:00,150000,Available
 2059_12800_13:00,2059,Athletiqs Airdome,12800,MAHJONG (MANUAL),2026-11-30,13:00 - 14:00,150000,Available
@@ -928,9 +924,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1467_2920_21:00,1467,Nine Padel Monas,2920,Court 1 (Green),2026-11-30,21:00 - 21:30,220000,Available
 1467_2920_21:30,1467,Nine Padel Monas,2920,Court 1 (Green),2026-11-30,21:30 - 22:00,220000,Available
 1467_2920_22:00,1467,Nine Padel Monas,2920,Court 1 (Green),2026-11-30,22:00 - 22:30,192500,Available
-1467_2920_22:30,1467,Nine Padel Monas,2920,Court 1 (Green),2026-11-30,22:30 - 23:00,192500,Available
-1467_2920_23:00,1467,Nine Padel Monas,2920,Court 1 (Green),2026-11-30,23:00 - 23:30,192500,Available
-1467_2920_23:30,1467,Nine Padel Monas,2920,Court 1 (Green),2026-11-30,23:30 - 00:00,192500,Available
 1467_8945_11:00,1467,Nine Padel Monas,8945,Court 2 (Green),2026-11-30,11:00 - 11:30,192500,Available
 1467_8945_11:30,1467,Nine Padel Monas,8945,Court 2 (Green),2026-11-30,11:30 - 12:00,192500,Available
 1467_8945_12:00,1467,Nine Padel Monas,8945,Court 2 (Green),2026-11-30,12:00 - 12:30,192500,Available
@@ -954,9 +947,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1467_8945_21:00,1467,Nine Padel Monas,8945,Court 2 (Green),2026-11-30,21:00 - 21:30,220000,Available
 1467_8945_21:30,1467,Nine Padel Monas,8945,Court 2 (Green),2026-11-30,21:30 - 22:00,220000,Available
 1467_8945_22:00,1467,Nine Padel Monas,8945,Court 2 (Green),2026-11-30,22:00 - 22:30,192500,Available
-1467_8945_22:30,1467,Nine Padel Monas,8945,Court 2 (Green),2026-11-30,22:30 - 23:00,192500,Available
-1467_8945_23:00,1467,Nine Padel Monas,8945,Court 2 (Green),2026-11-30,23:00 - 23:30,192500,Available
-1467_8945_23:30,1467,Nine Padel Monas,8945,Court 2 (Green),2026-11-30,23:30 - 00:00,192500,Available
 1467_8946_11:00,1467,Nine Padel Monas,8946,Court 3 (Green),2026-11-30,11:00 - 11:30,192500,Available
 1467_8946_11:30,1467,Nine Padel Monas,8946,Court 3 (Green),2026-11-30,11:30 - 12:00,192500,Available
 1467_8946_12:00,1467,Nine Padel Monas,8946,Court 3 (Green),2026-11-30,12:00 - 12:30,192500,Available
@@ -980,9 +970,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1467_8946_21:00,1467,Nine Padel Monas,8946,Court 3 (Green),2026-11-30,21:00 - 21:30,220000,Available
 1467_8946_21:30,1467,Nine Padel Monas,8946,Court 3 (Green),2026-11-30,21:30 - 22:00,220000,Available
 1467_8946_22:00,1467,Nine Padel Monas,8946,Court 3 (Green),2026-11-30,22:00 - 22:30,192500,Available
-1467_8946_22:30,1467,Nine Padel Monas,8946,Court 3 (Green),2026-11-30,22:30 - 23:00,192500,Available
-1467_8946_23:00,1467,Nine Padel Monas,8946,Court 3 (Green),2026-11-30,23:00 - 23:30,192500,Available
-1467_8946_23:30,1467,Nine Padel Monas,8946,Court 3 (Green),2026-11-30,23:30 - 00:00,192500,Available
 1467_8947_11:00,1467,Nine Padel Monas,8947,Court 4 (Green),2026-11-30,11:00 - 11:30,192500,Available
 1467_8947_11:30,1467,Nine Padel Monas,8947,Court 4 (Green),2026-11-30,11:30 - 12:00,192500,Available
 1467_8947_12:00,1467,Nine Padel Monas,8947,Court 4 (Green),2026-11-30,12:00 - 12:30,192500,Available
@@ -1006,9 +993,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1467_8947_21:00,1467,Nine Padel Monas,8947,Court 4 (Green),2026-11-30,21:00 - 21:30,220000,Available
 1467_8947_21:30,1467,Nine Padel Monas,8947,Court 4 (Green),2026-11-30,21:30 - 22:00,220000,Available
 1467_8947_22:00,1467,Nine Padel Monas,8947,Court 4 (Green),2026-11-30,22:00 - 22:30,192500,Available
-1467_8947_22:30,1467,Nine Padel Monas,8947,Court 4 (Green),2026-11-30,22:30 - 23:00,192500,Available
-1467_8947_23:00,1467,Nine Padel Monas,8947,Court 4 (Green),2026-11-30,23:00 - 23:30,192500,Available
-1467_8947_23:30,1467,Nine Padel Monas,8947,Court 4 (Green),2026-11-30,23:30 - 00:00,192500,Available
 1467_8949_11:00,1467,Nine Padel Monas,8949,Court 5 (Black),2026-11-30,11:00 - 11:30,192500,Available
 1467_8949_11:30,1467,Nine Padel Monas,8949,Court 5 (Black),2026-11-30,11:30 - 12:00,192500,Available
 1467_8949_12:00,1467,Nine Padel Monas,8949,Court 5 (Black),2026-11-30,12:00 - 12:30,192500,Available
@@ -1032,9 +1016,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1467_8949_21:00,1467,Nine Padel Monas,8949,Court 5 (Black),2026-11-30,21:00 - 21:30,220000,Available
 1467_8949_21:30,1467,Nine Padel Monas,8949,Court 5 (Black),2026-11-30,21:30 - 22:00,220000,Available
 1467_8949_22:00,1467,Nine Padel Monas,8949,Court 5 (Black),2026-11-30,22:00 - 22:30,192500,Available
-1467_8949_22:30,1467,Nine Padel Monas,8949,Court 5 (Black),2026-11-30,22:30 - 23:00,192500,Available
-1467_8949_23:00,1467,Nine Padel Monas,8949,Court 5 (Black),2026-11-30,23:00 - 23:30,192500,Available
-1467_8949_23:30,1467,Nine Padel Monas,8949,Court 5 (Black),2026-11-30,23:30 - 00:00,192500,Available
 1467_8950_11:00,1467,Nine Padel Monas,8950,Court 6 (Blue),2026-11-30,11:00 - 11:30,192500,Booked
 1467_8950_11:30,1467,Nine Padel Monas,8950,Court 6 (Blue),2026-11-30,11:30 - 12:00,192500,Booked
 1467_8950_12:00,1467,Nine Padel Monas,8950,Court 6 (Blue),2026-11-30,12:00 - 12:30,192500,Available
@@ -1058,9 +1039,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1467_8950_21:00,1467,Nine Padel Monas,8950,Court 6 (Blue),2026-11-30,21:00 - 21:30,220000,Available
 1467_8950_21:30,1467,Nine Padel Monas,8950,Court 6 (Blue),2026-11-30,21:30 - 22:00,220000,Available
 1467_8950_22:00,1467,Nine Padel Monas,8950,Court 6 (Blue),2026-11-30,22:00 - 22:30,192500,Available
-1467_8950_22:30,1467,Nine Padel Monas,8950,Court 6 (Blue),2026-11-30,22:30 - 23:00,192500,Available
-1467_8950_23:00,1467,Nine Padel Monas,8950,Court 6 (Blue),2026-11-30,23:00 - 23:30,192500,Available
-1467_8950_23:30,1467,Nine Padel Monas,8950,Court 6 (Blue),2026-11-30,23:30 - 00:00,192500,Available
 1467_8951_11:00,1467,Nine Padel Monas,8951,Court 7 (Blue),2026-11-30,11:00 - 11:30,192500,Booked
 1467_8951_11:30,1467,Nine Padel Monas,8951,Court 7 (Blue),2026-11-30,11:30 - 12:00,192500,Booked
 1467_8951_12:00,1467,Nine Padel Monas,8951,Court 7 (Blue),2026-11-30,12:00 - 12:30,192500,Available
@@ -1084,9 +1062,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1467_8951_21:00,1467,Nine Padel Monas,8951,Court 7 (Blue),2026-11-30,21:00 - 21:30,220000,Available
 1467_8951_21:30,1467,Nine Padel Monas,8951,Court 7 (Blue),2026-11-30,21:30 - 22:00,220000,Available
 1467_8951_22:00,1467,Nine Padel Monas,8951,Court 7 (Blue),2026-11-30,22:00 - 22:30,192500,Available
-1467_8951_22:30,1467,Nine Padel Monas,8951,Court 7 (Blue),2026-11-30,22:30 - 23:00,192500,Available
-1467_8951_23:00,1467,Nine Padel Monas,8951,Court 7 (Blue),2026-11-30,23:00 - 23:30,192500,Available
-1467_8951_23:30,1467,Nine Padel Monas,8951,Court 7 (Blue),2026-11-30,23:30 - 00:00,192500,Available
 1467_8952_11:00,1467,Nine Padel Monas,8952,Court 8 (Blue),2026-11-30,11:00 - 11:30,192500,Available
 1467_8952_11:30,1467,Nine Padel Monas,8952,Court 8 (Blue),2026-11-30,11:30 - 12:00,192500,Available
 1467_8952_12:00,1467,Nine Padel Monas,8952,Court 8 (Blue),2026-11-30,12:00 - 12:30,192500,Available
@@ -1110,9 +1085,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1467_8952_21:00,1467,Nine Padel Monas,8952,Court 8 (Blue),2026-11-30,21:00 - 21:30,220000,Available
 1467_8952_21:30,1467,Nine Padel Monas,8952,Court 8 (Blue),2026-11-30,21:30 - 22:00,220000,Available
 1467_8952_22:00,1467,Nine Padel Monas,8952,Court 8 (Blue),2026-11-30,22:00 - 22:30,192500,Available
-1467_8952_22:30,1467,Nine Padel Monas,8952,Court 8 (Blue),2026-11-30,22:30 - 23:00,192500,Available
-1467_8952_23:00,1467,Nine Padel Monas,8952,Court 8 (Blue),2026-11-30,23:00 - 23:30,192500,Available
-1467_8952_23:30,1467,Nine Padel Monas,8952,Court 8 (Blue),2026-11-30,23:30 - 00:00,192500,Available
 1467_8953_11:00,1467,Nine Padel Monas,8953,Court 9 (Blue),2026-11-30,11:00 - 11:30,192500,Available
 1467_8953_11:30,1467,Nine Padel Monas,8953,Court 9 (Blue),2026-11-30,11:30 - 12:00,192500,Available
 1467_8953_12:00,1467,Nine Padel Monas,8953,Court 9 (Blue),2026-11-30,12:00 - 12:30,192500,Available
@@ -1136,9 +1108,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1467_8953_21:00,1467,Nine Padel Monas,8953,Court 9 (Blue),2026-11-30,21:00 - 21:30,220000,Available
 1467_8953_21:30,1467,Nine Padel Monas,8953,Court 9 (Blue),2026-11-30,21:30 - 22:00,220000,Available
 1467_8953_22:00,1467,Nine Padel Monas,8953,Court 9 (Blue),2026-11-30,22:00 - 22:30,192500,Available
-1467_8953_22:30,1467,Nine Padel Monas,8953,Court 9 (Blue),2026-11-30,22:30 - 23:00,192500,Available
-1467_8953_23:00,1467,Nine Padel Monas,8953,Court 9 (Blue),2026-11-30,23:00 - 23:30,192500,Available
-1467_8953_23:30,1467,Nine Padel Monas,8953,Court 9 (Blue),2026-11-30,23:30 - 00:00,192500,Available
 1733_3491_11:00,1733,ZSC Padel,3491,Court Z ( Purple ),2026-11-30,11:00 - 12:00,100000,Available
 1733_3491_12:00,1733,ZSC Padel,3491,Court Z ( Purple ),2026-11-30,12:00 - 13:00,100000,Available
 1733_3491_13:00,1733,ZSC Padel,3491,Court Z ( Purple ),2026-11-30,13:00 - 14:00,100000,Available
@@ -1151,7 +1120,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1733_3491_20:00,1733,ZSC Padel,3491,Court Z ( Purple ),2026-11-30,20:00 - 21:00,200000,Available
 1733_3491_21:00,1733,ZSC Padel,3491,Court Z ( Purple ),2026-11-30,21:00 - 22:00,150000,Available
 1733_3491_22:00,1733,ZSC Padel,3491,Court Z ( Purple ),2026-11-30,22:00 - 23:00,150000,Available
-1733_3491_23:00,1733,ZSC Padel,3491,Court Z ( Purple ),2026-11-30,23:00 - 00:00,150000,Available
 1733_3811_11:00,1733,ZSC Padel,3811,Court C ( Blue ),2026-11-30,11:00 - 12:00,100000,Available
 1733_3811_12:00,1733,ZSC Padel,3811,Court C ( Blue ),2026-11-30,12:00 - 13:00,100000,Available
 1733_3811_13:00,1733,ZSC Padel,3811,Court C ( Blue ),2026-11-30,13:00 - 14:00,100000,Available
@@ -1164,7 +1132,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1733_3811_20:00,1733,ZSC Padel,3811,Court C ( Blue ),2026-11-30,20:00 - 21:00,200000,Booked
 1733_3811_21:00,1733,ZSC Padel,3811,Court C ( Blue ),2026-11-30,21:00 - 22:00,150000,Available
 1733_3811_22:00,1733,ZSC Padel,3811,Court C ( Blue ),2026-11-30,22:00 - 23:00,150000,Available
-1733_3811_23:00,1733,ZSC Padel,3811,Court C ( Blue ),2026-11-30,23:00 - 00:00,150000,Available
 2389_5026_11:00,2389,Sweat and Social Padel (Arcici Sport Center),5026,BLIBLI COURT (Purple Court 1),2026-11-30,11:00 - 12:00,225000,Available
 2389_5026_12:00,2389,Sweat and Social Padel (Arcici Sport Center),5026,BLIBLI COURT (Purple Court 1),2026-11-30,12:00 - 13:00,180000,Available
 2389_5026_13:00,2389,Sweat and Social Padel (Arcici Sport Center),5026,BLIBLI COURT (Purple Court 1),2026-11-30,13:00 - 14:00,180000,Available
@@ -1177,7 +1144,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2389_5026_20:00,2389,Sweat and Social Padel (Arcici Sport Center),5026,BLIBLI COURT (Purple Court 1),2026-11-30,20:00 - 21:00,250000,Available
 2389_5026_21:00,2389,Sweat and Social Padel (Arcici Sport Center),5026,BLIBLI COURT (Purple Court 1),2026-11-30,21:00 - 22:00,250000,Available
 2389_5026_22:00,2389,Sweat and Social Padel (Arcici Sport Center),5026,BLIBLI COURT (Purple Court 1),2026-11-30,22:00 - 23:00,225000,Available
-2389_5026_23:00,2389,Sweat and Social Padel (Arcici Sport Center),5026,BLIBLI COURT (Purple Court 1),2026-11-30,23:00 - 00:00,225000,Available
 2389_5042_11:00,2389,Sweat and Social Padel (Arcici Sport Center),5042,Court 2 (blue),2026-11-30,11:00 - 12:00,225000,Available
 2389_5042_12:00,2389,Sweat and Social Padel (Arcici Sport Center),5042,Court 2 (blue),2026-11-30,12:00 - 13:00,180000,Available
 2389_5042_13:00,2389,Sweat and Social Padel (Arcici Sport Center),5042,Court 2 (blue),2026-11-30,13:00 - 14:00,180000,Available
@@ -1190,7 +1156,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2389_5042_20:00,2389,Sweat and Social Padel (Arcici Sport Center),5042,Court 2 (blue),2026-11-30,20:00 - 21:00,250000,Available
 2389_5042_21:00,2389,Sweat and Social Padel (Arcici Sport Center),5042,Court 2 (blue),2026-11-30,21:00 - 22:00,250000,Available
 2389_5042_22:00,2389,Sweat and Social Padel (Arcici Sport Center),5042,Court 2 (blue),2026-11-30,22:00 - 23:00,225000,Available
-2389_5042_23:00,2389,Sweat and Social Padel (Arcici Sport Center),5042,Court 2 (blue),2026-11-30,23:00 - 00:00,225000,Available
 2389_5043_11:00,2389,Sweat and Social Padel (Arcici Sport Center),5043,Court 3 (purple),2026-11-30,11:00 - 12:00,225000,Available
 2389_5043_12:00,2389,Sweat and Social Padel (Arcici Sport Center),5043,Court 3 (purple),2026-11-30,12:00 - 13:00,180000,Available
 2389_5043_13:00,2389,Sweat and Social Padel (Arcici Sport Center),5043,Court 3 (purple),2026-11-30,13:00 - 14:00,180000,Available
@@ -1203,7 +1168,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2389_5043_20:00,2389,Sweat and Social Padel (Arcici Sport Center),5043,Court 3 (purple),2026-11-30,20:00 - 21:00,250000,Available
 2389_5043_21:00,2389,Sweat and Social Padel (Arcici Sport Center),5043,Court 3 (purple),2026-11-30,21:00 - 22:00,250000,Available
 2389_5043_22:00,2389,Sweat and Social Padel (Arcici Sport Center),5043,Court 3 (purple),2026-11-30,22:00 - 23:00,225000,Available
-2389_5043_23:00,2389,Sweat and Social Padel (Arcici Sport Center),5043,Court 3 (purple),2026-11-30,23:00 - 00:00,225000,Available
 2389_5044_11:00,2389,Sweat and Social Padel (Arcici Sport Center),5044,Court 4 (blue),2026-11-30,11:00 - 12:00,225000,Available
 2389_5044_12:00,2389,Sweat and Social Padel (Arcici Sport Center),5044,Court 4 (blue),2026-11-30,12:00 - 13:00,180000,Available
 2389_5044_13:00,2389,Sweat and Social Padel (Arcici Sport Center),5044,Court 4 (blue),2026-11-30,13:00 - 14:00,180000,Available
@@ -1216,7 +1180,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2389_5044_20:00,2389,Sweat and Social Padel (Arcici Sport Center),5044,Court 4 (blue),2026-11-30,20:00 - 21:00,250000,Available
 2389_5044_21:00,2389,Sweat and Social Padel (Arcici Sport Center),5044,Court 4 (blue),2026-11-30,21:00 - 22:00,250000,Available
 2389_5044_22:00,2389,Sweat and Social Padel (Arcici Sport Center),5044,Court 4 (blue),2026-11-30,22:00 - 23:00,225000,Available
-2389_5044_23:00,2389,Sweat and Social Padel (Arcici Sport Center),5044,Court 4 (blue),2026-11-30,23:00 - 00:00,225000,Available
 3077_7192_11:00,3077,Padelyuk,7192,Bandeja Court,2026-11-30,11:00 - 12:00,150000,Available
 3077_7192_12:00,3077,Padelyuk,7192,Bandeja Court,2026-11-30,12:00 - 13:00,150000,Available
 3077_7192_13:00,3077,Padelyuk,7192,Bandeja Court,2026-11-30,13:00 - 14:00,150000,Available
@@ -1265,7 +1228,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2619_5734_20:00,2619,Bara Padel Court,5734,Court 1,2026-11-30,20:00 - 21:00,249000,Available
 2619_5734_21:00,2619,Bara Padel Court,5734,Court 1,2026-11-30,21:00 - 22:00,249000,Available
 2619_5734_22:00,2619,Bara Padel Court,5734,Court 1,2026-11-30,22:00 - 23:00,99000,Available
-2619_5734_23:00,2619,Bara Padel Court,5734,Court 1,2026-11-30,23:00 - 00:00,99000,Available
 2619_7790_11:00,2619,Bara Padel Court,7790,Court 2,2026-11-30,11:00 - 12:00,149000,Available
 2619_7790_12:00,2619,Bara Padel Court,7790,Court 2,2026-11-30,12:00 - 13:00,149000,Available
 2619_7790_13:00,2619,Bara Padel Court,7790,Court 2,2026-11-30,13:00 - 14:00,149000,Available
@@ -1278,7 +1240,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2619_7790_20:00,2619,Bara Padel Court,7790,Court 2,2026-11-30,20:00 - 21:00,290000,Available
 2619_7790_21:00,2619,Bara Padel Court,7790,Court 2,2026-11-30,21:00 - 22:00,290000,Available
 2619_7790_22:00,2619,Bara Padel Court,7790,Court 2,2026-11-30,22:00 - 23:00,99000,Available
-2619_7790_23:00,2619,Bara Padel Court,7790,Court 2,2026-11-30,23:00 - 00:00,99000,Available
 3155_7438_11:00,3155,KOTA COURTS by PADELGRID Mangga Besar,7438,KC 1,2026-11-30,11:00 - 12:00,120000,Available
 3155_7438_12:00,3155,KOTA COURTS by PADELGRID Mangga Besar,7438,KC 1,2026-11-30,12:00 - 13:00,120000,Available
 3155_7438_13:00,3155,KOTA COURTS by PADELGRID Mangga Besar,7438,KC 1,2026-11-30,13:00 - 14:00,120000,Available
@@ -1291,7 +1252,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3155_7438_20:00,3155,KOTA COURTS by PADELGRID Mangga Besar,7438,KC 1,2026-11-30,20:00 - 21:00,285000,Booked
 3155_7438_21:00,3155,KOTA COURTS by PADELGRID Mangga Besar,7438,KC 1,2026-11-30,21:00 - 22:00,285000,Booked
 3155_7438_22:00,3155,KOTA COURTS by PADELGRID Mangga Besar,7438,KC 1,2026-11-30,22:00 - 23:00,150000,Available
-3155_7438_23:00,3155,KOTA COURTS by PADELGRID Mangga Besar,7438,KC 1,2026-11-30,23:00 - 00:00,150000,Available
 3155_8605_11:00,3155,KOTA COURTS by PADELGRID Mangga Besar,8605,KC 2,2026-11-30,11:00 - 12:00,120000,Available
 3155_8605_12:00,3155,KOTA COURTS by PADELGRID Mangga Besar,8605,KC 2,2026-11-30,12:00 - 13:00,120000,Available
 3155_8605_13:00,3155,KOTA COURTS by PADELGRID Mangga Besar,8605,KC 2,2026-11-30,13:00 - 14:00,120000,Available
@@ -1304,7 +1264,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3155_8605_20:00,3155,KOTA COURTS by PADELGRID Mangga Besar,8605,KC 2,2026-11-30,20:00 - 21:00,285000,Booked
 3155_8605_21:00,3155,KOTA COURTS by PADELGRID Mangga Besar,8605,KC 2,2026-11-30,21:00 - 22:00,285000,Booked
 3155_8605_22:00,3155,KOTA COURTS by PADELGRID Mangga Besar,8605,KC 2,2026-11-30,22:00 - 23:00,150000,Available
-3155_8605_23:00,3155,KOTA COURTS by PADELGRID Mangga Besar,8605,KC 2,2026-11-30,23:00 - 00:00,150000,Available
 3155_8606_11:00,3155,KOTA COURTS by PADELGRID Mangga Besar,8606,KC 3,2026-11-30,11:00 - 12:00,120000,Available
 3155_8606_12:00,3155,KOTA COURTS by PADELGRID Mangga Besar,8606,KC 3,2026-11-30,12:00 - 13:00,120000,Available
 3155_8606_13:00,3155,KOTA COURTS by PADELGRID Mangga Besar,8606,KC 3,2026-11-30,13:00 - 14:00,120000,Available
@@ -1317,7 +1276,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3155_8606_20:00,3155,KOTA COURTS by PADELGRID Mangga Besar,8606,KC 3,2026-11-30,20:00 - 21:00,285000,Booked
 3155_8606_21:00,3155,KOTA COURTS by PADELGRID Mangga Besar,8606,KC 3,2026-11-30,21:00 - 22:00,285000,Booked
 3155_8606_22:00,3155,KOTA COURTS by PADELGRID Mangga Besar,8606,KC 3,2026-11-30,22:00 - 23:00,150000,Available
-3155_8606_23:00,3155,KOTA COURTS by PADELGRID Mangga Besar,8606,KC 3,2026-11-30,23:00 - 00:00,150000,Available
 3485_8583_11:00,3485,BBS PADEL,8583,Court 1,2026-11-30,11:00 - 12:00,75000,Available
 3485_8583_12:00,3485,BBS PADEL,8583,Court 1,2026-11-30,12:00 - 13:00,75000,Available
 3485_8583_13:00,3485,BBS PADEL,8583,Court 1,2026-11-30,13:00 - 14:00,75000,Available
@@ -1485,3 +1443,45 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 4643_12053_20:00,4643,JW COURT PADEL,12053,Court 4 - Black,2026-11-30,20:00 - 21:00,499000,Available
 4643_12053_21:00,4643,JW COURT PADEL,12053,Court 4 - Black,2026-11-30,21:00 - 22:00,499000,Available
 4643_12053_22:00,4643,JW COURT PADEL,12053,Court 4 - Black,2026-11-30,22:00 - 23:00,399000,Available
+2079_4306_23:00,2079,I On Padel Cempaka Putih,4306,Court 1,2026-11-30,23:00 - 00:00,100000,Available
+2079_5740_23:00,2079,I On Padel Cempaka Putih,5740,Court 2,2026-11-30,23:00 - 00:00,100000,Available
+2079_5741_23:00,2079,I On Padel Cempaka Putih,5741,Court 3,2026-11-30,23:00 - 00:00,100000,Available
+1401_2699_23:00,1401,Ocean Padel,2699,Lapangan Padel 1,2026-11-30,23:00 - 00:00,130000,Available
+1467_2920_22:30,1467,Nine Padel Monas,2920,Court 1 (Green),2026-11-30,22:30 - 23:00,192500,Available
+1467_2920_23:00,1467,Nine Padel Monas,2920,Court 1 (Green),2026-11-30,23:00 - 23:30,192500,Available
+1467_2920_23:30,1467,Nine Padel Monas,2920,Court 1 (Green),2026-11-30,23:30 - 00:00,192500,Available
+1467_8945_22:30,1467,Nine Padel Monas,8945,Court 2 (Green),2026-11-30,22:30 - 23:00,192500,Available
+1467_8945_23:00,1467,Nine Padel Monas,8945,Court 2 (Green),2026-11-30,23:00 - 23:30,192500,Available
+1467_8945_23:30,1467,Nine Padel Monas,8945,Court 2 (Green),2026-11-30,23:30 - 00:00,192500,Available
+1467_8946_22:30,1467,Nine Padel Monas,8946,Court 3 (Green),2026-11-30,22:30 - 23:00,192500,Available
+1467_8946_23:00,1467,Nine Padel Monas,8946,Court 3 (Green),2026-11-30,23:00 - 23:30,192500,Available
+1467_8946_23:30,1467,Nine Padel Monas,8946,Court 3 (Green),2026-11-30,23:30 - 00:00,192500,Available
+1467_8947_22:30,1467,Nine Padel Monas,8947,Court 4 (Green),2026-11-30,22:30 - 23:00,192500,Available
+1467_8947_23:00,1467,Nine Padel Monas,8947,Court 4 (Green),2026-11-30,23:00 - 23:30,192500,Available
+1467_8947_23:30,1467,Nine Padel Monas,8947,Court 4 (Green),2026-11-30,23:30 - 00:00,192500,Available
+1467_8949_22:30,1467,Nine Padel Monas,8949,Court 5 (Black),2026-11-30,22:30 - 23:00,192500,Available
+1467_8949_23:00,1467,Nine Padel Monas,8949,Court 5 (Black),2026-11-30,23:00 - 23:30,192500,Available
+1467_8949_23:30,1467,Nine Padel Monas,8949,Court 5 (Black),2026-11-30,23:30 - 00:00,192500,Available
+1467_8950_22:30,1467,Nine Padel Monas,8950,Court 6 (Blue),2026-11-30,22:30 - 23:00,192500,Available
+1467_8950_23:00,1467,Nine Padel Monas,8950,Court 6 (Blue),2026-11-30,23:00 - 23:30,192500,Available
+1467_8950_23:30,1467,Nine Padel Monas,8950,Court 6 (Blue),2026-11-30,23:30 - 00:00,192500,Available
+1467_8951_22:30,1467,Nine Padel Monas,8951,Court 7 (Blue),2026-11-30,22:30 - 23:00,192500,Available
+1467_8951_23:00,1467,Nine Padel Monas,8951,Court 7 (Blue),2026-11-30,23:00 - 23:30,192500,Available
+1467_8951_23:30,1467,Nine Padel Monas,8951,Court 7 (Blue),2026-11-30,23:30 - 00:00,192500,Available
+1467_8952_22:30,1467,Nine Padel Monas,8952,Court 8 (Blue),2026-11-30,22:30 - 23:00,192500,Available
+1467_8952_23:00,1467,Nine Padel Monas,8952,Court 8 (Blue),2026-11-30,23:00 - 23:30,192500,Available
+1467_8952_23:30,1467,Nine Padel Monas,8952,Court 8 (Blue),2026-11-30,23:30 - 00:00,192500,Available
+1467_8953_22:30,1467,Nine Padel Monas,8953,Court 9 (Blue),2026-11-30,22:30 - 23:00,192500,Available
+1467_8953_23:00,1467,Nine Padel Monas,8953,Court 9 (Blue),2026-11-30,23:00 - 23:30,192500,Available
+1467_8953_23:30,1467,Nine Padel Monas,8953,Court 9 (Blue),2026-11-30,23:30 - 00:00,192500,Available
+1733_3491_23:00,1733,ZSC Padel,3491,Court Z ( Purple ),2026-11-30,23:00 - 00:00,150000,Available
+1733_3811_23:00,1733,ZSC Padel,3811,Court C ( Blue ),2026-11-30,23:00 - 00:00,150000,Available
+2389_5026_23:00,2389,Sweat and Social Padel (Arcici Sport Center),5026,BLIBLI COURT (Purple Court 1),2026-11-30,23:00 - 00:00,225000,Available
+2389_5042_23:00,2389,Sweat and Social Padel (Arcici Sport Center),5042,Court 2 (blue),2026-11-30,23:00 - 00:00,225000,Available
+2389_5043_23:00,2389,Sweat and Social Padel (Arcici Sport Center),5043,Court 3 (purple),2026-11-30,23:00 - 00:00,225000,Available
+2389_5044_23:00,2389,Sweat and Social Padel (Arcici Sport Center),5044,Court 4 (blue),2026-11-30,23:00 - 00:00,225000,Available
+2619_5734_23:00,2619,Bara Padel Court,5734,Court 1,2026-11-30,23:00 - 00:00,99000,Available
+2619_7790_23:00,2619,Bara Padel Court,7790,Court 2,2026-11-30,23:00 - 00:00,99000,Available
+3155_7438_23:00,3155,KOTA COURTS by PADELGRID Mangga Besar,7438,KC 1,2026-11-30,23:00 - 00:00,150000,Available
+3155_8605_23:00,3155,KOTA COURTS by PADELGRID Mangga Besar,8605,KC 2,2026-11-30,23:00 - 00:00,150000,Available
+3155_8606_23:00,3155,KOTA COURTS by PADELGRID Mangga Besar,8606,KC 3,2026-11-30,23:00 - 00:00,150000,Available

@@ -2230,7 +2230,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3064_7631_19:00,3064,Country Club | Padel & Lounge,7631,Court 1,2026-11-30,19:00 - 20:00,188000,Booked
 3064_7631_20:00,3064,Country Club | Padel & Lounge,7631,Court 1,2026-11-30,20:00 - 21:00,188000,Available
 3064_7631_21:00,3064,Country Club | Padel & Lounge,7631,Court 1,2026-11-30,21:00 - 22:00,188000,Available
-3064_7631_22:00,3064,Country Club | Padel & Lounge,7631,Court 1,2026-11-30,22:00 - 23:00,188000,Available
 3064_7706_11:00,3064,Country Club | Padel & Lounge,7706,Court 2,2026-11-30,11:00 - 12:00,99000,Available
 3064_7706_12:00,3064,Country Club | Padel & Lounge,7706,Court 2,2026-11-30,12:00 - 13:00,99000,Available
 3064_7706_13:00,3064,Country Club | Padel & Lounge,7706,Court 2,2026-11-30,13:00 - 14:00,99000,Available
@@ -2242,7 +2241,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3064_7706_19:00,3064,Country Club | Padel & Lounge,7706,Court 2,2026-11-30,19:00 - 20:00,188000,Booked
 3064_7706_20:00,3064,Country Club | Padel & Lounge,7706,Court 2,2026-11-30,20:00 - 21:00,188000,Available
 3064_7706_21:00,3064,Country Club | Padel & Lounge,7706,Court 2,2026-11-30,21:00 - 22:00,188000,Available
-3064_7706_22:00,3064,Country Club | Padel & Lounge,7706,Court 2,2026-11-30,22:00 - 23:00,188000,Available
 2958_6927_11:00,2958,Go 2 Padel,6927,Court 1 (Blue),2026-11-30,11:00 - 12:00,50000,Booked
 2958_6927_12:00,2958,Go 2 Padel,6927,Court 1 (Blue),2026-11-30,12:00 - 13:00,50000,Available
 2958_6927_13:00,2958,Go 2 Padel,6927,Court 1 (Blue),2026-11-30,13:00 - 14:00,50000,Available
@@ -2254,7 +2252,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2958_6927_19:00,2958,Go 2 Padel,6927,Court 1 (Blue),2026-11-30,19:00 - 20:00,100000,Booked
 2958_6927_20:00,2958,Go 2 Padel,6927,Court 1 (Blue),2026-11-30,20:00 - 21:00,100000,Booked
 2958_6927_21:00,2958,Go 2 Padel,6927,Court 1 (Blue),2026-11-30,21:00 - 22:00,100000,Booked
-2958_6927_22:00,2958,Go 2 Padel,6927,Court 1 (Blue),2026-11-30,22:00 - 23:00,100000,Available
 2958_7798_11:00,2958,Go 2 Padel,7798,Court 2 (Pink),2026-11-30,11:00 - 12:00,50000,Booked
 2958_7798_12:00,2958,Go 2 Padel,7798,Court 2 (Pink),2026-11-30,12:00 - 13:00,50000,Available
 2958_7798_13:00,2958,Go 2 Padel,7798,Court 2 (Pink),2026-11-30,13:00 - 14:00,50000,Available
@@ -2266,7 +2263,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2958_7798_19:00,2958,Go 2 Padel,7798,Court 2 (Pink),2026-11-30,19:00 - 20:00,100000,Booked
 2958_7798_20:00,2958,Go 2 Padel,7798,Court 2 (Pink),2026-11-30,20:00 - 21:00,100000,Booked
 2958_7798_21:00,2958,Go 2 Padel,7798,Court 2 (Pink),2026-11-30,21:00 - 22:00,100000,Booked
-2958_7798_22:00,2958,Go 2 Padel,7798,Court 2 (Pink),2026-11-30,22:00 - 23:00,100000,Available
 3358_8176_11:00,3358,Kaia Padel Reserve,8176,Court A (Green),2026-11-30,11:00 - 12:00,99000,Available
 3358_8176_12:00,3358,Kaia Padel Reserve,8176,Court A (Green),2026-11-30,12:00 - 13:00,99000,Available
 3358_8176_13:00,3358,Kaia Padel Reserve,8176,Court A (Green),2026-11-30,13:00 - 14:00,99000,Available
@@ -2278,8 +2274,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3358_8176_19:00,3358,Kaia Padel Reserve,8176,Court A (Green),2026-11-30,19:00 - 20:00,199000,Booked
 3358_8176_20:00,3358,Kaia Padel Reserve,8176,Court A (Green),2026-11-30,20:00 - 21:00,199000,Booked
 3358_8176_21:00,3358,Kaia Padel Reserve,8176,Court A (Green),2026-11-30,21:00 - 22:00,199000,Available
-3358_8176_22:00,3358,Kaia Padel Reserve,8176,Court A (Green),2026-11-30,22:00 - 23:00,99000,Available
-3358_8176_23:00,3358,Kaia Padel Reserve,8176,Court A (Green),2026-11-30,23:00 - 00:00,99000,Available
 3358_8193_11:00,3358,Kaia Padel Reserve,8193,Court B (Terracotta),2026-11-30,11:00 - 12:00,99000,Available
 3358_8193_12:00,3358,Kaia Padel Reserve,8193,Court B (Terracotta),2026-11-30,12:00 - 13:00,99000,Available
 3358_8193_13:00,3358,Kaia Padel Reserve,8193,Court B (Terracotta),2026-11-30,13:00 - 14:00,99000,Available
@@ -2291,8 +2285,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3358_8193_19:00,3358,Kaia Padel Reserve,8193,Court B (Terracotta),2026-11-30,19:00 - 20:00,199000,Booked
 3358_8193_20:00,3358,Kaia Padel Reserve,8193,Court B (Terracotta),2026-11-30,20:00 - 21:00,199000,Booked
 3358_8193_21:00,3358,Kaia Padel Reserve,8193,Court B (Terracotta),2026-11-30,21:00 - 22:00,199000,Available
-3358_8193_22:00,3358,Kaia Padel Reserve,8193,Court B (Terracotta),2026-11-30,22:00 - 23:00,99000,Available
-3358_8193_23:00,3358,Kaia Padel Reserve,8193,Court B (Terracotta),2026-11-30,23:00 - 00:00,99000,Available
 3358_8194_11:00,3358,Kaia Padel Reserve,8194,Court C (Green),2026-11-30,11:00 - 12:00,99000,Available
 3358_8194_12:00,3358,Kaia Padel Reserve,8194,Court C (Green),2026-11-30,12:00 - 13:00,99000,Available
 3358_8194_13:00,3358,Kaia Padel Reserve,8194,Court C (Green),2026-11-30,13:00 - 14:00,99000,Available
@@ -2304,8 +2296,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3358_8194_19:00,3358,Kaia Padel Reserve,8194,Court C (Green),2026-11-30,19:00 - 20:00,199000,Booked
 3358_8194_20:00,3358,Kaia Padel Reserve,8194,Court C (Green),2026-11-30,20:00 - 21:00,199000,Available
 3358_8194_21:00,3358,Kaia Padel Reserve,8194,Court C (Green),2026-11-30,21:00 - 22:00,199000,Available
-3358_8194_22:00,3358,Kaia Padel Reserve,8194,Court C (Green),2026-11-30,22:00 - 23:00,99000,Available
-3358_8194_23:00,3358,Kaia Padel Reserve,8194,Court C (Green),2026-11-30,23:00 - 00:00,99000,Available
 3358_8195_11:00,3358,Kaia Padel Reserve,8195,Court D (Terracotta),2026-11-30,11:00 - 12:00,99000,Available
 3358_8195_12:00,3358,Kaia Padel Reserve,8195,Court D (Terracotta),2026-11-30,12:00 - 13:00,99000,Available
 3358_8195_13:00,3358,Kaia Padel Reserve,8195,Court D (Terracotta),2026-11-30,13:00 - 14:00,99000,Available
@@ -2317,8 +2307,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3358_8195_19:00,3358,Kaia Padel Reserve,8195,Court D (Terracotta),2026-11-30,19:00 - 20:00,199000,Available
 3358_8195_20:00,3358,Kaia Padel Reserve,8195,Court D (Terracotta),2026-11-30,20:00 - 21:00,199000,Available
 3358_8195_21:00,3358,Kaia Padel Reserve,8195,Court D (Terracotta),2026-11-30,21:00 - 22:00,199000,Available
-3358_8195_22:00,3358,Kaia Padel Reserve,8195,Court D (Terracotta),2026-11-30,22:00 - 23:00,99000,Available
-3358_8195_23:00,3358,Kaia Padel Reserve,8195,Court D (Terracotta),2026-11-30,23:00 - 00:00,99000,Available
 3358_8196_11:00,3358,Kaia Padel Reserve,8196,Court E (Green),2026-11-30,11:00 - 12:00,99000,Available
 3358_8196_12:00,3358,Kaia Padel Reserve,8196,Court E (Green),2026-11-30,12:00 - 13:00,99000,Available
 3358_8196_13:00,3358,Kaia Padel Reserve,8196,Court E (Green),2026-11-30,13:00 - 14:00,99000,Available
@@ -2330,8 +2318,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3358_8196_19:00,3358,Kaia Padel Reserve,8196,Court E (Green),2026-11-30,19:00 - 20:00,199000,Available
 3358_8196_20:00,3358,Kaia Padel Reserve,8196,Court E (Green),2026-11-30,20:00 - 21:00,199000,Available
 3358_8196_21:00,3358,Kaia Padel Reserve,8196,Court E (Green),2026-11-30,21:00 - 22:00,199000,Available
-3358_8196_22:00,3358,Kaia Padel Reserve,8196,Court E (Green),2026-11-30,22:00 - 23:00,99000,Available
-3358_8196_23:00,3358,Kaia Padel Reserve,8196,Court E (Green),2026-11-30,23:00 - 00:00,99000,Available
 3358_13643_11:00,3358,Kaia Padel Reserve,13643,Mahjong A,2026-11-30,11:00 - 12:00,50000,Available
 3358_13643_12:00,3358,Kaia Padel Reserve,13643,Mahjong A,2026-11-30,12:00 - 13:00,50000,Available
 3358_13643_13:00,3358,Kaia Padel Reserve,13643,Mahjong A,2026-11-30,13:00 - 14:00,50000,Available
@@ -2343,8 +2329,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3358_13643_19:00,3358,Kaia Padel Reserve,13643,Mahjong A,2026-11-30,19:00 - 20:00,50000,Available
 3358_13643_20:00,3358,Kaia Padel Reserve,13643,Mahjong A,2026-11-30,20:00 - 21:00,50000,Available
 3358_13643_21:00,3358,Kaia Padel Reserve,13643,Mahjong A,2026-11-30,21:00 - 22:00,50000,Available
-3358_13643_22:00,3358,Kaia Padel Reserve,13643,Mahjong A,2026-11-30,22:00 - 23:00,50000,Available
-3358_13643_23:00,3358,Kaia Padel Reserve,13643,Mahjong A,2026-11-30,23:00 - 00:00,50000,Available
 3358_13644_11:00,3358,Kaia Padel Reserve,13644,Mahjong B,2026-11-30,11:00 - 12:00,50000,Available
 3358_13644_12:00,3358,Kaia Padel Reserve,13644,Mahjong B,2026-11-30,12:00 - 13:00,50000,Available
 3358_13644_13:00,3358,Kaia Padel Reserve,13644,Mahjong B,2026-11-30,13:00 - 14:00,50000,Available
@@ -2356,8 +2340,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3358_13644_19:00,3358,Kaia Padel Reserve,13644,Mahjong B,2026-11-30,19:00 - 20:00,50000,Available
 3358_13644_20:00,3358,Kaia Padel Reserve,13644,Mahjong B,2026-11-30,20:00 - 21:00,50000,Available
 3358_13644_21:00,3358,Kaia Padel Reserve,13644,Mahjong B,2026-11-30,21:00 - 22:00,50000,Available
-3358_13644_22:00,3358,Kaia Padel Reserve,13644,Mahjong B,2026-11-30,22:00 - 23:00,50000,Available
-3358_13644_23:00,3358,Kaia Padel Reserve,13644,Mahjong B,2026-11-30,23:00 - 00:00,50000,Available
 1628_9721_11:00,1628,Anwa Racquet Privé (ex Anwa Tennis Club),9721,Court 1,2026-11-30,11:00 - 12:00,199000,Available
 1628_9721_12:00,1628,Anwa Racquet Privé (ex Anwa Tennis Club),9721,Court 1,2026-11-30,12:00 - 13:00,199000,Available
 1628_9721_13:00,1628,Anwa Racquet Privé (ex Anwa Tennis Club),9721,Court 1,2026-11-30,13:00 - 14:00,199000,Available
@@ -2462,7 +2444,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 4411_11013_19:00,4411,Deuce Arena,11013,Padel Court A,2026-11-30,19:00 - 20:00,120000,Available
 4411_11013_20:00,4411,Deuce Arena,11013,Padel Court A,2026-11-30,20:00 - 21:00,120000,Available
 4411_11013_21:00,4411,Deuce Arena,11013,Padel Court A,2026-11-30,21:00 - 22:00,120000,Available
-4411_11013_22:00,4411,Deuce Arena,11013,Padel Court A,2026-11-30,22:00 - 23:00,120000,Available
 4411_11617_11:00,4411,Deuce Arena,11617,Padel Court B,2026-11-30,11:00 - 12:00,80000,Available
 4411_11617_12:00,4411,Deuce Arena,11617,Padel Court B,2026-11-30,12:00 - 13:00,80000,Available
 4411_11617_13:00,4411,Deuce Arena,11617,Padel Court B,2026-11-30,13:00 - 14:00,80000,Available
@@ -2474,7 +2455,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 4411_11617_19:00,4411,Deuce Arena,11617,Padel Court B,2026-11-30,19:00 - 20:00,120000,Available
 4411_11617_20:00,4411,Deuce Arena,11617,Padel Court B,2026-11-30,20:00 - 21:00,120000,Available
 4411_11617_21:00,4411,Deuce Arena,11617,Padel Court B,2026-11-30,21:00 - 22:00,120000,Available
-4411_11617_22:00,4411,Deuce Arena,11617,Padel Court B,2026-11-30,22:00 - 23:00,120000,Available
 4411_11618_11:00,4411,Deuce Arena,11618,Padel Court C,2026-11-30,11:00 - 12:00,80000,Available
 4411_11618_12:00,4411,Deuce Arena,11618,Padel Court C,2026-11-30,12:00 - 13:00,80000,Available
 4411_11618_13:00,4411,Deuce Arena,11618,Padel Court C,2026-11-30,13:00 - 14:00,80000,Available
@@ -2486,7 +2466,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 4411_11618_19:00,4411,Deuce Arena,11618,Padel Court C,2026-11-30,19:00 - 20:00,120000,Available
 4411_11618_20:00,4411,Deuce Arena,11618,Padel Court C,2026-11-30,20:00 - 21:00,120000,Available
 4411_11618_21:00,4411,Deuce Arena,11618,Padel Court C,2026-11-30,21:00 - 22:00,120000,Available
-4411_11618_22:00,4411,Deuce Arena,11618,Padel Court C,2026-11-30,22:00 - 23:00,120000,Available
 4411_11621_11:00,4411,Deuce Arena,11621,Doubles Court 1,2026-11-30,11:00 - 12:00,125000,Available
 4411_11621_12:00,4411,Deuce Arena,11621,Doubles Court 1,2026-11-30,12:00 - 13:00,125000,Available
 4411_11621_13:00,4411,Deuce Arena,11621,Doubles Court 1,2026-11-30,13:00 - 14:00,125000,Available
@@ -2498,7 +2477,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 4411_11621_19:00,4411,Deuce Arena,11621,Doubles Court 1,2026-11-30,19:00 - 20:00,250000,Available
 4411_11621_20:00,4411,Deuce Arena,11621,Doubles Court 1,2026-11-30,20:00 - 21:00,250000,Available
 4411_11621_21:00,4411,Deuce Arena,11621,Doubles Court 1,2026-11-30,21:00 - 22:00,250000,Available
-4411_11621_22:00,4411,Deuce Arena,11621,Doubles Court 1,2026-11-30,22:00 - 23:00,250000,Available
 4411_11622_11:00,4411,Deuce Arena,11622,Doubles Court 2,2026-11-30,11:00 - 12:00,125000,Available
 4411_11622_12:00,4411,Deuce Arena,11622,Doubles Court 2,2026-11-30,12:00 - 13:00,125000,Available
 4411_11622_13:00,4411,Deuce Arena,11622,Doubles Court 2,2026-11-30,13:00 - 14:00,125000,Available
@@ -2510,7 +2488,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 4411_11622_19:00,4411,Deuce Arena,11622,Doubles Court 2,2026-11-30,19:00 - 20:00,250000,Available
 4411_11622_20:00,4411,Deuce Arena,11622,Doubles Court 2,2026-11-30,20:00 - 21:00,250000,Available
 4411_11622_21:00,4411,Deuce Arena,11622,Doubles Court 2,2026-11-30,21:00 - 22:00,250000,Available
-4411_11622_22:00,4411,Deuce Arena,11622,Doubles Court 2,2026-11-30,22:00 - 23:00,250000,Available
 4411_11619_11:00,4411,Deuce Arena,11619,Singles Court 1,2026-11-30,11:00 - 12:00,100000,Available
 4411_11619_12:00,4411,Deuce Arena,11619,Singles Court 1,2026-11-30,12:00 - 13:00,100000,Available
 4411_11619_13:00,4411,Deuce Arena,11619,Singles Court 1,2026-11-30,13:00 - 14:00,100000,Available
@@ -2522,7 +2499,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 4411_11619_19:00,4411,Deuce Arena,11619,Singles Court 1,2026-11-30,19:00 - 20:00,200000,Available
 4411_11619_20:00,4411,Deuce Arena,11619,Singles Court 1,2026-11-30,20:00 - 21:00,200000,Available
 4411_11619_21:00,4411,Deuce Arena,11619,Singles Court 1,2026-11-30,21:00 - 22:00,200000,Available
-4411_11619_22:00,4411,Deuce Arena,11619,Singles Court 1,2026-11-30,22:00 - 23:00,200000,Available
 4411_11620_11:00,4411,Deuce Arena,11620,Singles Court 2,2026-11-30,11:00 - 12:00,100000,Available
 4411_11620_12:00,4411,Deuce Arena,11620,Singles Court 2,2026-11-30,12:00 - 13:00,100000,Available
 4411_11620_13:00,4411,Deuce Arena,11620,Singles Court 2,2026-11-30,13:00 - 14:00,100000,Available
@@ -2534,7 +2510,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 4411_11620_19:00,4411,Deuce Arena,11620,Singles Court 2,2026-11-30,19:00 - 20:00,200000,Available
 4411_11620_20:00,4411,Deuce Arena,11620,Singles Court 2,2026-11-30,20:00 - 21:00,200000,Available
 4411_11620_21:00,4411,Deuce Arena,11620,Singles Court 2,2026-11-30,21:00 - 22:00,200000,Available
-4411_11620_22:00,4411,Deuce Arena,11620,Singles Court 2,2026-11-30,22:00 - 23:00,200000,Available
 2110_4356_11:00,2110,Hobi Padel Meruya,4356,Court 1,2026-11-30,11:00 - 12:00,98000,Available
 2110_4356_12:00,2110,Hobi Padel Meruya,4356,Court 1,2026-11-30,12:00 - 13:00,98000,Available
 2110_4356_13:00,2110,Hobi Padel Meruya,4356,Court 1,2026-11-30,13:00 - 14:00,98000,Available
@@ -2546,8 +2521,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2110_4356_19:00,2110,Hobi Padel Meruya,4356,Court 1,2026-11-30,19:00 - 20:00,148000,Booked
 2110_4356_20:00,2110,Hobi Padel Meruya,4356,Court 1,2026-11-30,20:00 - 21:00,148000,Booked
 2110_4356_21:00,2110,Hobi Padel Meruya,4356,Court 1,2026-11-30,21:00 - 22:00,148000,Available
-2110_4356_22:00,2110,Hobi Padel Meruya,4356,Court 1,2026-11-30,22:00 - 23:00,98000,Available
-2110_4356_23:00,2110,Hobi Padel Meruya,4356,Court 1,2026-11-30,23:00 - 00:00,98000,Available
 2110_6157_11:00,2110,Hobi Padel Meruya,6157,Court 2,2026-11-30,11:00 - 12:00,98000,Available
 2110_6157_12:00,2110,Hobi Padel Meruya,6157,Court 2,2026-11-30,12:00 - 13:00,98000,Available
 2110_6157_13:00,2110,Hobi Padel Meruya,6157,Court 2,2026-11-30,13:00 - 14:00,98000,Available
@@ -2559,8 +2532,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2110_6157_19:00,2110,Hobi Padel Meruya,6157,Court 2,2026-11-30,19:00 - 20:00,148000,Booked
 2110_6157_20:00,2110,Hobi Padel Meruya,6157,Court 2,2026-11-30,20:00 - 21:00,148000,Booked
 2110_6157_21:00,2110,Hobi Padel Meruya,6157,Court 2,2026-11-30,21:00 - 22:00,148000,Available
-2110_6157_22:00,2110,Hobi Padel Meruya,6157,Court 2,2026-11-30,22:00 - 23:00,98000,Available
-2110_6157_23:00,2110,Hobi Padel Meruya,6157,Court 2,2026-11-30,23:00 - 00:00,98000,Available
 2110_6158_11:00,2110,Hobi Padel Meruya,6158,Court 3,2026-11-30,11:00 - 12:00,98000,Available
 2110_6158_12:00,2110,Hobi Padel Meruya,6158,Court 3,2026-11-30,12:00 - 13:00,98000,Available
 2110_6158_13:00,2110,Hobi Padel Meruya,6158,Court 3,2026-11-30,13:00 - 14:00,98000,Available
@@ -2572,8 +2543,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2110_6158_19:00,2110,Hobi Padel Meruya,6158,Court 3,2026-11-30,19:00 - 20:00,148000,Booked
 2110_6158_20:00,2110,Hobi Padel Meruya,6158,Court 3,2026-11-30,20:00 - 21:00,148000,Available
 2110_6158_21:00,2110,Hobi Padel Meruya,6158,Court 3,2026-11-30,21:00 - 22:00,148000,Available
-2110_6158_22:00,2110,Hobi Padel Meruya,6158,Court 3,2026-11-30,22:00 - 23:00,98000,Available
-2110_6158_23:00,2110,Hobi Padel Meruya,6158,Court 3,2026-11-30,23:00 - 00:00,98000,Available
 2110_6159_11:00,2110,Hobi Padel Meruya,6159,Court 4,2026-11-30,11:00 - 12:00,98000,Available
 2110_6159_12:00,2110,Hobi Padel Meruya,6159,Court 4,2026-11-30,12:00 - 13:00,98000,Available
 2110_6159_13:00,2110,Hobi Padel Meruya,6159,Court 4,2026-11-30,13:00 - 14:00,98000,Available
@@ -2585,8 +2554,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2110_6159_19:00,2110,Hobi Padel Meruya,6159,Court 4,2026-11-30,19:00 - 20:00,148000,Booked
 2110_6159_20:00,2110,Hobi Padel Meruya,6159,Court 4,2026-11-30,20:00 - 21:00,148000,Available
 2110_6159_21:00,2110,Hobi Padel Meruya,6159,Court 4,2026-11-30,21:00 - 22:00,148000,Available
-2110_6159_22:00,2110,Hobi Padel Meruya,6159,Court 4,2026-11-30,22:00 - 23:00,98000,Available
-2110_6159_23:00,2110,Hobi Padel Meruya,6159,Court 4,2026-11-30,23:00 - 00:00,98000,Available
 1300_2682_11:00,1300,The Citadel,2682,Court 1 - Purple,2026-11-30,11:00 - 12:00,195000,Available
 1300_2682_12:00,1300,The Citadel,2682,Court 1 - Purple,2026-11-30,12:00 - 13:00,195000,Available
 1300_2682_13:00,1300,The Citadel,2682,Court 1 - Purple,2026-11-30,13:00 - 14:00,195000,Available
@@ -2747,7 +2714,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3308_8017_20:00,3308,Angke Padel,8017,Court A,2026-11-30,20:00 - 21:00,150000,Available
 3308_8017_21:00,3308,Angke Padel,8017,Court A,2026-11-30,21:00 - 22:00,150000,Available
 3308_8017_22:00,3308,Angke Padel,8017,Court A,2026-11-30,22:00 - 23:00,75000,Available
-3308_8017_23:00,3308,Angke Padel,8017,Court A,2026-11-30,23:00 - 00:00,75000,Available
 3308_8333_11:00,3308,Angke Padel,8333,Court B,2026-11-30,11:00 - 12:00,75000,Available
 3308_8333_12:00,3308,Angke Padel,8333,Court B,2026-11-30,12:00 - 13:00,75000,Available
 3308_8333_13:00,3308,Angke Padel,8333,Court B,2026-11-30,13:00 - 14:00,75000,Available
@@ -2760,7 +2726,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3308_8333_20:00,3308,Angke Padel,8333,Court B,2026-11-30,20:00 - 21:00,150000,Booked
 3308_8333_21:00,3308,Angke Padel,8333,Court B,2026-11-30,21:00 - 22:00,150000,Booked
 3308_8333_22:00,3308,Angke Padel,8333,Court B,2026-11-30,22:00 - 23:00,75000,Available
-3308_8333_23:00,3308,Angke Padel,8333,Court B,2026-11-30,23:00 - 00:00,75000,Available
 3308_8334_11:00,3308,Angke Padel,8334,Court C,2026-11-30,11:00 - 12:00,75000,Available
 3308_8334_12:00,3308,Angke Padel,8334,Court C,2026-11-30,12:00 - 13:00,75000,Available
 3308_8334_13:00,3308,Angke Padel,8334,Court C,2026-11-30,13:00 - 14:00,75000,Available
@@ -2773,7 +2738,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3308_8334_20:00,3308,Angke Padel,8334,Court C,2026-11-30,20:00 - 21:00,150000,Booked
 3308_8334_21:00,3308,Angke Padel,8334,Court C,2026-11-30,21:00 - 22:00,150000,Booked
 3308_8334_22:00,3308,Angke Padel,8334,Court C,2026-11-30,22:00 - 23:00,75000,Available
-3308_8334_23:00,3308,Angke Padel,8334,Court C,2026-11-30,23:00 - 00:00,75000,Available
 3308_8335_11:00,3308,Angke Padel,8335,Court D,2026-11-30,11:00 - 12:00,75000,Available
 3308_8335_12:00,3308,Angke Padel,8335,Court D,2026-11-30,12:00 - 13:00,75000,Available
 3308_8335_13:00,3308,Angke Padel,8335,Court D,2026-11-30,13:00 - 14:00,75000,Available
@@ -2786,7 +2750,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3308_8335_20:00,3308,Angke Padel,8335,Court D,2026-11-30,20:00 - 21:00,150000,Available
 3308_8335_21:00,3308,Angke Padel,8335,Court D,2026-11-30,21:00 - 22:00,150000,Available
 3308_8335_22:00,3308,Angke Padel,8335,Court D,2026-11-30,22:00 - 23:00,75000,Available
-3308_8335_23:00,3308,Angke Padel,8335,Court D,2026-11-30,23:00 - 00:00,75000,Available
 3308_8336_11:00,3308,Angke Padel,8336,Court E,2026-11-30,11:00 - 12:00,75000,Available
 3308_8336_12:00,3308,Angke Padel,8336,Court E,2026-11-30,12:00 - 13:00,75000,Available
 3308_8336_13:00,3308,Angke Padel,8336,Court E,2026-11-30,13:00 - 14:00,75000,Available
@@ -2799,7 +2762,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3308_8336_20:00,3308,Angke Padel,8336,Court E,2026-11-30,20:00 - 21:00,150000,Available
 3308_8336_21:00,3308,Angke Padel,8336,Court E,2026-11-30,21:00 - 22:00,150000,Available
 3308_8336_22:00,3308,Angke Padel,8336,Court E,2026-11-30,22:00 - 23:00,75000,Available
-3308_8336_23:00,3308,Angke Padel,8336,Court E,2026-11-30,23:00 - 00:00,75000,Available
 3308_8337_11:00,3308,Angke Padel,8337,Court F,2026-11-30,11:00 - 12:00,75000,Available
 3308_8337_12:00,3308,Angke Padel,8337,Court F,2026-11-30,12:00 - 13:00,75000,Available
 3308_8337_13:00,3308,Angke Padel,8337,Court F,2026-11-30,13:00 - 14:00,75000,Available
@@ -2812,7 +2774,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3308_8337_20:00,3308,Angke Padel,8337,Court F,2026-11-30,20:00 - 21:00,150000,Available
 3308_8337_21:00,3308,Angke Padel,8337,Court F,2026-11-30,21:00 - 22:00,150000,Available
 3308_8337_22:00,3308,Angke Padel,8337,Court F,2026-11-30,22:00 - 23:00,75000,Available
-3308_8337_23:00,3308,Angke Padel,8337,Court F,2026-11-30,23:00 - 00:00,75000,Available
 1155_2027_11:00,1155,Homeground Padel Premiere Kedoya,2027,Court A,2026-11-30,11:00 - 12:00,99000,Available
 1155_2027_12:00,1155,Homeground Padel Premiere Kedoya,2027,Court A,2026-11-30,12:00 - 13:00,99000,Booked
 1155_2027_13:00,1155,Homeground Padel Premiere Kedoya,2027,Court A,2026-11-30,13:00 - 14:00,99000,Available
@@ -2849,7 +2810,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3232_8048_20:00,3232,Powerhouse Padel AZURE Taman Surya,8048,Court A,2026-11-30,20:00 - 21:00,170000,Available
 3232_8048_21:00,3232,Powerhouse Padel AZURE Taman Surya,8048,Court A,2026-11-30,21:00 - 22:00,170000,Available
 3232_8048_22:00,3232,Powerhouse Padel AZURE Taman Surya,8048,Court A,2026-11-30,22:00 - 23:00,75000,Available
-3232_8048_23:00,3232,Powerhouse Padel AZURE Taman Surya,8048,Court A,2026-11-30,23:00 - 00:00,75000,Available
 3232_8132_11:00,3232,Powerhouse Padel AZURE Taman Surya,8132,Court B,2026-11-30,11:00 - 12:00,75000,Available
 3232_8132_12:00,3232,Powerhouse Padel AZURE Taman Surya,8132,Court B,2026-11-30,12:00 - 13:00,75000,Booked
 3232_8132_13:00,3232,Powerhouse Padel AZURE Taman Surya,8132,Court B,2026-11-30,13:00 - 14:00,75000,Booked
@@ -2862,7 +2822,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3232_8132_20:00,3232,Powerhouse Padel AZURE Taman Surya,8132,Court B,2026-11-30,20:00 - 21:00,170000,Available
 3232_8132_21:00,3232,Powerhouse Padel AZURE Taman Surya,8132,Court B,2026-11-30,21:00 - 22:00,170000,Available
 3232_8132_22:00,3232,Powerhouse Padel AZURE Taman Surya,8132,Court B,2026-11-30,22:00 - 23:00,75000,Available
-3232_8132_23:00,3232,Powerhouse Padel AZURE Taman Surya,8132,Court B,2026-11-30,23:00 - 00:00,75000,Available
 3232_8133_11:00,3232,Powerhouse Padel AZURE Taman Surya,8133,Court C,2026-11-30,11:00 - 12:00,75000,Available
 3232_8133_12:00,3232,Powerhouse Padel AZURE Taman Surya,8133,Court C,2026-11-30,12:00 - 13:00,75000,Available
 3232_8133_13:00,3232,Powerhouse Padel AZURE Taman Surya,8133,Court C,2026-11-30,13:00 - 14:00,75000,Available
@@ -2875,7 +2834,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3232_8133_20:00,3232,Powerhouse Padel AZURE Taman Surya,8133,Court C,2026-11-30,20:00 - 21:00,170000,Available
 3232_8133_21:00,3232,Powerhouse Padel AZURE Taman Surya,8133,Court C,2026-11-30,21:00 - 22:00,170000,Available
 3232_8133_22:00,3232,Powerhouse Padel AZURE Taman Surya,8133,Court C,2026-11-30,22:00 - 23:00,75000,Available
-3232_8133_23:00,3232,Powerhouse Padel AZURE Taman Surya,8133,Court C,2026-11-30,23:00 - 00:00,75000,Available
 3232_8134_11:00,3232,Powerhouse Padel AZURE Taman Surya,8134,Court D,2026-11-30,11:00 - 12:00,75000,Available
 3232_8134_12:00,3232,Powerhouse Padel AZURE Taman Surya,8134,Court D,2026-11-30,12:00 - 13:00,75000,Available
 3232_8134_13:00,3232,Powerhouse Padel AZURE Taman Surya,8134,Court D,2026-11-30,13:00 - 14:00,75000,Available
@@ -2888,7 +2846,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3232_8134_20:00,3232,Powerhouse Padel AZURE Taman Surya,8134,Court D,2026-11-30,20:00 - 21:00,170000,Available
 3232_8134_21:00,3232,Powerhouse Padel AZURE Taman Surya,8134,Court D,2026-11-30,21:00 - 22:00,170000,Available
 3232_8134_22:00,3232,Powerhouse Padel AZURE Taman Surya,8134,Court D,2026-11-30,22:00 - 23:00,75000,Available
-3232_8134_23:00,3232,Powerhouse Padel AZURE Taman Surya,8134,Court D,2026-11-30,23:00 - 00:00,75000,Available
 3416_8364_11:00,3416,Cosmo Padel,8364,Court 1,2026-11-30,11:00 - 12:00,100000,Available
 3416_8364_12:00,3416,Cosmo Padel,8364,Court 1,2026-11-30,12:00 - 13:00,100000,Available
 3416_8364_13:00,3416,Cosmo Padel,8364,Court 1,2026-11-30,13:00 - 14:00,100000,Available
@@ -2901,7 +2858,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3416_8364_20:00,3416,Cosmo Padel,8364,Court 1,2026-11-30,20:00 - 21:00,250000,Available
 3416_8364_21:00,3416,Cosmo Padel,8364,Court 1,2026-11-30,21:00 - 22:00,250000,Available
 3416_8364_22:00,3416,Cosmo Padel,8364,Court 1,2026-11-30,22:00 - 23:00,128000,Available
-3416_8364_23:00,3416,Cosmo Padel,8364,Court 1,2026-11-30,23:00 - 00:00,128000,Available
 3416_8865_11:00,3416,Cosmo Padel,8865,Court 2,2026-11-30,11:00 - 12:00,100000,Available
 3416_8865_12:00,3416,Cosmo Padel,8865,Court 2,2026-11-30,12:00 - 13:00,100000,Available
 3416_8865_13:00,3416,Cosmo Padel,8865,Court 2,2026-11-30,13:00 - 14:00,100000,Available
@@ -2914,7 +2870,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3416_8865_20:00,3416,Cosmo Padel,8865,Court 2,2026-11-30,20:00 - 21:00,275000,Available
 3416_8865_21:00,3416,Cosmo Padel,8865,Court 2,2026-11-30,21:00 - 22:00,275000,Available
 3416_8865_22:00,3416,Cosmo Padel,8865,Court 2,2026-11-30,22:00 - 23:00,128000,Available
-3416_8865_23:00,3416,Cosmo Padel,8865,Court 2,2026-11-30,23:00 - 00:00,128000,Available
 3387_8243_11:00,3387,Tangkas Padel,8243,Court 1,2026-11-30,11:00 - 12:00,99000,Available
 3387_8243_12:00,3387,Tangkas Padel,8243,Court 1,2026-11-30,12:00 - 13:00,99000,Available
 3387_8243_13:00,3387,Tangkas Padel,8243,Court 1,2026-11-30,13:00 - 14:00,99000,Available
@@ -2927,7 +2882,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3387_8243_20:00,3387,Tangkas Padel,8243,Court 1,2026-11-30,20:00 - 21:00,199000,Available
 3387_8243_21:00,3387,Tangkas Padel,8243,Court 1,2026-11-30,21:00 - 22:00,199000,Available
 3387_8243_22:00,3387,Tangkas Padel,8243,Court 1,2026-11-30,22:00 - 23:00,99000,Available
-3387_8243_23:00,3387,Tangkas Padel,8243,Court 1,2026-11-30,23:00 - 00:00,99000,Available
 3387_8244_11:00,3387,Tangkas Padel,8244,Court 2,2026-11-30,11:00 - 12:00,99000,Available
 3387_8244_12:00,3387,Tangkas Padel,8244,Court 2,2026-11-30,12:00 - 13:00,99000,Available
 3387_8244_13:00,3387,Tangkas Padel,8244,Court 2,2026-11-30,13:00 - 14:00,99000,Available
@@ -2940,7 +2894,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3387_8244_20:00,3387,Tangkas Padel,8244,Court 2,2026-11-30,20:00 - 21:00,199000,Available
 3387_8244_21:00,3387,Tangkas Padel,8244,Court 2,2026-11-30,21:00 - 22:00,199000,Available
 3387_8244_22:00,3387,Tangkas Padel,8244,Court 2,2026-11-30,22:00 - 23:00,99000,Available
-3387_8244_23:00,3387,Tangkas Padel,8244,Court 2,2026-11-30,23:00 - 00:00,99000,Available
 3387_8245_11:00,3387,Tangkas Padel,8245,Court 3,2026-11-30,11:00 - 12:00,99000,Available
 3387_8245_12:00,3387,Tangkas Padel,8245,Court 3,2026-11-30,12:00 - 13:00,99000,Available
 3387_8245_13:00,3387,Tangkas Padel,8245,Court 3,2026-11-30,13:00 - 14:00,99000,Available
@@ -2953,7 +2906,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3387_8245_20:00,3387,Tangkas Padel,8245,Court 3,2026-11-30,20:00 - 21:00,199000,Available
 3387_8245_21:00,3387,Tangkas Padel,8245,Court 3,2026-11-30,21:00 - 22:00,199000,Available
 3387_8245_22:00,3387,Tangkas Padel,8245,Court 3,2026-11-30,22:00 - 23:00,99000,Available
-3387_8245_23:00,3387,Tangkas Padel,8245,Court 3,2026-11-30,23:00 - 00:00,99000,Available
 1368_2569_11:00,1368,Vlocity Arena,2569,Tennis 1,2026-11-30,11:00 - 12:00,275000,Available
 1368_2569_12:00,1368,Vlocity Arena,2569,Tennis 1,2026-11-30,12:00 - 13:00,275000,Available
 1368_2569_13:00,1368,Vlocity Arena,2569,Tennis 1,2026-11-30,13:00 - 14:00,275000,Available
@@ -2966,7 +2918,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1368_2569_20:00,1368,Vlocity Arena,2569,Tennis 1,2026-11-30,20:00 - 21:00,330000,Booked
 1368_2569_21:00,1368,Vlocity Arena,2569,Tennis 1,2026-11-30,21:00 - 22:00,330000,Booked
 1368_2569_22:00,1368,Vlocity Arena,2569,Tennis 1,2026-11-30,22:00 - 23:00,330000,Available
-1368_2569_23:00,1368,Vlocity Arena,2569,Tennis 1,2026-11-30,23:00 - 00:00,330000,Available
 1368_2593_11:00,1368,Vlocity Arena,2593,Tennis 2,2026-11-30,11:00 - 12:00,275000,Available
 1368_2593_12:00,1368,Vlocity Arena,2593,Tennis 2,2026-11-30,12:00 - 13:00,275000,Available
 1368_2593_13:00,1368,Vlocity Arena,2593,Tennis 2,2026-11-30,13:00 - 14:00,275000,Available
@@ -2979,7 +2930,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1368_2593_20:00,1368,Vlocity Arena,2593,Tennis 2,2026-11-30,20:00 - 21:00,330000,Booked
 1368_2593_21:00,1368,Vlocity Arena,2593,Tennis 2,2026-11-30,21:00 - 22:00,330000,Booked
 1368_2593_22:00,1368,Vlocity Arena,2593,Tennis 2,2026-11-30,22:00 - 23:00,330000,Available
-1368_2593_23:00,1368,Vlocity Arena,2593,Tennis 2,2026-11-30,23:00 - 00:00,330000,Available
 1368_2597_11:00,1368,Vlocity Arena,2597,Padel 1,2026-11-30,11:00 - 12:00,150000,Available
 1368_2597_12:00,1368,Vlocity Arena,2597,Padel 1,2026-11-30,12:00 - 13:00,150000,Available
 1368_2597_13:00,1368,Vlocity Arena,2597,Padel 1,2026-11-30,13:00 - 14:00,150000,Booked
@@ -2992,7 +2942,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1368_2597_20:00,1368,Vlocity Arena,2597,Padel 1,2026-11-30,20:00 - 21:00,275000,Available
 1368_2597_21:00,1368,Vlocity Arena,2597,Padel 1,2026-11-30,21:00 - 22:00,275000,Available
 1368_2597_22:00,1368,Vlocity Arena,2597,Padel 1,2026-11-30,22:00 - 23:00,275000,Available
-1368_2597_23:00,1368,Vlocity Arena,2597,Padel 1,2026-11-30,23:00 - 00:00,150000,Available
 1368_2598_11:00,1368,Vlocity Arena,2598,Padel 2,2026-11-30,11:00 - 12:00,150000,Available
 1368_2598_12:00,1368,Vlocity Arena,2598,Padel 2,2026-11-30,12:00 - 13:00,150000,Available
 1368_2598_13:00,1368,Vlocity Arena,2598,Padel 2,2026-11-30,13:00 - 14:00,150000,Available
@@ -3005,7 +2954,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1368_2598_20:00,1368,Vlocity Arena,2598,Padel 2,2026-11-30,20:00 - 21:00,275000,Available
 1368_2598_21:00,1368,Vlocity Arena,2598,Padel 2,2026-11-30,21:00 - 22:00,275000,Available
 1368_2598_22:00,1368,Vlocity Arena,2598,Padel 2,2026-11-30,22:00 - 23:00,275000,Available
-1368_2598_23:00,1368,Vlocity Arena,2598,Padel 2,2026-11-30,23:00 - 00:00,150000,Available
 1368_2599_11:00,1368,Vlocity Arena,2599,Padel 3,2026-11-30,11:00 - 12:00,150000,Available
 1368_2599_12:00,1368,Vlocity Arena,2599,Padel 3,2026-11-30,12:00 - 13:00,150000,Available
 1368_2599_13:00,1368,Vlocity Arena,2599,Padel 3,2026-11-30,13:00 - 14:00,150000,Available
@@ -3018,7 +2966,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1368_2599_20:00,1368,Vlocity Arena,2599,Padel 3,2026-11-30,20:00 - 21:00,275000,Available
 1368_2599_21:00,1368,Vlocity Arena,2599,Padel 3,2026-11-30,21:00 - 22:00,275000,Available
 1368_2599_22:00,1368,Vlocity Arena,2599,Padel 3,2026-11-30,22:00 - 23:00,275000,Available
-1368_2599_23:00,1368,Vlocity Arena,2599,Padel 3,2026-11-30,23:00 - 00:00,150000,Available
 1368_2600_11:00,1368,Vlocity Arena,2600,Padel 4,2026-11-30,11:00 - 12:00,150000,Available
 1368_2600_12:00,1368,Vlocity Arena,2600,Padel 4,2026-11-30,12:00 - 13:00,150000,Available
 1368_2600_13:00,1368,Vlocity Arena,2600,Padel 4,2026-11-30,13:00 - 14:00,150000,Available
@@ -3031,7 +2978,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1368_2600_20:00,1368,Vlocity Arena,2600,Padel 4,2026-11-30,20:00 - 21:00,275000,Available
 1368_2600_21:00,1368,Vlocity Arena,2600,Padel 4,2026-11-30,21:00 - 22:00,275000,Available
 1368_2600_22:00,1368,Vlocity Arena,2600,Padel 4,2026-11-30,22:00 - 23:00,275000,Available
-1368_2600_23:00,1368,Vlocity Arena,2600,Padel 4,2026-11-30,23:00 - 00:00,150000,Available
 1368_2601_11:00,1368,Vlocity Arena,2601,Padel 5,2026-11-30,11:00 - 12:00,150000,Available
 1368_2601_12:00,1368,Vlocity Arena,2601,Padel 5,2026-11-30,12:00 - 13:00,150000,Available
 1368_2601_13:00,1368,Vlocity Arena,2601,Padel 5,2026-11-30,13:00 - 14:00,150000,Booked
@@ -3044,7 +2990,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1368_2601_20:00,1368,Vlocity Arena,2601,Padel 5,2026-11-30,20:00 - 21:00,275000,Available
 1368_2601_21:00,1368,Vlocity Arena,2601,Padel 5,2026-11-30,21:00 - 22:00,275000,Available
 1368_2601_22:00,1368,Vlocity Arena,2601,Padel 5,2026-11-30,22:00 - 23:00,275000,Available
-1368_2601_23:00,1368,Vlocity Arena,2601,Padel 5,2026-11-30,23:00 - 00:00,150000,Available
 1368_2595_11:00,1368,Vlocity Arena,2595,Badminton 1,2026-11-30,11:00 - 12:00,78000,Available
 1368_2595_12:00,1368,Vlocity Arena,2595,Badminton 1,2026-11-30,12:00 - 13:00,78000,Available
 1368_2595_13:00,1368,Vlocity Arena,2595,Badminton 1,2026-11-30,13:00 - 14:00,78000,Available
@@ -3057,7 +3002,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1368_2595_20:00,1368,Vlocity Arena,2595,Badminton 1,2026-11-30,20:00 - 21:00,128000,Available
 1368_2595_21:00,1368,Vlocity Arena,2595,Badminton 1,2026-11-30,21:00 - 22:00,128000,Available
 1368_2595_22:00,1368,Vlocity Arena,2595,Badminton 1,2026-11-30,22:00 - 23:00,78000,Available
-1368_2595_23:00,1368,Vlocity Arena,2595,Badminton 1,2026-11-30,23:00 - 00:00,78000,Available
 1368_2594_11:00,1368,Vlocity Arena,2594,Badminton 2,2026-11-30,11:00 - 12:00,78000,Available
 1368_2594_12:00,1368,Vlocity Arena,2594,Badminton 2,2026-11-30,12:00 - 13:00,78000,Available
 1368_2594_13:00,1368,Vlocity Arena,2594,Badminton 2,2026-11-30,13:00 - 14:00,78000,Available
@@ -3070,7 +3014,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1368_2594_20:00,1368,Vlocity Arena,2594,Badminton 2,2026-11-30,20:00 - 21:00,128000,Booked
 1368_2594_21:00,1368,Vlocity Arena,2594,Badminton 2,2026-11-30,21:00 - 22:00,128000,Available
 1368_2594_22:00,1368,Vlocity Arena,2594,Badminton 2,2026-11-30,22:00 - 23:00,78000,Available
-1368_2594_23:00,1368,Vlocity Arena,2594,Badminton 2,2026-11-30,23:00 - 00:00,78000,Available
 1368_14844_11:00,1368,Vlocity Arena,14844,Badminton Elite 1,2026-11-30,11:00 - 12:00,78000,Available
 1368_14844_12:00,1368,Vlocity Arena,14844,Badminton Elite 1,2026-11-30,12:00 - 13:00,78000,Available
 1368_14844_13:00,1368,Vlocity Arena,14844,Badminton Elite 1,2026-11-30,13:00 - 14:00,78000,Available
@@ -3083,7 +3026,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1368_14844_20:00,1368,Vlocity Arena,14844,Badminton Elite 1,2026-11-30,20:00 - 21:00,128000,Available
 1368_14844_21:00,1368,Vlocity Arena,14844,Badminton Elite 1,2026-11-30,21:00 - 22:00,128000,Available
 1368_14844_22:00,1368,Vlocity Arena,14844,Badminton Elite 1,2026-11-30,22:00 - 23:00,78000,Available
-1368_14844_23:00,1368,Vlocity Arena,14844,Badminton Elite 1,2026-11-30,23:00 - 00:00,78000,Available
 1368_14845_11:00,1368,Vlocity Arena,14845,Badminton Elite 2,2026-11-30,11:00 - 12:00,78000,Available
 1368_14845_12:00,1368,Vlocity Arena,14845,Badminton Elite 2,2026-11-30,12:00 - 13:00,78000,Available
 1368_14845_13:00,1368,Vlocity Arena,14845,Badminton Elite 2,2026-11-30,13:00 - 14:00,78000,Available
@@ -3096,7 +3038,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1368_14845_20:00,1368,Vlocity Arena,14845,Badminton Elite 2,2026-11-30,20:00 - 21:00,128000,Available
 1368_14845_21:00,1368,Vlocity Arena,14845,Badminton Elite 2,2026-11-30,21:00 - 22:00,128000,Available
 1368_14845_22:00,1368,Vlocity Arena,14845,Badminton Elite 2,2026-11-30,22:00 - 23:00,78000,Available
-1368_14845_23:00,1368,Vlocity Arena,14845,Badminton Elite 2,2026-11-30,23:00 - 00:00,78000,Available
 2617_6948_11:00,2617,JC Padel Kedoya,6948,Purple Court,2026-11-30,11:00 - 12:00,88000,Available
 2617_6948_12:00,2617,JC Padel Kedoya,6948,Purple Court,2026-11-30,12:00 - 13:00,88000,Available
 2617_6948_13:00,2617,JC Padel Kedoya,6948,Purple Court,2026-11-30,13:00 - 14:00,88000,Available
@@ -3248,7 +3189,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2906_6677_19:00,2906,Padel Quarter,6677,Elite Court,2026-11-30,19:00 - 20:00,170000,Booked
 2906_6677_20:00,2906,Padel Quarter,6677,Elite Court,2026-11-30,20:00 - 22:00,390000,Available
 2906_6677_22:00,2906,Padel Quarter,6677,Elite Court,2026-11-30,22:00 - 23:00,90000,Available
-2906_6677_23:00,2906,Padel Quarter,6677,Elite Court,2026-11-30,23:00 - 00:00,90000,Available
 2906_6678_11:00,2906,Padel Quarter,6678,Court 1,2026-11-30,11:00 - 12:00,90000,Available
 2906_6678_12:00,2906,Padel Quarter,6678,Court 1,2026-11-30,12:00 - 13:00,75000,Available
 2906_6678_13:00,2906,Padel Quarter,6678,Court 1,2026-11-30,13:00 - 14:00,75000,Available
@@ -3260,7 +3200,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2906_6678_19:00,2906,Padel Quarter,6678,Court 1,2026-11-30,19:00 - 20:00,160000,Available
 2906_6678_20:00,2906,Padel Quarter,6678,Court 1,2026-11-30,20:00 - 22:00,380000,Booked
 2906_6678_22:00,2906,Padel Quarter,6678,Court 1,2026-11-30,22:00 - 23:00,80000,Booked
-2906_6678_23:00,2906,Padel Quarter,6678,Court 1,2026-11-30,23:00 - 00:00,80000,Available
 2906_6679_11:00,2906,Padel Quarter,6679,Court 2,2026-11-30,11:00 - 12:00,90000,Available
 2906_6679_12:00,2906,Padel Quarter,6679,Court 2,2026-11-30,12:00 - 13:00,75000,Available
 2906_6679_13:00,2906,Padel Quarter,6679,Court 2,2026-11-30,13:00 - 14:00,75000,Available
@@ -3272,7 +3211,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2906_6679_19:00,2906,Padel Quarter,6679,Court 2,2026-11-30,19:00 - 20:00,160000,Available
 2906_6679_20:00,2906,Padel Quarter,6679,Court 2,2026-11-30,20:00 - 22:00,380000,Available
 2906_6679_22:00,2906,Padel Quarter,6679,Court 2,2026-11-30,22:00 - 23:00,80000,Available
-2906_6679_23:00,2906,Padel Quarter,6679,Court 2,2026-11-30,23:00 - 00:00,80000,Available
 2906_6680_11:00,2906,Padel Quarter,6680,Court 3,2026-11-30,11:00 - 12:00,90000,Available
 2906_6680_12:00,2906,Padel Quarter,6680,Court 3,2026-11-30,12:00 - 13:00,75000,Available
 2906_6680_13:00,2906,Padel Quarter,6680,Court 3,2026-11-30,13:00 - 14:00,75000,Available
@@ -3284,7 +3222,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2906_6680_19:00,2906,Padel Quarter,6680,Court 3,2026-11-30,19:00 - 20:00,160000,Available
 2906_6680_20:00,2906,Padel Quarter,6680,Court 3,2026-11-30,20:00 - 22:00,380000,Available
 2906_6680_22:00,2906,Padel Quarter,6680,Court 3,2026-11-30,22:00 - 23:00,80000,Available
-2906_6680_23:00,2906,Padel Quarter,6680,Court 3,2026-11-30,23:00 - 00:00,80000,Available
 1982_4103_11:00,1982,Glass House Padel,4103,Court 1,2026-11-30,11:00 - 12:00,99000,Available
 1982_4103_12:00,1982,Glass House Padel,4103,Court 1,2026-11-30,12:00 - 13:00,99000,Available
 1982_4103_13:00,1982,Glass House Padel,4103,Court 1,2026-11-30,13:00 - 14:00,99000,Available
@@ -3341,7 +3278,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2415_5095_20:00,2415,Padelin,5095,Court 1,2026-11-30,20:00 - 21:00,200000,Available
 2415_5095_21:00,2415,Padelin,5095,Court 1,2026-11-30,21:00 - 22:00,200000,Available
 2415_5095_22:00,2415,Padelin,5095,Court 1,2026-11-30,22:00 - 23:00,100000,Available
-2415_5095_23:00,2415,Padelin,5095,Court 1,2026-11-30,23:00 - 00:00,100000,Available
 2415_7551_11:00,2415,Padelin,7551,Court 2,2026-11-30,11:00 - 12:00,100000,Available
 2415_7551_12:00,2415,Padelin,7551,Court 2,2026-11-30,12:00 - 13:00,100000,Available
 2415_7551_13:00,2415,Padelin,7551,Court 2,2026-11-30,13:00 - 14:00,100000,Available
@@ -3354,7 +3290,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2415_7551_20:00,2415,Padelin,7551,Court 2,2026-11-30,20:00 - 21:00,200000,Available
 2415_7551_21:00,2415,Padelin,7551,Court 2,2026-11-30,21:00 - 22:00,200000,Available
 2415_7551_22:00,2415,Padelin,7551,Court 2,2026-11-30,22:00 - 23:00,100000,Available
-2415_7551_23:00,2415,Padelin,7551,Court 2,2026-11-30,23:00 - 00:00,100000,Available
 2415_7552_11:00,2415,Padelin,7552,Court 3,2026-11-30,11:00 - 12:00,100000,Available
 2415_7552_12:00,2415,Padelin,7552,Court 3,2026-11-30,12:00 - 13:00,100000,Available
 2415_7552_13:00,2415,Padelin,7552,Court 3,2026-11-30,13:00 - 14:00,100000,Available
@@ -3367,7 +3302,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2415_7552_20:00,2415,Padelin,7552,Court 3,2026-11-30,20:00 - 21:00,200000,Available
 2415_7552_21:00,2415,Padelin,7552,Court 3,2026-11-30,21:00 - 22:00,200000,Available
 2415_7552_22:00,2415,Padelin,7552,Court 3,2026-11-30,22:00 - 23:00,100000,Available
-2415_7552_23:00,2415,Padelin,7552,Court 3,2026-11-30,23:00 - 00:00,100000,Available
 2415_14534_11:00,2415,Padelin,14534,Mahjong 1,2026-11-30,11:00 - 12:00,48000,Available
 2415_14534_12:00,2415,Padelin,14534,Mahjong 1,2026-11-30,12:00 - 13:00,48000,Available
 2415_14534_13:00,2415,Padelin,14534,Mahjong 1,2026-11-30,13:00 - 14:00,48000,Available
@@ -3380,7 +3314,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2415_14534_20:00,2415,Padelin,14534,Mahjong 1,2026-11-30,20:00 - 21:00,48000,Available
 2415_14534_21:00,2415,Padelin,14534,Mahjong 1,2026-11-30,21:00 - 22:00,48000,Available
 2415_14534_22:00,2415,Padelin,14534,Mahjong 1,2026-11-30,22:00 - 23:00,48000,Available
-2415_14534_23:00,2415,Padelin,14534,Mahjong 1,2026-11-30,23:00 - 00:00,48000,Available
 4103_10155_11:00,4103,Golcindo Padel,10155,Court 1,2026-11-30,11:00 - 12:00,59000,Available
 4103_10155_12:00,4103,Golcindo Padel,10155,Court 1,2026-11-30,12:00 - 13:00,59000,Available
 4103_10155_13:00,4103,Golcindo Padel,10155,Court 1,2026-11-30,13:00 - 14:00,59000,Available
@@ -3393,7 +3326,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 4103_10155_20:00,4103,Golcindo Padel,10155,Court 1,2026-11-30,20:00 - 21:00,125000,Available
 4103_10155_21:00,4103,Golcindo Padel,10155,Court 1,2026-11-30,21:00 - 22:00,125000,Available
 4103_10155_22:00,4103,Golcindo Padel,10155,Court 1,2026-11-30,22:00 - 23:00,75000,Available
-4103_10155_23:00,4103,Golcindo Padel,10155,Court 1,2026-11-30,23:00 - 00:00,75000,Available
 4103_10156_11:00,4103,Golcindo Padel,10156,Court 2,2026-11-30,11:00 - 12:00,59000,Available
 4103_10156_12:00,4103,Golcindo Padel,10156,Court 2,2026-11-30,12:00 - 13:00,59000,Available
 4103_10156_13:00,4103,Golcindo Padel,10156,Court 2,2026-11-30,13:00 - 14:00,59000,Available
@@ -3406,7 +3338,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 4103_10156_20:00,4103,Golcindo Padel,10156,Court 2,2026-11-30,20:00 - 21:00,125000,Available
 4103_10156_21:00,4103,Golcindo Padel,10156,Court 2,2026-11-30,21:00 - 22:00,125000,Available
 4103_10156_22:00,4103,Golcindo Padel,10156,Court 2,2026-11-30,22:00 - 23:00,75000,Available
-4103_10156_23:00,4103,Golcindo Padel,10156,Court 2,2026-11-30,23:00 - 00:00,75000,Available
 1837_3742_11:00,1837,Tinny Padel,3742,COURT VIP Super Panoramic,2026-11-30,11:00 - 12:00,125000,Booked
 1837_3742_12:00,1837,Tinny Padel,3742,COURT VIP Super Panoramic,2026-11-30,12:00 - 13:00,125000,Booked
 1837_3742_13:00,1837,Tinny Padel,3742,COURT VIP Super Panoramic,2026-11-30,13:00 - 14:00,125000,Available
@@ -3430,7 +3361,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2334_8120_20:00,2334,Playfieldcourt - Palmerah,8120,Maincourt - Basket,2026-11-30,20:00 - 21:00,495000,Booked
 2334_8120_21:00,2334,Playfieldcourt - Palmerah,8120,Maincourt - Basket,2026-11-30,21:00 - 22:00,495000,Booked
 2334_8120_22:00,2334,Playfieldcourt - Palmerah,8120,Maincourt - Basket,2026-11-30,22:00 - 23:00,275000,Available
-2334_8120_23:00,2334,Playfieldcourt - Palmerah,8120,Maincourt - Basket,2026-11-30,23:00 - 00:00,275000,Available
 2334_8123_11:00,2334,Playfieldcourt - Palmerah,8123,Maincourt - Volley,2026-11-30,11:00 - 12:00,200000,Available
 2334_8123_12:00,2334,Playfieldcourt - Palmerah,8123,Maincourt - Volley,2026-11-30,12:00 - 13:00,200000,Available
 2334_8123_13:00,2334,Playfieldcourt - Palmerah,8123,Maincourt - Volley,2026-11-30,13:00 - 14:00,200000,Available
@@ -3443,7 +3373,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2334_8123_20:00,2334,Playfieldcourt - Palmerah,8123,Maincourt - Volley,2026-11-30,20:00 - 21:00,495000,Booked
 2334_8123_21:00,2334,Playfieldcourt - Palmerah,8123,Maincourt - Volley,2026-11-30,21:00 - 22:00,495000,Booked
 2334_8123_22:00,2334,Playfieldcourt - Palmerah,8123,Maincourt - Volley,2026-11-30,22:00 - 23:00,275000,Available
-2334_8123_23:00,2334,Playfieldcourt - Palmerah,8123,Maincourt - Volley,2026-11-30,23:00 - 00:00,275000,Available
 2334_8121_11:00,2334,Playfieldcourt - Palmerah,8121,Sidecourt - Basket,2026-11-30,11:00 - 12:00,150000,Available
 2334_8121_12:00,2334,Playfieldcourt - Palmerah,8121,Sidecourt - Basket,2026-11-30,12:00 - 13:00,150000,Available
 2334_8121_13:00,2334,Playfieldcourt - Palmerah,8121,Sidecourt - Basket,2026-11-30,13:00 - 14:00,150000,Available
@@ -3456,7 +3385,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2334_8121_20:00,2334,Playfieldcourt - Palmerah,8121,Sidecourt - Basket,2026-11-30,20:00 - 21:00,385000,Available
 2334_8121_21:00,2334,Playfieldcourt - Palmerah,8121,Sidecourt - Basket,2026-11-30,21:00 - 22:00,385000,Available
 2334_8121_22:00,2334,Playfieldcourt - Palmerah,8121,Sidecourt - Basket,2026-11-30,22:00 - 23:00,220000,Available
-2334_8121_23:00,2334,Playfieldcourt - Palmerah,8121,Sidecourt - Basket,2026-11-30,23:00 - 00:00,220000,Available
 2334_8122_11:00,2334,Playfieldcourt - Palmerah,8122,Padel Court,2026-11-30,11:00 - 12:00,99000,Available
 2334_8122_12:00,2334,Playfieldcourt - Palmerah,8122,Padel Court,2026-11-30,12:00 - 13:00,99000,Available
 2334_8122_13:00,2334,Playfieldcourt - Palmerah,8122,Padel Court,2026-11-30,13:00 - 14:00,99000,Available
@@ -3469,7 +3397,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2334_8122_20:00,2334,Playfieldcourt - Palmerah,8122,Padel Court,2026-11-30,20:00 - 21:00,135000,Booked
 2334_8122_21:00,2334,Playfieldcourt - Palmerah,8122,Padel Court,2026-11-30,21:00 - 22:00,135000,Available
 2334_8122_22:00,2334,Playfieldcourt - Palmerah,8122,Padel Court,2026-11-30,22:00 - 23:00,100000,Available
-2334_8122_23:00,2334,Playfieldcourt - Palmerah,8122,Padel Court,2026-11-30,23:00 - 00:00,100000,Available
 2667_5975_11:00,2667,Paddle Padel,5975,Court Left,2026-11-30,11:00 - 12:00,75000,Available
 2667_5975_12:00,2667,Paddle Padel,5975,Court Left,2026-11-30,12:00 - 13:00,75000,Available
 2667_5975_13:00,2667,Paddle Padel,5975,Court Left,2026-11-30,13:00 - 14:00,75000,Available
@@ -3482,7 +3409,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2667_5975_20:00,2667,Paddle Padel,5975,Court Left,2026-11-30,20:00 - 21:00,75000,Booked
 2667_5975_21:00,2667,Paddle Padel,5975,Court Left,2026-11-30,21:00 - 22:00,75000,Available
 2667_5975_22:00,2667,Paddle Padel,5975,Court Left,2026-11-30,22:00 - 23:00,75000,Available
-2667_5975_23:00,2667,Paddle Padel,5975,Court Left,2026-11-30,23:00 - 00:00,75000,Available
 2667_5976_11:00,2667,Paddle Padel,5976,Court Right,2026-11-30,11:00 - 12:00,75000,Available
 2667_5976_12:00,2667,Paddle Padel,5976,Court Right,2026-11-30,12:00 - 13:00,75000,Available
 2667_5976_13:00,2667,Paddle Padel,5976,Court Right,2026-11-30,13:00 - 14:00,75000,Available
@@ -3495,7 +3421,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2667_5976_20:00,2667,Paddle Padel,5976,Court Right,2026-11-30,20:00 - 21:00,75000,Available
 2667_5976_21:00,2667,Paddle Padel,5976,Court Right,2026-11-30,21:00 - 22:00,75000,Available
 2667_5976_22:00,2667,Paddle Padel,5976,Court Right,2026-11-30,22:00 - 23:00,75000,Available
-2667_5976_23:00,2667,Paddle Padel,5976,Court Right,2026-11-30,23:00 - 00:00,75000,Available
 1252_2257_11:00,1252,Padel One Club,2257,Court A,2026-11-30,11:00 - 12:00,225000,Available
 1252_2257_12:00,1252,Padel One Club,2257,Court A,2026-11-30,12:00 - 13:00,150000,Available
 1252_2257_13:00,1252,Padel One Club,2257,Court A,2026-11-30,13:00 - 14:00,150000,Available
@@ -3628,7 +3553,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2792_6416_20:00,2792,Donkey Padel,6416,Court 1,2026-11-30,20:00 - 21:00,149000,Booked
 2792_6416_21:00,2792,Donkey Padel,6416,Court 1,2026-11-30,21:00 - 22:00,149000,Available
 2792_6416_22:00,2792,Donkey Padel,6416,Court 1,2026-11-30,22:00 - 23:00,99000,Available
-2792_6416_23:00,2792,Donkey Padel,6416,Court 1,2026-11-30,23:00 - 00:00,99000,Available
 2792_6439_11:00,2792,Donkey Padel,6439,Court 2,2026-11-30,11:00 - 12:00,99000,Available
 2792_6439_12:00,2792,Donkey Padel,6439,Court 2,2026-11-30,12:00 - 13:00,99000,Available
 2792_6439_13:00,2792,Donkey Padel,6439,Court 2,2026-11-30,13:00 - 14:00,99000,Available
@@ -3641,7 +3565,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2792_6439_20:00,2792,Donkey Padel,6439,Court 2,2026-11-30,20:00 - 21:00,149000,Available
 2792_6439_21:00,2792,Donkey Padel,6439,Court 2,2026-11-30,21:00 - 22:00,149000,Available
 2792_6439_22:00,2792,Donkey Padel,6439,Court 2,2026-11-30,22:00 - 23:00,99000,Available
-2792_6439_23:00,2792,Donkey Padel,6439,Court 2,2026-11-30,23:00 - 00:00,99000,Available
 2132_4745_11:00,2132,The Padel Point,4745,Court A,2026-11-30,11:00 - 12:00,99000,Available
 2132_4745_12:00,2132,The Padel Point,4745,Court A,2026-11-30,12:00 - 13:00,99000,Available
 2132_4745_13:00,2132,The Padel Point,4745,Court A,2026-11-30,13:00 - 14:00,99000,Available
@@ -3791,7 +3714,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3854_10231_20:00,3854,Malta Padel Club,10231,Court 1,2026-11-30,20:00 - 21:00,200200,Available
 3854_10231_21:00,3854,Malta Padel Club,10231,Court 1,2026-11-30,21:00 - 22:00,200200,Available
 3854_10231_22:00,3854,Malta Padel Club,10231,Court 1,2026-11-30,22:00 - 23:00,150700,Available
-3854_10231_23:00,3854,Malta Padel Club,10231,Court 1,2026-11-30,23:00 - 00:00,150700,Available
 3854_10232_11:00,3854,Malta Padel Club,10232,Court 2,2026-11-30,11:00 - 12:00,150700,Available
 3854_10232_12:00,3854,Malta Padel Club,10232,Court 2,2026-11-30,12:00 - 13:00,99000,Available
 3854_10232_13:00,3854,Malta Padel Club,10232,Court 2,2026-11-30,13:00 - 14:00,99000,Available
@@ -3804,7 +3726,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3854_10232_20:00,3854,Malta Padel Club,10232,Court 2,2026-11-30,20:00 - 21:00,200200,Available
 3854_10232_21:00,3854,Malta Padel Club,10232,Court 2,2026-11-30,21:00 - 22:00,200200,Available
 3854_10232_22:00,3854,Malta Padel Club,10232,Court 2,2026-11-30,22:00 - 23:00,150700,Available
-3854_10232_23:00,3854,Malta Padel Club,10232,Court 2,2026-11-30,23:00 - 00:00,150700,Available
 3854_10233_11:00,3854,Malta Padel Club,10233,Court 3,2026-11-30,11:00 - 12:00,150700,Available
 3854_10233_12:00,3854,Malta Padel Club,10233,Court 3,2026-11-30,12:00 - 13:00,99000,Available
 3854_10233_13:00,3854,Malta Padel Club,10233,Court 3,2026-11-30,13:00 - 14:00,99000,Available
@@ -3817,7 +3738,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3854_10233_20:00,3854,Malta Padel Club,10233,Court 3,2026-11-30,20:00 - 21:00,200200,Available
 3854_10233_21:00,3854,Malta Padel Club,10233,Court 3,2026-11-30,21:00 - 22:00,200200,Available
 3854_10233_22:00,3854,Malta Padel Club,10233,Court 3,2026-11-30,22:00 - 23:00,150700,Available
-3854_10233_23:00,3854,Malta Padel Club,10233,Court 3,2026-11-30,23:00 - 00:00,150700,Available
 3854_9463_11:00,3854,Malta Padel Club,9463,Centre Court,2026-11-30,11:00 - 12:00,150700,Available
 3854_9463_12:00,3854,Malta Padel Club,9463,Centre Court,2026-11-30,12:00 - 13:00,99000,Available
 3854_9463_13:00,3854,Malta Padel Club,9463,Centre Court,2026-11-30,13:00 - 14:00,99000,Available
@@ -3830,7 +3750,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3854_9463_20:00,3854,Malta Padel Club,9463,Centre Court,2026-11-30,20:00 - 21:00,200200,Available
 3854_9463_21:00,3854,Malta Padel Club,9463,Centre Court,2026-11-30,21:00 - 22:00,200200,Available
 3854_9463_22:00,3854,Malta Padel Club,9463,Centre Court,2026-11-30,22:00 - 23:00,150700,Available
-3854_9463_23:00,3854,Malta Padel Club,9463,Centre Court,2026-11-30,23:00 - 00:00,150700,Available
 3854_10234_11:00,3854,Malta Padel Club,10234,Court 5,2026-11-30,11:00 - 12:00,150700,Available
 3854_10234_12:00,3854,Malta Padel Club,10234,Court 5,2026-11-30,12:00 - 13:00,99000,Available
 3854_10234_13:00,3854,Malta Padel Club,10234,Court 5,2026-11-30,13:00 - 14:00,99000,Available
@@ -3843,7 +3762,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3854_10234_20:00,3854,Malta Padel Club,10234,Court 5,2026-11-30,20:00 - 21:00,200200,Available
 3854_10234_21:00,3854,Malta Padel Club,10234,Court 5,2026-11-30,21:00 - 22:00,200200,Available
 3854_10234_22:00,3854,Malta Padel Club,10234,Court 5,2026-11-30,22:00 - 23:00,150700,Available
-3854_10234_23:00,3854,Malta Padel Club,10234,Court 5,2026-11-30,23:00 - 00:00,150700,Available
 2870_6534_11:00,2870,Ace Padel Club (APC) - Jalan Panjang Kedoya,6534,Court 1 - Jenius,2026-11-30,11:00 - 12:00,220000,Booked
 2870_6534_12:00,2870,Ace Padel Club (APC) - Jalan Panjang Kedoya,6534,Court 1 - Jenius,2026-11-30,12:00 - 13:00,220000,Booked
 2870_6534_13:00,2870,Ace Padel Club (APC) - Jalan Panjang Kedoya,6534,Court 1 - Jenius,2026-11-30,13:00 - 14:00,220000,Available
@@ -3916,7 +3834,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1262_2281_20:00,1262,EZ Padel Tomang,2281,Court A,2026-11-30,20:00 - 21:00,348999,Available
 1262_2281_21:00,1262,EZ Padel Tomang,2281,Court A,2026-11-30,21:00 - 22:00,348999,Booked
 1262_2281_22:00,1262,EZ Padel Tomang,2281,Court A,2026-11-30,22:00 - 23:00,100000,Booked
-1262_2281_23:00,1262,EZ Padel Tomang,2281,Court A,2026-11-30,23:00 - 00:00,100000,Available
 1262_2479_11:00,1262,EZ Padel Tomang,2479,Court B,2026-11-30,11:00 - 12:00,100000,Available
 1262_2479_12:00,1262,EZ Padel Tomang,2479,Court B,2026-11-30,12:00 - 13:00,100000,Available
 1262_2479_13:00,1262,EZ Padel Tomang,2479,Court B,2026-11-30,13:00 - 14:00,100000,Available
@@ -3929,7 +3846,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1262_2479_20:00,1262,EZ Padel Tomang,2479,Court B,2026-11-30,20:00 - 21:00,348999,Booked
 1262_2479_21:00,1262,EZ Padel Tomang,2479,Court B,2026-11-30,21:00 - 22:00,348999,Booked
 1262_2479_22:00,1262,EZ Padel Tomang,2479,Court B,2026-11-30,22:00 - 23:00,100000,Booked
-1262_2479_23:00,1262,EZ Padel Tomang,2479,Court B,2026-11-30,23:00 - 00:00,100000,Available
 1262_2480_11:00,1262,EZ Padel Tomang,2480,Court C,2026-11-30,11:00 - 12:00,100000,Available
 1262_2480_12:00,1262,EZ Padel Tomang,2480,Court C,2026-11-30,12:00 - 13:00,100000,Available
 1262_2480_13:00,1262,EZ Padel Tomang,2480,Court C,2026-11-30,13:00 - 14:00,100000,Available
@@ -3942,7 +3858,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1262_2480_20:00,1262,EZ Padel Tomang,2480,Court C,2026-11-30,20:00 - 21:00,348999,Booked
 1262_2480_21:00,1262,EZ Padel Tomang,2480,Court C,2026-11-30,21:00 - 22:00,348999,Available
 1262_2480_22:00,1262,EZ Padel Tomang,2480,Court C,2026-11-30,22:00 - 23:00,100000,Available
-1262_2480_23:00,1262,EZ Padel Tomang,2480,Court C,2026-11-30,23:00 - 00:00,100000,Available
 1262_2481_11:00,1262,EZ Padel Tomang,2481,Court D,2026-11-30,11:00 - 12:00,100000,Available
 1262_2481_12:00,1262,EZ Padel Tomang,2481,Court D,2026-11-30,12:00 - 13:00,100000,Available
 1262_2481_13:00,1262,EZ Padel Tomang,2481,Court D,2026-11-30,13:00 - 14:00,100000,Available
@@ -3955,7 +3870,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1262_2481_20:00,1262,EZ Padel Tomang,2481,Court D,2026-11-30,20:00 - 21:00,348999,Booked
 1262_2481_21:00,1262,EZ Padel Tomang,2481,Court D,2026-11-30,21:00 - 22:00,348999,Available
 1262_2481_22:00,1262,EZ Padel Tomang,2481,Court D,2026-11-30,22:00 - 23:00,100000,Available
-1262_2481_23:00,1262,EZ Padel Tomang,2481,Court D,2026-11-30,23:00 - 00:00,100000,Available
 2246_5096_11:00,2246,Padeloo,5096,Court 1,2026-11-30,11:00 - 12:00,125000,Available
 2246_5096_12:00,2246,Padeloo,5096,Court 1,2026-11-30,12:00 - 13:00,125000,Available
 2246_5096_13:00,2246,Padeloo,5096,Court 1,2026-11-30,13:00 - 14:00,125000,Available
@@ -3968,7 +3882,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2246_5096_20:00,2246,Padeloo,5096,Court 1,2026-11-30,20:00 - 21:00,195000,Available
 2246_5096_21:00,2246,Padeloo,5096,Court 1,2026-11-30,21:00 - 22:00,195000,Available
 2246_5096_22:00,2246,Padeloo,5096,Court 1,2026-11-30,22:00 - 23:00,195000,Available
-2246_5096_23:00,2246,Padeloo,5096,Court 1,2026-11-30,23:00 - 00:00,195000,Available
 2246_9263_11:00,2246,Padeloo,9263,Court 2,2026-11-30,11:00 - 12:00,125000,Available
 2246_9263_12:00,2246,Padeloo,9263,Court 2,2026-11-30,12:00 - 13:00,125000,Available
 2246_9263_13:00,2246,Padeloo,9263,Court 2,2026-11-30,13:00 - 14:00,125000,Available
@@ -3981,7 +3894,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2246_9263_20:00,2246,Padeloo,9263,Court 2,2026-11-30,20:00 - 21:00,195000,Available
 2246_9263_21:00,2246,Padeloo,9263,Court 2,2026-11-30,21:00 - 22:00,195000,Available
 2246_9263_22:00,2246,Padeloo,9263,Court 2,2026-11-30,22:00 - 23:00,195000,Available
-2246_9263_23:00,2246,Padeloo,9263,Court 2,2026-11-30,23:00 - 00:00,195000,Available
 2246_9264_11:00,2246,Padeloo,9264,Court 3,2026-11-30,11:00 - 12:00,125000,Available
 2246_9264_12:00,2246,Padeloo,9264,Court 3,2026-11-30,12:00 - 13:00,125000,Available
 2246_9264_13:00,2246,Padeloo,9264,Court 3,2026-11-30,13:00 - 14:00,125000,Available
@@ -3994,7 +3906,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2246_9264_20:00,2246,Padeloo,9264,Court 3,2026-11-30,20:00 - 21:00,195000,Available
 2246_9264_21:00,2246,Padeloo,9264,Court 3,2026-11-30,21:00 - 22:00,195000,Available
 2246_9264_22:00,2246,Padeloo,9264,Court 3,2026-11-30,22:00 - 23:00,195000,Available
-2246_9264_23:00,2246,Padeloo,9264,Court 3,2026-11-30,23:00 - 00:00,195000,Available
 1214_2221_11:00,1214,Orange Garden Padel Club,2221,Court 1,2026-11-30,11:00 - 12:00,88000,Available
 1214_2221_12:00,1214,Orange Garden Padel Club,2221,Court 1,2026-11-30,12:00 - 13:00,88000,Available
 1214_2221_13:00,1214,Orange Garden Padel Club,2221,Court 1,2026-11-30,13:00 - 14:00,88000,Available
@@ -4171,7 +4082,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3270_7870_20:00,3270,Padel En Pilar,7870,Court 1,2026-11-30,20:00 - 21:00,150000,Booked
 3270_7870_21:00,3270,Padel En Pilar,7870,Court 1,2026-11-30,21:00 - 22:00,150000,Available
 3270_7870_22:00,3270,Padel En Pilar,7870,Court 1,2026-11-30,22:00 - 23:00,150000,Available
-3270_7870_23:00,3270,Padel En Pilar,7870,Court 1,2026-11-30,23:00 - 00:00,150000,Available
 3270_7871_11:00,3270,Padel En Pilar,7871,Court 2,2026-11-30,11:00 - 12:00,130000,Available
 3270_7871_12:00,3270,Padel En Pilar,7871,Court 2,2026-11-30,12:00 - 13:00,130000,Available
 3270_7871_13:00,3270,Padel En Pilar,7871,Court 2,2026-11-30,13:00 - 14:00,130000,Available
@@ -4184,7 +4094,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3270_7871_20:00,3270,Padel En Pilar,7871,Court 2,2026-11-30,20:00 - 21:00,150000,Booked
 3270_7871_21:00,3270,Padel En Pilar,7871,Court 2,2026-11-30,21:00 - 22:00,150000,Available
 3270_7871_22:00,3270,Padel En Pilar,7871,Court 2,2026-11-30,22:00 - 23:00,150000,Available
-3270_7871_23:00,3270,Padel En Pilar,7871,Court 2,2026-11-30,23:00 - 00:00,150000,Available
 3270_7872_11:00,3270,Padel En Pilar,7872,Court 3,2026-11-30,11:00 - 12:00,130000,Available
 3270_7872_12:00,3270,Padel En Pilar,7872,Court 3,2026-11-30,12:00 - 13:00,130000,Available
 3270_7872_13:00,3270,Padel En Pilar,7872,Court 3,2026-11-30,13:00 - 14:00,130000,Available
@@ -4197,7 +4106,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3270_7872_20:00,3270,Padel En Pilar,7872,Court 3,2026-11-30,20:00 - 21:00,150000,Booked
 3270_7872_21:00,3270,Padel En Pilar,7872,Court 3,2026-11-30,21:00 - 22:00,150000,Booked
 3270_7872_22:00,3270,Padel En Pilar,7872,Court 3,2026-11-30,22:00 - 23:00,150000,Available
-3270_7872_23:00,3270,Padel En Pilar,7872,Court 3,2026-11-30,23:00 - 00:00,150000,Available
 3270_7873_11:00,3270,Padel En Pilar,7873,Court 4,2026-11-30,11:00 - 12:00,130000,Available
 3270_7873_12:00,3270,Padel En Pilar,7873,Court 4,2026-11-30,12:00 - 13:00,130000,Available
 3270_7873_13:00,3270,Padel En Pilar,7873,Court 4,2026-11-30,13:00 - 14:00,130000,Available
@@ -4210,7 +4118,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3270_7873_20:00,3270,Padel En Pilar,7873,Court 4,2026-11-30,20:00 - 21:00,150000,Booked
 3270_7873_21:00,3270,Padel En Pilar,7873,Court 4,2026-11-30,21:00 - 22:00,150000,Booked
 3270_7873_22:00,3270,Padel En Pilar,7873,Court 4,2026-11-30,22:00 - 23:00,150000,Available
-3270_7873_23:00,3270,Padel En Pilar,7873,Court 4,2026-11-30,23:00 - 00:00,150000,Available
 3270_7874_11:00,3270,Padel En Pilar,7874,Court 5,2026-11-30,11:00 - 12:00,130000,Available
 3270_7874_12:00,3270,Padel En Pilar,7874,Court 5,2026-11-30,12:00 - 13:00,130000,Available
 3270_7874_13:00,3270,Padel En Pilar,7874,Court 5,2026-11-30,13:00 - 14:00,130000,Available
@@ -4223,7 +4130,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3270_7874_20:00,3270,Padel En Pilar,7874,Court 5,2026-11-30,20:00 - 21:00,150000,Booked
 3270_7874_21:00,3270,Padel En Pilar,7874,Court 5,2026-11-30,21:00 - 22:00,150000,Booked
 3270_7874_22:00,3270,Padel En Pilar,7874,Court 5,2026-11-30,22:00 - 23:00,150000,Available
-3270_7874_23:00,3270,Padel En Pilar,7874,Court 5,2026-11-30,23:00 - 00:00,150000,Available
 1406_2702_11:00,1406,Boss Padel - Kedoya,2702,Le Minerale ( Court 1 ),2026-11-30,11:00 - 12:00,250000,Available
 1406_2702_12:00,1406,Boss Padel - Kedoya,2702,Le Minerale ( Court 1 ),2026-11-30,12:00 - 13:00,100000,Available
 1406_2702_13:00,1406,Boss Padel - Kedoya,2702,Le Minerale ( Court 1 ),2026-11-30,13:00 - 14:00,100000,Available
@@ -4236,7 +4142,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1406_2702_20:00,1406,Boss Padel - Kedoya,2702,Le Minerale ( Court 1 ),2026-11-30,20:00 - 21:00,300000,Booked
 1406_2702_21:00,1406,Boss Padel - Kedoya,2702,Le Minerale ( Court 1 ),2026-11-30,21:00 - 22:00,300000,Available
 1406_2702_22:00,1406,Boss Padel - Kedoya,2702,Le Minerale ( Court 1 ),2026-11-30,22:00 - 23:00,150000,Available
-1406_2702_23:00,1406,Boss Padel - Kedoya,2702,Le Minerale ( Court 1 ),2026-11-30,23:00 - 00:00,150000,Available
 1406_2780_11:00,1406,Boss Padel - Kedoya,2780,My BCA  ( Court 2 ),2026-11-30,11:00 - 12:00,250000,Available
 1406_2780_12:00,1406,Boss Padel - Kedoya,2780,My BCA  ( Court 2 ),2026-11-30,12:00 - 13:00,100000,Available
 1406_2780_13:00,1406,Boss Padel - Kedoya,2780,My BCA  ( Court 2 ),2026-11-30,13:00 - 14:00,100000,Available
@@ -4249,7 +4154,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1406_2780_20:00,1406,Boss Padel - Kedoya,2780,My BCA  ( Court 2 ),2026-11-30,20:00 - 21:00,300000,Booked
 1406_2780_21:00,1406,Boss Padel - Kedoya,2780,My BCA  ( Court 2 ),2026-11-30,21:00 - 22:00,300000,Available
 1406_2780_22:00,1406,Boss Padel - Kedoya,2780,My BCA  ( Court 2 ),2026-11-30,22:00 - 23:00,150000,Available
-1406_2780_23:00,1406,Boss Padel - Kedoya,2780,My BCA  ( Court 2 ),2026-11-30,23:00 - 00:00,150000,Available
 1406_2781_11:00,1406,Boss Padel - Kedoya,2781,BRImo ( Court 3 ),2026-11-30,11:00 - 12:00,250000,Available
 1406_2781_12:00,1406,Boss Padel - Kedoya,2781,BRImo ( Court 3 ),2026-11-30,12:00 - 13:00,100000,Available
 1406_2781_13:00,1406,Boss Padel - Kedoya,2781,BRImo ( Court 3 ),2026-11-30,13:00 - 14:00,100000,Available
@@ -4262,7 +4166,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1406_2781_20:00,1406,Boss Padel - Kedoya,2781,BRImo ( Court 3 ),2026-11-30,20:00 - 21:00,300000,Booked
 1406_2781_21:00,1406,Boss Padel - Kedoya,2781,BRImo ( Court 3 ),2026-11-30,21:00 - 22:00,300000,Available
 1406_2781_22:00,1406,Boss Padel - Kedoya,2781,BRImo ( Court 3 ),2026-11-30,22:00 - 23:00,150000,Available
-1406_2781_23:00,1406,Boss Padel - Kedoya,2781,BRImo ( Court 3 ),2026-11-30,23:00 - 00:00,150000,Available
 1406_2782_11:00,1406,Boss Padel - Kedoya,2782,Tolak Linu ( Court 4 ),2026-11-30,11:00 - 12:00,150000,Available
 1406_2782_12:00,1406,Boss Padel - Kedoya,2782,Tolak Linu ( Court 4 ),2026-11-30,12:00 - 13:00,100000,Available
 1406_2782_13:00,1406,Boss Padel - Kedoya,2782,Tolak Linu ( Court 4 ),2026-11-30,13:00 - 14:00,100000,Available
@@ -4275,7 +4178,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1406_2782_20:00,1406,Boss Padel - Kedoya,2782,Tolak Linu ( Court 4 ),2026-11-30,20:00 - 21:00,175000,Booked
 1406_2782_21:00,1406,Boss Padel - Kedoya,2782,Tolak Linu ( Court 4 ),2026-11-30,21:00 - 22:00,175000,Available
 1406_2782_22:00,1406,Boss Padel - Kedoya,2782,Tolak Linu ( Court 4 ),2026-11-30,22:00 - 23:00,100000,Available
-1406_2782_23:00,1406,Boss Padel - Kedoya,2782,Tolak Linu ( Court 4 ),2026-11-30,23:00 - 00:00,100000,Available
 1406_2783_11:00,1406,Boss Padel - Kedoya,2783,C+ Collagen ( Court 5 ),2026-11-30,11:00 - 12:00,150000,Available
 1406_2783_12:00,1406,Boss Padel - Kedoya,2783,C+ Collagen ( Court 5 ),2026-11-30,12:00 - 13:00,100000,Available
 1406_2783_13:00,1406,Boss Padel - Kedoya,2783,C+ Collagen ( Court 5 ),2026-11-30,13:00 - 14:00,100000,Available
@@ -4288,7 +4190,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1406_2783_20:00,1406,Boss Padel - Kedoya,2783,C+ Collagen ( Court 5 ),2026-11-30,20:00 - 21:00,175000,Booked
 1406_2783_21:00,1406,Boss Padel - Kedoya,2783,C+ Collagen ( Court 5 ),2026-11-30,21:00 - 22:00,175000,Available
 1406_2783_22:00,1406,Boss Padel - Kedoya,2783,C+ Collagen ( Court 5 ),2026-11-30,22:00 - 23:00,100000,Available
-1406_2783_23:00,1406,Boss Padel - Kedoya,2783,C+ Collagen ( Court 5 ),2026-11-30,23:00 - 00:00,100000,Available
 1590_3222_11:00,1590,KSC Racquet Club,3222,Tennis Court 1 - Semi Indoor New,2026-11-30,11:00 - 12:00,305000,Booked
 1590_3222_12:00,1590,KSC Racquet Club,3222,Tennis Court 1 - Semi Indoor New,2026-11-30,12:00 - 13:00,250000,Available
 1590_3222_13:00,1590,KSC Racquet Club,3222,Tennis Court 1 - Semi Indoor New,2026-11-30,13:00 - 14:00,250000,Booked
@@ -4566,7 +4467,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1922_4080_20:00,1922,Kobana Padel,4080,Court 1,2026-11-30,20:00 - 21:00,240000,Available
 1922_4080_21:00,1922,Kobana Padel,4080,Court 1,2026-11-30,21:00 - 22:00,240000,Available
 1922_4080_22:00,1922,Kobana Padel,4080,Court 1,2026-11-30,22:00 - 23:00,240000,Available
-1922_4080_23:00,1922,Kobana Padel,4080,Court 1,2026-11-30,23:00 - 00:00,240000,Available
 1922_4272_11:00,1922,Kobana Padel,4272,Court 2,2026-11-30,11:00 - 12:00,200000,Available
 1922_4272_12:00,1922,Kobana Padel,4272,Court 2,2026-11-30,12:00 - 13:00,200000,Available
 1922_4272_13:00,1922,Kobana Padel,4272,Court 2,2026-11-30,13:00 - 14:00,200000,Available
@@ -4579,7 +4479,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1922_4272_20:00,1922,Kobana Padel,4272,Court 2,2026-11-30,20:00 - 21:00,240000,Available
 1922_4272_21:00,1922,Kobana Padel,4272,Court 2,2026-11-30,21:00 - 22:00,240000,Available
 1922_4272_22:00,1922,Kobana Padel,4272,Court 2,2026-11-30,22:00 - 23:00,240000,Available
-1922_4272_23:00,1922,Kobana Padel,4272,Court 2,2026-11-30,23:00 - 00:00,240000,Available
 1922_4273_11:00,1922,Kobana Padel,4273,Court 3,2026-11-30,11:00 - 12:00,200000,Available
 1922_4273_12:00,1922,Kobana Padel,4273,Court 3,2026-11-30,12:00 - 13:00,200000,Available
 1922_4273_13:00,1922,Kobana Padel,4273,Court 3,2026-11-30,13:00 - 14:00,200000,Available
@@ -4592,7 +4491,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1922_4273_20:00,1922,Kobana Padel,4273,Court 3,2026-11-30,20:00 - 21:00,240000,Available
 1922_4273_21:00,1922,Kobana Padel,4273,Court 3,2026-11-30,21:00 - 22:00,240000,Available
 1922_4273_22:00,1922,Kobana Padel,4273,Court 3,2026-11-30,22:00 - 23:00,240000,Available
-1922_4273_23:00,1922,Kobana Padel,4273,Court 3,2026-11-30,23:00 - 00:00,240000,Available
 1678_4890_11:00,1678,Padel Spot,4890,Court 1,2026-11-30,11:00 - 12:00,150000,Available
 1678_4890_12:00,1678,Padel Spot,4890,Court 1,2026-11-30,12:00 - 13:00,150000,Available
 1678_4890_13:00,1678,Padel Spot,4890,Court 1,2026-11-30,13:00 - 14:00,150000,Available
@@ -5025,7 +4923,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 5090_13565_20:00,5090,Playfieldcourt Padel Srengseng,13565,Lap padel 1,2026-11-30,20:00 - 21:00,150000,Available
 5090_13565_21:00,5090,Playfieldcourt Padel Srengseng,13565,Lap padel 1,2026-11-30,21:00 - 22:00,150000,Available
 5090_13565_22:00,5090,Playfieldcourt Padel Srengseng,13565,Lap padel 1,2026-11-30,22:00 - 23:00,150000,Available
-5090_13565_23:00,5090,Playfieldcourt Padel Srengseng,13565,Lap padel 1,2026-11-30,23:00 - 00:00,150000,Available
 5090_13566_11:00,5090,Playfieldcourt Padel Srengseng,13566,Lap padel 2,2026-11-30,11:00 - 12:00,150000,Available
 5090_13566_12:00,5090,Playfieldcourt Padel Srengseng,13566,Lap padel 2,2026-11-30,12:00 - 13:00,150000,Available
 5090_13566_13:00,5090,Playfieldcourt Padel Srengseng,13566,Lap padel 2,2026-11-30,13:00 - 14:00,150000,Available
@@ -5038,7 +4935,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 5090_13566_20:00,5090,Playfieldcourt Padel Srengseng,13566,Lap padel 2,2026-11-30,20:00 - 21:00,150000,Available
 5090_13566_21:00,5090,Playfieldcourt Padel Srengseng,13566,Lap padel 2,2026-11-30,21:00 - 22:00,150000,Available
 5090_13566_22:00,5090,Playfieldcourt Padel Srengseng,13566,Lap padel 2,2026-11-30,22:00 - 23:00,150000,Available
-5090_13566_23:00,5090,Playfieldcourt Padel Srengseng,13566,Lap padel 2,2026-11-30,23:00 - 00:00,150000,Available
 1563_3171_11:00,1563,Daily Court,3171,Tennis Outdoor Court,2026-11-30,11:00 - 12:00,180000,Available
 1563_3171_12:00,1563,Daily Court,3171,Tennis Outdoor Court,2026-11-30,12:00 - 13:00,180000,Available
 1563_3171_13:00,1563,Daily Court,3171,Tennis Outdoor Court,2026-11-30,13:00 - 14:00,180000,Available
@@ -5051,7 +4947,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1563_3171_20:00,1563,Daily Court,3171,Tennis Outdoor Court,2026-11-30,20:00 - 21:00,210000,Booked
 1563_3171_21:00,1563,Daily Court,3171,Tennis Outdoor Court,2026-11-30,21:00 - 22:00,210000,Booked
 1563_3171_22:00,1563,Daily Court,3171,Tennis Outdoor Court,2026-11-30,22:00 - 23:00,210000,Available
-1563_3171_23:00,1563,Daily Court,3171,Tennis Outdoor Court,2026-11-30,23:00 - 00:00,210000,Available
 1563_3645_11:00,1563,Daily Court,3645,Padel - A,2026-11-30,11:00 - 12:00,100000,Available
 1563_3645_12:00,1563,Daily Court,3645,Padel - A,2026-11-30,12:00 - 13:00,100000,Available
 1563_3645_13:00,1563,Daily Court,3645,Padel - A,2026-11-30,13:00 - 14:00,100000,Available
@@ -5064,7 +4959,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1563_3645_20:00,1563,Daily Court,3645,Padel - A,2026-11-30,20:00 - 21:00,175000,Booked
 1563_3645_21:00,1563,Daily Court,3645,Padel - A,2026-11-30,21:00 - 22:00,175000,Booked
 1563_3645_22:00,1563,Daily Court,3645,Padel - A,2026-11-30,22:00 - 23:00,100000,Available
-1563_3645_23:00,1563,Daily Court,3645,Padel - A,2026-11-30,23:00 - 00:00,100000,Available
 1563_3174_11:00,1563,Daily Court,3174,Padel - B,2026-11-30,11:00 - 12:00,100000,Available
 1563_3174_12:00,1563,Daily Court,3174,Padel - B,2026-11-30,12:00 - 13:00,100000,Available
 1563_3174_13:00,1563,Daily Court,3174,Padel - B,2026-11-30,13:00 - 14:00,100000,Available
@@ -5077,7 +4971,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1563_3174_20:00,1563,Daily Court,3174,Padel - B,2026-11-30,20:00 - 21:00,175000,Booked
 1563_3174_21:00,1563,Daily Court,3174,Padel - B,2026-11-30,21:00 - 22:00,175000,Booked
 1563_3174_22:00,1563,Daily Court,3174,Padel - B,2026-11-30,22:00 - 23:00,100000,Available
-1563_3174_23:00,1563,Daily Court,3174,Padel - B,2026-11-30,23:00 - 00:00,100000,Available
 1563_3175_11:00,1563,Daily Court,3175,Padel - C,2026-11-30,11:00 - 12:00,100000,Available
 1563_3175_12:00,1563,Daily Court,3175,Padel - C,2026-11-30,12:00 - 13:00,100000,Available
 1563_3175_13:00,1563,Daily Court,3175,Padel - C,2026-11-30,13:00 - 14:00,100000,Available
@@ -5090,7 +4983,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1563_3175_20:00,1563,Daily Court,3175,Padel - C,2026-11-30,20:00 - 21:00,175000,Booked
 1563_3175_21:00,1563,Daily Court,3175,Padel - C,2026-11-30,21:00 - 22:00,175000,Booked
 1563_3175_22:00,1563,Daily Court,3175,Padel - C,2026-11-30,22:00 - 23:00,100000,Available
-1563_3175_23:00,1563,Daily Court,3175,Padel - C,2026-11-30,23:00 - 00:00,100000,Available
 1563_3176_11:00,1563,Daily Court,3176,Padel - D,2026-11-30,11:00 - 12:00,100000,Available
 1563_3176_12:00,1563,Daily Court,3176,Padel - D,2026-11-30,12:00 - 13:00,100000,Available
 1563_3176_13:00,1563,Daily Court,3176,Padel - D,2026-11-30,13:00 - 14:00,100000,Available
@@ -5103,7 +4995,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1563_3176_20:00,1563,Daily Court,3176,Padel - D,2026-11-30,20:00 - 21:00,175000,Booked
 1563_3176_21:00,1563,Daily Court,3176,Padel - D,2026-11-30,21:00 - 22:00,175000,Booked
 1563_3176_22:00,1563,Daily Court,3176,Padel - D,2026-11-30,22:00 - 23:00,100000,Available
-1563_3176_23:00,1563,Daily Court,3176,Padel - D,2026-11-30,23:00 - 00:00,100000,Available
 1563_3177_11:00,1563,Daily Court,3177,Padel - E,2026-11-30,11:00 - 12:00,100000,Available
 1563_3177_12:00,1563,Daily Court,3177,Padel - E,2026-11-30,12:00 - 13:00,100000,Available
 1563_3177_13:00,1563,Daily Court,3177,Padel - E,2026-11-30,13:00 - 14:00,100000,Available
@@ -5116,7 +5007,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1563_3177_20:00,1563,Daily Court,3177,Padel - E,2026-11-30,20:00 - 21:00,175000,Available
 1563_3177_21:00,1563,Daily Court,3177,Padel - E,2026-11-30,21:00 - 22:00,175000,Available
 1563_3177_22:00,1563,Daily Court,3177,Padel - E,2026-11-30,22:00 - 23:00,100000,Available
-1563_3177_23:00,1563,Daily Court,3177,Padel - E,2026-11-30,23:00 - 00:00,100000,Available
 2177_6932_11:00,2177,La Chiquita Padel,6932,Court 1,2026-11-30,11:00 - 12:00,200000,Available
 2177_6932_12:00,2177,La Chiquita Padel,6932,Court 1,2026-11-30,12:00 - 13:00,200000,Available
 2177_6932_13:00,2177,La Chiquita Padel,6932,Court 1,2026-11-30,13:00 - 14:00,200000,Available
@@ -5307,7 +5197,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2997_7157_20:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7157,Court 1 Padel,2026-11-30,20:00 - 21:00,350000,Booked
 2997_7157_21:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7157,Court 1 Padel,2026-11-30,21:00 - 22:00,350000,Available
 2997_7157_22:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7157,Court 1 Padel,2026-11-30,22:00 - 23:00,199000,Available
-2997_7157_23:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7157,Court 1 Padel,2026-11-30,23:00 - 00:00,199000,Available
 2997_7158_11:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7158,Court 2 Padel (Center Court),2026-11-30,11:00 - 12:00,270000,Available
 2997_7158_12:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7158,Court 2 Padel (Center Court),2026-11-30,12:00 - 13:00,250000,Available
 2997_7158_13:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7158,Court 2 Padel (Center Court),2026-11-30,13:00 - 14:00,250000,Available
@@ -5320,7 +5209,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2997_7158_20:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7158,Court 2 Padel (Center Court),2026-11-30,20:00 - 21:00,350000,Booked
 2997_7158_21:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7158,Court 2 Padel (Center Court),2026-11-30,21:00 - 22:00,350000,Available
 2997_7158_22:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7158,Court 2 Padel (Center Court),2026-11-30,22:00 - 23:00,199000,Available
-2997_7158_23:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7158,Court 2 Padel (Center Court),2026-11-30,23:00 - 00:00,199000,Available
 2997_7159_11:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7159,Court 3 Padel,2026-11-30,11:00 - 12:00,270000,Available
 2997_7159_12:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7159,Court 3 Padel,2026-11-30,12:00 - 13:00,250000,Available
 2997_7159_13:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7159,Court 3 Padel,2026-11-30,13:00 - 14:00,250000,Available
@@ -5333,7 +5221,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2997_7159_20:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7159,Court 3 Padel,2026-11-30,20:00 - 21:00,350000,Booked
 2997_7159_21:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7159,Court 3 Padel,2026-11-30,21:00 - 22:00,350000,Available
 2997_7159_22:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7159,Court 3 Padel,2026-11-30,22:00 - 23:00,199000,Available
-2997_7159_23:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7159,Court 3 Padel,2026-11-30,23:00 - 00:00,199000,Available
 2997_7160_11:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7160,Court 4 Padel,2026-11-30,11:00 - 12:00,270000,Available
 2997_7160_12:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7160,Court 4 Padel,2026-11-30,12:00 - 13:00,250000,Available
 2997_7160_13:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7160,Court 4 Padel,2026-11-30,13:00 - 14:00,250000,Available
@@ -5346,7 +5233,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2997_7160_20:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7160,Court 4 Padel,2026-11-30,20:00 - 21:00,350000,Booked
 2997_7160_21:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7160,Court 4 Padel,2026-11-30,21:00 - 22:00,350000,Available
 2997_7160_22:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7160,Court 4 Padel,2026-11-30,22:00 - 23:00,199000,Available
-2997_7160_23:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7160,Court 4 Padel,2026-11-30,23:00 - 00:00,199000,Available
 2997_7161_11:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7161,Private Indoor Pickleball Court,2026-11-30,11:00 - 12:00,150000,Available
 2997_7161_12:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7161,Private Indoor Pickleball Court,2026-11-30,12:00 - 13:00,150000,Available
 2997_7161_13:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7161,Private Indoor Pickleball Court,2026-11-30,13:00 - 14:00,150000,Available
@@ -5359,7 +5245,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2997_7161_20:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7161,Private Indoor Pickleball Court,2026-11-30,20:00 - 21:00,170000,Available
 2997_7161_21:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7161,Private Indoor Pickleball Court,2026-11-30,21:00 - 22:00,170000,Available
 2997_7161_22:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7161,Private Indoor Pickleball Court,2026-11-30,22:00 - 23:00,150000,Available
-2997_7161_23:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7161,Private Indoor Pickleball Court,2026-11-30,23:00 - 00:00,150000,Available
 4442_11186_11:00,4442,Alley Social Padel Mahjong By Homeground,11186,Court 1,2026-11-30,11:00 - 12:00,99000,Available
 4442_11186_12:00,4442,Alley Social Padel Mahjong By Homeground,11186,Court 1,2026-11-30,12:00 - 13:00,99000,Available
 4442_11186_13:00,4442,Alley Social Padel Mahjong By Homeground,11186,Court 1,2026-11-30,13:00 - 14:00,99000,Available
@@ -5420,7 +5305,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3236_7926_20:00,3236,Kore Padel,7926,Centre Court,2026-11-30,20:00 - 21:00,325000,Available
 3236_7926_21:00,3236,Kore Padel,7926,Centre Court,2026-11-30,21:00 - 22:00,325000,Available
 3236_7926_22:00,3236,Kore Padel,7926,Centre Court,2026-11-30,22:00 - 23:00,200000,Available
-3236_7926_23:00,3236,Kore Padel,7926,Centre Court,2026-11-30,23:00 - 00:00,200000,Available
 3236_12630_11:00,3236,Kore Padel,12630,COURT 2,2026-11-30,11:00 - 12:00,150000,Available
 3236_12630_12:00,3236,Kore Padel,12630,COURT 2,2026-11-30,12:00 - 13:00,150000,Available
 3236_12630_13:00,3236,Kore Padel,12630,COURT 2,2026-11-30,13:00 - 14:00,150000,Available
@@ -5433,7 +5317,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3236_12630_20:00,3236,Kore Padel,12630,COURT 2,2026-11-30,20:00 - 21:00,325000,Available
 3236_12630_21:00,3236,Kore Padel,12630,COURT 2,2026-11-30,21:00 - 22:00,325000,Available
 3236_12630_22:00,3236,Kore Padel,12630,COURT 2,2026-11-30,22:00 - 23:00,200000,Available
-3236_12630_23:00,3236,Kore Padel,12630,COURT 2,2026-11-30,23:00 - 00:00,200000,Available
 3236_12634_11:00,3236,Kore Padel,12634,COURT 3,2026-11-30,11:00 - 12:00,150000,Available
 3236_12634_12:00,3236,Kore Padel,12634,COURT 3,2026-11-30,12:00 - 13:00,150000,Available
 3236_12634_13:00,3236,Kore Padel,12634,COURT 3,2026-11-30,13:00 - 14:00,150000,Available
@@ -5446,7 +5329,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3236_12634_20:00,3236,Kore Padel,12634,COURT 3,2026-11-30,20:00 - 21:00,325000,Available
 3236_12634_21:00,3236,Kore Padel,12634,COURT 3,2026-11-30,21:00 - 22:00,325000,Available
 3236_12634_22:00,3236,Kore Padel,12634,COURT 3,2026-11-30,22:00 - 23:00,200000,Available
-3236_12634_23:00,3236,Kore Padel,12634,COURT 3,2026-11-30,23:00 - 00:00,200000,Available
 3236_12635_11:00,3236,Kore Padel,12635,COURT 4,2026-11-30,11:00 - 12:00,150000,Available
 3236_12635_12:00,3236,Kore Padel,12635,COURT 4,2026-11-30,12:00 - 13:00,150000,Available
 3236_12635_13:00,3236,Kore Padel,12635,COURT 4,2026-11-30,13:00 - 14:00,150000,Available
@@ -5459,7 +5341,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3236_12635_20:00,3236,Kore Padel,12635,COURT 4,2026-11-30,20:00 - 21:00,325000,Available
 3236_12635_21:00,3236,Kore Padel,12635,COURT 4,2026-11-30,21:00 - 22:00,325000,Available
 3236_12635_22:00,3236,Kore Padel,12635,COURT 4,2026-11-30,22:00 - 23:00,200000,Available
-3236_12635_23:00,3236,Kore Padel,12635,COURT 4,2026-11-30,23:00 - 00:00,200000,Available
 3236_12636_11:00,3236,Kore Padel,12636,COURT 5,2026-11-30,11:00 - 12:00,150000,Available
 3236_12636_12:00,3236,Kore Padel,12636,COURT 5,2026-11-30,12:00 - 13:00,150000,Available
 3236_12636_13:00,3236,Kore Padel,12636,COURT 5,2026-11-30,13:00 - 14:00,150000,Available
@@ -5472,7 +5353,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3236_12636_20:00,3236,Kore Padel,12636,COURT 5,2026-11-30,20:00 - 21:00,325000,Available
 3236_12636_21:00,3236,Kore Padel,12636,COURT 5,2026-11-30,21:00 - 22:00,325000,Available
 3236_12636_22:00,3236,Kore Padel,12636,COURT 5,2026-11-30,22:00 - 23:00,200000,Available
-3236_12636_23:00,3236,Kore Padel,12636,COURT 5,2026-11-30,23:00 - 00:00,200000,Available
 3261_7836_11:00,3261,MMT Padel,7836,Signature Court 1,2026-11-30,11:00 - 13:00,200000,Available
 3261_7836_13:00,3261,MMT Padel,7836,Signature Court 1,2026-11-30,13:00 - 15:00,200000,Available
 3261_7836_15:00,3261,MMT Padel,7836,Signature Court 1,2026-11-30,15:00 - 16:00,200000,Available
@@ -5548,7 +5428,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3738_9239_20:00,3738,EL WILLY PADEL,9239,Court 1,2026-11-30,20:00 - 21:00,250000,Booked
 3738_9239_21:00,3738,EL WILLY PADEL,9239,Court 1,2026-11-30,21:00 - 22:00,250000,Available
 3738_9239_22:00,3738,EL WILLY PADEL,9239,Court 1,2026-11-30,22:00 - 23:00,250000,Available
-3738_9239_23:00,3738,EL WILLY PADEL,9239,Court 1,2026-11-30,23:00 - 00:00,250000,Available
 3738_9240_11:00,3738,EL WILLY PADEL,9240,Court 2,2026-11-30,11:00 - 12:00,200000,Available
 3738_9240_12:00,3738,EL WILLY PADEL,9240,Court 2,2026-11-30,12:00 - 13:00,200000,Available
 3738_9240_13:00,3738,EL WILLY PADEL,9240,Court 2,2026-11-30,13:00 - 14:00,200000,Available
@@ -5561,7 +5440,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3738_9240_20:00,3738,EL WILLY PADEL,9240,Court 2,2026-11-30,20:00 - 21:00,250000,Booked
 3738_9240_21:00,3738,EL WILLY PADEL,9240,Court 2,2026-11-30,21:00 - 22:00,250000,Available
 3738_9240_22:00,3738,EL WILLY PADEL,9240,Court 2,2026-11-30,22:00 - 23:00,250000,Available
-3738_9240_23:00,3738,EL WILLY PADEL,9240,Court 2,2026-11-30,23:00 - 00:00,250000,Available
 4519_11488_11:00,4519,SERA COMMUNITY CLUB,11488,Court 1 - Sera Community Club,2026-11-30,11:00 - 12:00,165000,Available
 4519_11488_12:00,4519,SERA COMMUNITY CLUB,11488,Court 1 - Sera Community Club,2026-11-30,12:00 - 13:00,165000,Available
 4519_11488_13:00,4519,SERA COMMUNITY CLUB,11488,Court 1 - Sera Community Club,2026-11-30,13:00 - 14:00,165000,Available
@@ -5625,7 +5503,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 4047_10008_20:00,4047,Dale Padel,10008,Court A,2026-11-30,20:00 - 21:00,150000,Available
 4047_10008_21:00,4047,Dale Padel,10008,Court A,2026-11-30,21:00 - 22:00,150000,Available
 4047_10008_22:00,4047,Dale Padel,10008,Court A,2026-11-30,22:00 - 23:00,150000,Available
-4047_10008_23:00,4047,Dale Padel,10008,Court A,2026-11-30,23:00 - 00:00,150000,Available
 4047_11193_11:00,4047,Dale Padel,11193,Court B - VIP,2026-11-30,11:00 - 12:00,75000,Available
 4047_11193_12:00,4047,Dale Padel,11193,Court B - VIP,2026-11-30,12:00 - 13:00,75000,Available
 4047_11193_13:00,4047,Dale Padel,11193,Court B - VIP,2026-11-30,13:00 - 14:00,75000,Available
@@ -5638,7 +5515,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 4047_11193_20:00,4047,Dale Padel,11193,Court B - VIP,2026-11-30,20:00 - 21:00,175000,Available
 4047_11193_21:00,4047,Dale Padel,11193,Court B - VIP,2026-11-30,21:00 - 22:00,175000,Available
 4047_11193_22:00,4047,Dale Padel,11193,Court B - VIP,2026-11-30,22:00 - 23:00,175000,Available
-4047_11193_23:00,4047,Dale Padel,11193,Court B - VIP,2026-11-30,23:00 - 00:00,175000,Available
 1515_3055_11:00,1515,Atlas Sport Center,3055,Padel A,2026-11-30,11:00 - 12:00,100000,Available
 1515_3055_12:00,1515,Atlas Sport Center,3055,Padel A,2026-11-30,12:00 - 13:00,100000,Available
 1515_3055_13:00,1515,Atlas Sport Center,3055,Padel A,2026-11-30,13:00 - 14:00,100000,Available
@@ -5709,7 +5585,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1303_2415_20:00,1303,Padel at largo - Kedoya,2415,Pristine,2026-11-30,20:00 - 21:00,250000,Booked
 1303_2415_21:00,1303,Padel at largo - Kedoya,2415,Pristine,2026-11-30,21:00 - 22:00,150000,Booked
 1303_2415_22:00,1303,Padel at largo - Kedoya,2415,Pristine,2026-11-30,22:00 - 23:00,150000,Booked
-1303_2415_23:00,1303,Padel at largo - Kedoya,2415,Pristine,2026-11-30,23:00 - 00:00,150000,Available
 1303_2416_11:00,1303,Padel at largo - Kedoya,2416,Court 2,2026-11-30,11:00 - 12:00,150000,Booked
 1303_2416_12:00,1303,Padel at largo - Kedoya,2416,Court 2,2026-11-30,12:00 - 13:00,150000,Available
 1303_2416_13:00,1303,Padel at largo - Kedoya,2416,Court 2,2026-11-30,13:00 - 14:00,150000,Available
@@ -5722,7 +5597,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1303_2416_20:00,1303,Padel at largo - Kedoya,2416,Court 2,2026-11-30,20:00 - 21:00,250000,Booked
 1303_2416_21:00,1303,Padel at largo - Kedoya,2416,Court 2,2026-11-30,21:00 - 22:00,150000,Booked
 1303_2416_22:00,1303,Padel at largo - Kedoya,2416,Court 2,2026-11-30,22:00 - 23:00,150000,Booked
-1303_2416_23:00,1303,Padel at largo - Kedoya,2416,Court 2,2026-11-30,23:00 - 00:00,150000,Available
 1303_2417_11:00,1303,Padel at largo - Kedoya,2417,Court 3,2026-11-30,11:00 - 12:00,150000,Booked
 1303_2417_12:00,1303,Padel at largo - Kedoya,2417,Court 3,2026-11-30,12:00 - 13:00,150000,Available
 1303_2417_13:00,1303,Padel at largo - Kedoya,2417,Court 3,2026-11-30,13:00 - 14:00,150000,Available
@@ -5735,7 +5609,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1303_2417_20:00,1303,Padel at largo - Kedoya,2417,Court 3,2026-11-30,20:00 - 21:00,250000,Booked
 1303_2417_21:00,1303,Padel at largo - Kedoya,2417,Court 3,2026-11-30,21:00 - 22:00,150000,Booked
 1303_2417_22:00,1303,Padel at largo - Kedoya,2417,Court 3,2026-11-30,22:00 - 23:00,150000,Booked
-1303_2417_23:00,1303,Padel at largo - Kedoya,2417,Court 3,2026-11-30,23:00 - 00:00,150000,Available
 1303_13940_11:00,1303,Padel at largo - Kedoya,13940,Table 1,2026-11-30,11:00 - 12:00,80000,Available
 1303_13940_12:00,1303,Padel at largo - Kedoya,13940,Table 1,2026-11-30,12:00 - 13:00,80000,Available
 1303_13940_13:00,1303,Padel at largo - Kedoya,13940,Table 1,2026-11-30,13:00 - 14:00,80000,Available
@@ -5748,7 +5621,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1303_13940_20:00,1303,Padel at largo - Kedoya,13940,Table 1,2026-11-30,20:00 - 21:00,80000,Available
 1303_13940_21:00,1303,Padel at largo - Kedoya,13940,Table 1,2026-11-30,21:00 - 22:00,80000,Available
 1303_13940_22:00,1303,Padel at largo - Kedoya,13940,Table 1,2026-11-30,22:00 - 23:00,80000,Available
-1303_13940_23:00,1303,Padel at largo - Kedoya,13940,Table 1,2026-11-30,23:00 - 00:00,80000,Available
 332_6129_11:00,332,Fighter Hall,6129,Padel Court,2026-11-30,11:00 - 12:00,100000,Available
 332_6129_12:00,332,Fighter Hall,6129,Padel Court,2026-11-30,12:00 - 13:00,100000,Available
 332_6129_13:00,332,Fighter Hall,6129,Padel Court,2026-11-30,13:00 - 14:00,100000,Available
@@ -5761,7 +5633,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 332_6129_20:00,332,Fighter Hall,6129,Padel Court,2026-11-30,20:00 - 21:00,100000,Available
 332_6129_21:00,332,Fighter Hall,6129,Padel Court,2026-11-30,21:00 - 22:00,100000,Available
 332_6129_22:00,332,Fighter Hall,6129,Padel Court,2026-11-30,22:00 - 23:00,100000,Available
-332_6129_23:00,332,Fighter Hall,6129,Padel Court,2026-11-30,23:00 - 00:00,100000,Available
 332_487_11:00,332,Fighter Hall,487,Hall 1,2026-11-30,11:00 - 12:00,60000,Booked
 332_487_12:00,332,Fighter Hall,487,Hall 1,2026-11-30,12:00 - 13:00,60000,Booked
 332_487_13:00,332,Fighter Hall,487,Hall 1,2026-11-30,13:00 - 14:00,60000,Available
@@ -5774,7 +5645,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 332_487_20:00,332,Fighter Hall,487,Hall 1,2026-11-30,20:00 - 21:00,80000,Booked
 332_487_21:00,332,Fighter Hall,487,Hall 1,2026-11-30,21:00 - 22:00,80000,Available
 332_487_22:00,332,Fighter Hall,487,Hall 1,2026-11-30,22:00 - 23:00,80000,Available
-332_487_23:00,332,Fighter Hall,487,Hall 1,2026-11-30,23:00 - 00:00,80000,Available
 332_488_11:00,332,Fighter Hall,488,Hall 2,2026-11-30,11:00 - 12:00,60000,Available
 332_488_12:00,332,Fighter Hall,488,Hall 2,2026-11-30,12:00 - 13:00,60000,Available
 332_488_13:00,332,Fighter Hall,488,Hall 2,2026-11-30,13:00 - 14:00,60000,Available
@@ -5787,7 +5657,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 332_488_20:00,332,Fighter Hall,488,Hall 2,2026-11-30,20:00 - 21:00,80000,Booked
 332_488_21:00,332,Fighter Hall,488,Hall 2,2026-11-30,21:00 - 22:00,80000,Booked
 332_488_22:00,332,Fighter Hall,488,Hall 2,2026-11-30,22:00 - 23:00,80000,Available
-332_488_23:00,332,Fighter Hall,488,Hall 2,2026-11-30,23:00 - 00:00,80000,Available
 332_489_11:00,332,Fighter Hall,489,Hall 3,2026-11-30,11:00 - 12:00,60000,Available
 332_489_12:00,332,Fighter Hall,489,Hall 3,2026-11-30,12:00 - 13:00,60000,Available
 332_489_13:00,332,Fighter Hall,489,Hall 3,2026-11-30,13:00 - 14:00,60000,Available
@@ -5800,7 +5669,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 332_489_20:00,332,Fighter Hall,489,Hall 3,2026-11-30,20:00 - 21:00,80000,Available
 332_489_21:00,332,Fighter Hall,489,Hall 3,2026-11-30,21:00 - 22:00,80000,Available
 332_489_22:00,332,Fighter Hall,489,Hall 3,2026-11-30,22:00 - 23:00,80000,Available
-332_489_23:00,332,Fighter Hall,489,Hall 3,2026-11-30,23:00 - 00:00,80000,Available
 332_490_11:00,332,Fighter Hall,490,Hall 4,2026-11-30,11:00 - 12:00,60000,Available
 332_490_12:00,332,Fighter Hall,490,Hall 4,2026-11-30,12:00 - 13:00,60000,Available
 332_490_13:00,332,Fighter Hall,490,Hall 4,2026-11-30,13:00 - 14:00,60000,Available
@@ -5813,7 +5681,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 332_490_20:00,332,Fighter Hall,490,Hall 4,2026-11-30,20:00 - 21:00,80000,Available
 332_490_21:00,332,Fighter Hall,490,Hall 4,2026-11-30,21:00 - 22:00,80000,Available
 332_490_22:00,332,Fighter Hall,490,Hall 4,2026-11-30,22:00 - 23:00,80000,Available
-332_490_23:00,332,Fighter Hall,490,Hall 4,2026-11-30,23:00 - 00:00,80000,Available
 332_491_11:00,332,Fighter Hall,491,Hall 5,2026-11-30,11:00 - 12:00,60000,Available
 332_491_12:00,332,Fighter Hall,491,Hall 5,2026-11-30,12:00 - 13:00,60000,Available
 332_491_13:00,332,Fighter Hall,491,Hall 5,2026-11-30,13:00 - 14:00,60000,Available
@@ -5826,7 +5693,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 332_491_20:00,332,Fighter Hall,491,Hall 5,2026-11-30,20:00 - 21:00,80000,Available
 332_491_21:00,332,Fighter Hall,491,Hall 5,2026-11-30,21:00 - 22:00,80000,Available
 332_491_22:00,332,Fighter Hall,491,Hall 5,2026-11-30,22:00 - 23:00,80000,Available
-332_491_23:00,332,Fighter Hall,491,Hall 5,2026-11-30,23:00 - 00:00,80000,Available
 1064_1908_11:00,1064,Avion Sports Center,1908,Field A,2026-11-30,11:00 - 12:00,500000,Available
 1064_1908_12:00,1064,Avion Sports Center,1908,Field A,2026-11-30,12:00 - 13:00,500000,Available
 1064_1908_13:00,1064,Avion Sports Center,1908,Field A,2026-11-30,13:00 - 14:00,500000,Available
@@ -5839,7 +5705,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1064_1908_20:00,1064,Avion Sports Center,1908,Field A,2026-11-30,20:00 - 21:00,1000000,Available
 1064_1908_21:00,1064,Avion Sports Center,1908,Field A,2026-11-30,21:00 - 22:00,1000000,Available
 1064_1908_22:00,1064,Avion Sports Center,1908,Field A,2026-11-30,22:00 - 23:00,1000000,Available
-1064_1908_23:00,1064,Avion Sports Center,1908,Field A,2026-11-30,23:00 - 00:00,1000000,Available
 1064_2352_11:00,1064,Avion Sports Center,2352,Field B,2026-11-30,11:00 - 12:00,500000,Available
 1064_2352_12:00,1064,Avion Sports Center,2352,Field B,2026-11-30,12:00 - 13:00,500000,Available
 1064_2352_13:00,1064,Avion Sports Center,2352,Field B,2026-11-30,13:00 - 14:00,500000,Available
@@ -5852,7 +5717,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1064_2352_20:00,1064,Avion Sports Center,2352,Field B,2026-11-30,20:00 - 21:00,1000000,Booked
 1064_2352_21:00,1064,Avion Sports Center,2352,Field B,2026-11-30,21:00 - 22:00,1000000,Booked
 1064_2352_22:00,1064,Avion Sports Center,2352,Field B,2026-11-30,22:00 - 23:00,1000000,Available
-1064_2352_23:00,1064,Avion Sports Center,2352,Field B,2026-11-30,23:00 - 00:00,1000000,Available
 1064_1885_11:00,1064,Avion Sports Center,1885,Biru 1,2026-11-30,11:00 - 12:00,180000,Available
 1064_1885_12:00,1064,Avion Sports Center,1885,Biru 1,2026-11-30,12:00 - 13:00,180000,Available
 1064_1885_13:00,1064,Avion Sports Center,1885,Biru 1,2026-11-30,13:00 - 14:00,180000,Available
@@ -5865,7 +5729,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1064_1885_20:00,1064,Avion Sports Center,1885,Biru 1,2026-11-30,20:00 - 21:00,300000,Available
 1064_1885_21:00,1064,Avion Sports Center,1885,Biru 1,2026-11-30,21:00 - 22:00,280000,Available
 1064_1885_22:00,1064,Avion Sports Center,1885,Biru 1,2026-11-30,22:00 - 23:00,250000,Available
-1064_1885_23:00,1064,Avion Sports Center,1885,Biru 1,2026-11-30,23:00 - 00:00,250000,Available
 1064_2354_11:00,1064,Avion Sports Center,2354,Biru 2,2026-11-30,11:00 - 12:00,180000,Available
 1064_2354_12:00,1064,Avion Sports Center,2354,Biru 2,2026-11-30,12:00 - 13:00,180000,Available
 1064_2354_13:00,1064,Avion Sports Center,2354,Biru 2,2026-11-30,13:00 - 14:00,180000,Available
@@ -5878,7 +5741,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1064_2354_20:00,1064,Avion Sports Center,2354,Biru 2,2026-11-30,20:00 - 21:00,300000,Available
 1064_2354_21:00,1064,Avion Sports Center,2354,Biru 2,2026-11-30,21:00 - 22:00,280000,Available
 1064_2354_22:00,1064,Avion Sports Center,2354,Biru 2,2026-11-30,22:00 - 23:00,250000,Available
-1064_2354_23:00,1064,Avion Sports Center,2354,Biru 2,2026-11-30,23:00 - 00:00,250000,Available
 1064_2355_11:00,1064,Avion Sports Center,2355,Biru 3,2026-11-30,11:00 - 12:00,180000,Available
 1064_2355_12:00,1064,Avion Sports Center,2355,Biru 3,2026-11-30,12:00 - 13:00,180000,Available
 1064_2355_13:00,1064,Avion Sports Center,2355,Biru 3,2026-11-30,13:00 - 14:00,180000,Available
@@ -5891,7 +5753,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1064_2355_20:00,1064,Avion Sports Center,2355,Biru 3,2026-11-30,20:00 - 21:00,300000,Available
 1064_2355_21:00,1064,Avion Sports Center,2355,Biru 3,2026-11-30,21:00 - 22:00,280000,Available
 1064_2355_22:00,1064,Avion Sports Center,2355,Biru 3,2026-11-30,22:00 - 23:00,250000,Available
-1064_2355_23:00,1064,Avion Sports Center,2355,Biru 3,2026-11-30,23:00 - 00:00,250000,Available
 1064_2356_11:00,1064,Avion Sports Center,2356,Biru 4,2026-11-30,11:00 - 12:00,180000,Available
 1064_2356_12:00,1064,Avion Sports Center,2356,Biru 4,2026-11-30,12:00 - 13:00,180000,Available
 1064_2356_13:00,1064,Avion Sports Center,2356,Biru 4,2026-11-30,13:00 - 14:00,180000,Available
@@ -5904,7 +5765,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1064_2356_20:00,1064,Avion Sports Center,2356,Biru 4,2026-11-30,20:00 - 21:00,300000,Available
 1064_2356_21:00,1064,Avion Sports Center,2356,Biru 4,2026-11-30,21:00 - 22:00,280000,Available
 1064_2356_22:00,1064,Avion Sports Center,2356,Biru 4,2026-11-30,22:00 - 23:00,250000,Available
-1064_2356_23:00,1064,Avion Sports Center,2356,Biru 4,2026-11-30,23:00 - 00:00,250000,Available
 1064_1879_11:00,1064,Avion Sports Center,1879,Hijau 1,2026-11-30,11:00 - 12:00,180000,Available
 1064_1879_12:00,1064,Avion Sports Center,1879,Hijau 1,2026-11-30,12:00 - 13:00,180000,Available
 1064_1879_13:00,1064,Avion Sports Center,1879,Hijau 1,2026-11-30,13:00 - 14:00,180000,Available
@@ -5917,7 +5777,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1064_1879_20:00,1064,Avion Sports Center,1879,Hijau 1,2026-11-30,20:00 - 21:00,300000,Available
 1064_1879_21:00,1064,Avion Sports Center,1879,Hijau 1,2026-11-30,21:00 - 22:00,280000,Available
 1064_1879_22:00,1064,Avion Sports Center,1879,Hijau 1,2026-11-30,22:00 - 23:00,250000,Booked
-1064_1879_23:00,1064,Avion Sports Center,1879,Hijau 1,2026-11-30,23:00 - 00:00,250000,Booked
 1064_1880_11:00,1064,Avion Sports Center,1880,Hijau 2,2026-11-30,11:00 - 12:00,180000,Available
 1064_1880_12:00,1064,Avion Sports Center,1880,Hijau 2,2026-11-30,12:00 - 13:00,180000,Available
 1064_1880_13:00,1064,Avion Sports Center,1880,Hijau 2,2026-11-30,13:00 - 14:00,180000,Available
@@ -5930,7 +5789,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1064_1880_20:00,1064,Avion Sports Center,1880,Hijau 2,2026-11-30,20:00 - 21:00,300000,Available
 1064_1880_21:00,1064,Avion Sports Center,1880,Hijau 2,2026-11-30,21:00 - 22:00,280000,Available
 1064_1880_22:00,1064,Avion Sports Center,1880,Hijau 2,2026-11-30,22:00 - 23:00,250000,Booked
-1064_1880_23:00,1064,Avion Sports Center,1880,Hijau 2,2026-11-30,23:00 - 00:00,250000,Booked
 2235_4832_11:00,2235,Padre Padel Duri Kosambi,4832,Court 1 - Terracotta,2026-11-30,11:00 - 12:00,150000,Available
 2235_4832_12:00,2235,Padre Padel Duri Kosambi,4832,Court 1 - Terracotta,2026-11-30,12:00 - 13:00,99000,Available
 2235_4832_13:00,2235,Padre Padel Duri Kosambi,4832,Court 1 - Terracotta,2026-11-30,13:00 - 14:00,99000,Available
@@ -5943,7 +5801,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2235_4832_20:00,2235,Padre Padel Duri Kosambi,4832,Court 1 - Terracotta,2026-11-30,20:00 - 21:00,250000,Booked
 2235_4832_21:00,2235,Padre Padel Duri Kosambi,4832,Court 1 - Terracotta,2026-11-30,21:00 - 22:00,250000,Available
 2235_4832_22:00,2235,Padre Padel Duri Kosambi,4832,Court 1 - Terracotta,2026-11-30,22:00 - 23:00,150000,Available
-2235_4832_23:00,2235,Padre Padel Duri Kosambi,4832,Court 1 - Terracotta,2026-11-30,23:00 - 00:00,150000,Available
 2235_5602_11:00,2235,Padre Padel Duri Kosambi,5602,Court 2 - Blue,2026-11-30,11:00 - 12:00,150000,Available
 2235_5602_12:00,2235,Padre Padel Duri Kosambi,5602,Court 2 - Blue,2026-11-30,12:00 - 13:00,99000,Available
 2235_5602_13:00,2235,Padre Padel Duri Kosambi,5602,Court 2 - Blue,2026-11-30,13:00 - 14:00,99000,Available
@@ -5956,7 +5813,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2235_5602_20:00,2235,Padre Padel Duri Kosambi,5602,Court 2 - Blue,2026-11-30,20:00 - 21:00,250000,Booked
 2235_5602_21:00,2235,Padre Padel Duri Kosambi,5602,Court 2 - Blue,2026-11-30,21:00 - 22:00,250000,Available
 2235_5602_22:00,2235,Padre Padel Duri Kosambi,5602,Court 2 - Blue,2026-11-30,22:00 - 23:00,150000,Available
-2235_5602_23:00,2235,Padre Padel Duri Kosambi,5602,Court 2 - Blue,2026-11-30,23:00 - 00:00,150000,Available
 2235_5603_11:00,2235,Padre Padel Duri Kosambi,5603,Court 3 - Blue,2026-11-30,11:00 - 12:00,150000,Available
 2235_5603_12:00,2235,Padre Padel Duri Kosambi,5603,Court 3 - Blue,2026-11-30,12:00 - 13:00,99000,Available
 2235_5603_13:00,2235,Padre Padel Duri Kosambi,5603,Court 3 - Blue,2026-11-30,13:00 - 14:00,99000,Available
@@ -5969,7 +5825,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2235_5603_20:00,2235,Padre Padel Duri Kosambi,5603,Court 3 - Blue,2026-11-30,20:00 - 21:00,250000,Booked
 2235_5603_21:00,2235,Padre Padel Duri Kosambi,5603,Court 3 - Blue,2026-11-30,21:00 - 22:00,250000,Available
 2235_5603_22:00,2235,Padre Padel Duri Kosambi,5603,Court 3 - Blue,2026-11-30,22:00 - 23:00,150000,Available
-2235_5603_23:00,2235,Padre Padel Duri Kosambi,5603,Court 3 - Blue,2026-11-30,23:00 - 00:00,150000,Available
 2235_5604_11:00,2235,Padre Padel Duri Kosambi,5604,Court 4 - Terracotta,2026-11-30,11:00 - 12:00,150000,Available
 2235_5604_12:00,2235,Padre Padel Duri Kosambi,5604,Court 4 - Terracotta,2026-11-30,12:00 - 13:00,99000,Available
 2235_5604_13:00,2235,Padre Padel Duri Kosambi,5604,Court 4 - Terracotta,2026-11-30,13:00 - 14:00,99000,Available
@@ -5982,7 +5837,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2235_5604_20:00,2235,Padre Padel Duri Kosambi,5604,Court 4 - Terracotta,2026-11-30,20:00 - 21:00,250000,Booked
 2235_5604_21:00,2235,Padre Padel Duri Kosambi,5604,Court 4 - Terracotta,2026-11-30,21:00 - 22:00,250000,Available
 2235_5604_22:00,2235,Padre Padel Duri Kosambi,5604,Court 4 - Terracotta,2026-11-30,22:00 - 23:00,150000,Available
-2235_5604_23:00,2235,Padre Padel Duri Kosambi,5604,Court 4 - Terracotta,2026-11-30,23:00 - 00:00,150000,Available
 2800_12664_11:00,2800,Sunrise Padel - Sunrise Garden,12664,Table 01,2026-11-30,11:00 - 12:00,50000,Available
 2800_12664_12:00,2800,Sunrise Padel - Sunrise Garden,12664,Table 01,2026-11-30,12:00 - 13:00,50000,Available
 2800_12664_13:00,2800,Sunrise Padel - Sunrise Garden,12664,Table 01,2026-11-30,13:00 - 14:00,50000,Available
@@ -6061,7 +5915,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1812_3895_20:00,1812,Terra Padel Court,3895,Court A,2026-11-30,20:00 - 21:00,199000,Available
 1812_3895_21:00,1812,Terra Padel Court,3895,Court A,2026-11-30,21:00 - 22:00,199000,Available
 1812_3895_22:00,1812,Terra Padel Court,3895,Court A,2026-11-30,22:00 - 23:00,99000,Available
-1812_3895_23:00,1812,Terra Padel Court,3895,Court A,2026-11-30,23:00 - 00:00,99000,Available
 1812_7091_11:00,1812,Terra Padel Court,7091,Court B,2026-11-30,11:00 - 12:00,99000,Available
 1812_7091_12:00,1812,Terra Padel Court,7091,Court B,2026-11-30,12:00 - 13:00,99000,Available
 1812_7091_13:00,1812,Terra Padel Court,7091,Court B,2026-11-30,13:00 - 14:00,99000,Available
@@ -6074,7 +5927,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1812_7091_20:00,1812,Terra Padel Court,7091,Court B,2026-11-30,20:00 - 21:00,199000,Available
 1812_7091_21:00,1812,Terra Padel Court,7091,Court B,2026-11-30,21:00 - 22:00,199000,Available
 1812_7091_22:00,1812,Terra Padel Court,7091,Court B,2026-11-30,22:00 - 23:00,99000,Available
-1812_7091_23:00,1812,Terra Padel Court,7091,Court B,2026-11-30,23:00 - 00:00,99000,Available
 4452_11654_11:00,4452,Athena Arena,11654,Lapangan 1,2026-11-30,11:00 - 12:00,125000,Available
 4452_11654_12:00,4452,Athena Arena,11654,Lapangan 1,2026-11-30,12:00 - 13:00,125000,Available
 4452_11654_13:00,4452,Athena Arena,11654,Lapangan 1,2026-11-30,13:00 - 14:00,125000,Available
@@ -6087,7 +5939,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 4452_11654_20:00,4452,Athena Arena,11654,Lapangan 1,2026-11-30,20:00 - 21:00,200000,Available
 4452_11654_21:00,4452,Athena Arena,11654,Lapangan 1,2026-11-30,21:00 - 22:00,200000,Available
 4452_11654_22:00,4452,Athena Arena,11654,Lapangan 1,2026-11-30,22:00 - 23:00,150000,Available
-4452_11654_23:00,4452,Athena Arena,11654,Lapangan 1,2026-11-30,23:00 - 00:00,150000,Available
 4452_11732_11:00,4452,Athena Arena,11732,Lapangan 2,2026-11-30,11:00 - 12:00,125000,Available
 4452_11732_12:00,4452,Athena Arena,11732,Lapangan 2,2026-11-30,12:00 - 13:00,125000,Available
 4452_11732_13:00,4452,Athena Arena,11732,Lapangan 2,2026-11-30,13:00 - 14:00,125000,Available
@@ -6100,7 +5951,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 4452_11732_20:00,4452,Athena Arena,11732,Lapangan 2,2026-11-30,20:00 - 21:00,200000,Available
 4452_11732_21:00,4452,Athena Arena,11732,Lapangan 2,2026-11-30,21:00 - 22:00,200000,Available
 4452_11732_22:00,4452,Athena Arena,11732,Lapangan 2,2026-11-30,22:00 - 23:00,150000,Available
-4452_11732_23:00,4452,Athena Arena,11732,Lapangan 2,2026-11-30,23:00 - 00:00,150000,Available
 4452_11733_11:00,4452,Athena Arena,11733,Lapangan 3,2026-11-30,11:00 - 12:00,125000,Available
 4452_11733_12:00,4452,Athena Arena,11733,Lapangan 3,2026-11-30,12:00 - 13:00,125000,Available
 4452_11733_13:00,4452,Athena Arena,11733,Lapangan 3,2026-11-30,13:00 - 14:00,125000,Available
@@ -6113,7 +5963,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 4452_11733_20:00,4452,Athena Arena,11733,Lapangan 3,2026-11-30,20:00 - 21:00,200000,Available
 4452_11733_21:00,4452,Athena Arena,11733,Lapangan 3,2026-11-30,21:00 - 22:00,200000,Available
 4452_11733_22:00,4452,Athena Arena,11733,Lapangan 3,2026-11-30,22:00 - 23:00,150000,Available
-4452_11733_23:00,4452,Athena Arena,11733,Lapangan 3,2026-11-30,23:00 - 00:00,150000,Available
 2318_13415_11:00,2318,Vamos Arena Indonesia,13415,Mahjong Table 1,2026-11-30,11:00 - 12:00,100000,Available
 2318_13415_12:00,2318,Vamos Arena Indonesia,13415,Mahjong Table 1,2026-11-30,12:00 - 13:00,100000,Available
 2318_13415_13:00,2318,Vamos Arena Indonesia,13415,Mahjong Table 1,2026-11-30,13:00 - 14:00,100000,Available
@@ -6126,7 +5975,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2318_13415_20:00,2318,Vamos Arena Indonesia,13415,Mahjong Table 1,2026-11-30,20:00 - 21:00,100000,Available
 2318_13415_21:00,2318,Vamos Arena Indonesia,13415,Mahjong Table 1,2026-11-30,21:00 - 22:00,100000,Available
 2318_13415_22:00,2318,Vamos Arena Indonesia,13415,Mahjong Table 1,2026-11-30,22:00 - 23:00,100000,Available
-2318_13415_23:00,2318,Vamos Arena Indonesia,13415,Mahjong Table 1,2026-11-30,23:00 - 00:00,100000,Available
 2318_13416_11:00,2318,Vamos Arena Indonesia,13416,Mahjong Table 2,2026-11-30,11:00 - 12:00,100000,Available
 2318_13416_12:00,2318,Vamos Arena Indonesia,13416,Mahjong Table 2,2026-11-30,12:00 - 13:00,100000,Available
 2318_13416_13:00,2318,Vamos Arena Indonesia,13416,Mahjong Table 2,2026-11-30,13:00 - 14:00,100000,Available
@@ -6139,7 +5987,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2318_13416_20:00,2318,Vamos Arena Indonesia,13416,Mahjong Table 2,2026-11-30,20:00 - 21:00,100000,Available
 2318_13416_21:00,2318,Vamos Arena Indonesia,13416,Mahjong Table 2,2026-11-30,21:00 - 22:00,100000,Available
 2318_13416_22:00,2318,Vamos Arena Indonesia,13416,Mahjong Table 2,2026-11-30,22:00 - 23:00,100000,Available
-2318_13416_23:00,2318,Vamos Arena Indonesia,13416,Mahjong Table 2,2026-11-30,23:00 - 00:00,100000,Available
 2318_13417_11:00,2318,Vamos Arena Indonesia,13417,Mahjong Table 3,2026-11-30,11:00 - 12:00,100000,Available
 2318_13417_12:00,2318,Vamos Arena Indonesia,13417,Mahjong Table 3,2026-11-30,12:00 - 13:00,100000,Available
 2318_13417_13:00,2318,Vamos Arena Indonesia,13417,Mahjong Table 3,2026-11-30,13:00 - 14:00,100000,Available
@@ -6152,7 +5999,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2318_13417_20:00,2318,Vamos Arena Indonesia,13417,Mahjong Table 3,2026-11-30,20:00 - 21:00,100000,Available
 2318_13417_21:00,2318,Vamos Arena Indonesia,13417,Mahjong Table 3,2026-11-30,21:00 - 22:00,100000,Available
 2318_13417_22:00,2318,Vamos Arena Indonesia,13417,Mahjong Table 3,2026-11-30,22:00 - 23:00,100000,Available
-2318_13417_23:00,2318,Vamos Arena Indonesia,13417,Mahjong Table 3,2026-11-30,23:00 - 00:00,100000,Available
 2318_4891_11:00,2318,Vamos Arena Indonesia,4891,OCTO CIMB Outdoor,2026-11-30,11:00 - 12:00,199000,Available
 2318_4891_12:00,2318,Vamos Arena Indonesia,4891,OCTO CIMB Outdoor,2026-11-30,12:00 - 13:00,199000,Available
 2318_4891_13:00,2318,Vamos Arena Indonesia,4891,OCTO CIMB Outdoor,2026-11-30,13:00 - 14:00,199000,Available
@@ -6165,7 +6011,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2318_4891_20:00,2318,Vamos Arena Indonesia,4891,OCTO CIMB Outdoor,2026-11-30,20:00 - 21:00,350000,Available
 2318_4891_21:00,2318,Vamos Arena Indonesia,4891,OCTO CIMB Outdoor,2026-11-30,21:00 - 22:00,350000,Available
 2318_4891_22:00,2318,Vamos Arena Indonesia,4891,OCTO CIMB Outdoor,2026-11-30,22:00 - 23:00,350000,Available
-2318_4891_23:00,2318,Vamos Arena Indonesia,4891,OCTO CIMB Outdoor,2026-11-30,23:00 - 00:00,350000,Available
 2318_4892_11:00,2318,Vamos Arena Indonesia,4892,CIMB OCTO Indoor 1,2026-11-30,11:00 - 12:00,199000,Available
 2318_4892_12:00,2318,Vamos Arena Indonesia,4892,CIMB OCTO Indoor 1,2026-11-30,12:00 - 13:00,199000,Available
 2318_4892_13:00,2318,Vamos Arena Indonesia,4892,CIMB OCTO Indoor 1,2026-11-30,13:00 - 14:00,199000,Available
@@ -6178,7 +6023,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2318_4892_20:00,2318,Vamos Arena Indonesia,4892,CIMB OCTO Indoor 1,2026-11-30,20:00 - 21:00,350000,Booked
 2318_4892_21:00,2318,Vamos Arena Indonesia,4892,CIMB OCTO Indoor 1,2026-11-30,21:00 - 22:00,350000,Available
 2318_4892_22:00,2318,Vamos Arena Indonesia,4892,CIMB OCTO Indoor 1,2026-11-30,22:00 - 23:00,199000,Available
-2318_4892_23:00,2318,Vamos Arena Indonesia,4892,CIMB OCTO Indoor 1,2026-11-30,23:00 - 00:00,199000,Available
 2318_10172_11:00,2318,Vamos Arena Indonesia,10172,CIMB OCTO Indoor 2,2026-11-30,11:00 - 12:00,199000,Available
 2318_10172_12:00,2318,Vamos Arena Indonesia,10172,CIMB OCTO Indoor 2,2026-11-30,12:00 - 13:00,199000,Available
 2318_10172_13:00,2318,Vamos Arena Indonesia,10172,CIMB OCTO Indoor 2,2026-11-30,13:00 - 14:00,199000,Available
@@ -6191,7 +6035,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2318_10172_20:00,2318,Vamos Arena Indonesia,10172,CIMB OCTO Indoor 2,2026-11-30,20:00 - 21:00,350000,Booked
 2318_10172_21:00,2318,Vamos Arena Indonesia,10172,CIMB OCTO Indoor 2,2026-11-30,21:00 - 22:00,350000,Available
 2318_10172_22:00,2318,Vamos Arena Indonesia,10172,CIMB OCTO Indoor 2,2026-11-30,22:00 - 23:00,199000,Available
-2318_10172_23:00,2318,Vamos Arena Indonesia,10172,CIMB OCTO Indoor 2,2026-11-30,23:00 - 00:00,199000,Available
 2318_4896_11:00,2318,Vamos Arena Indonesia,4896,Boss Mobil Main Court,2026-11-30,11:00 - 12:00,199000,Available
 2318_4896_12:00,2318,Vamos Arena Indonesia,4896,Boss Mobil Main Court,2026-11-30,12:00 - 13:00,199000,Available
 2318_4896_13:00,2318,Vamos Arena Indonesia,4896,Boss Mobil Main Court,2026-11-30,13:00 - 14:00,199000,Available
@@ -6204,7 +6047,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2318_4896_20:00,2318,Vamos Arena Indonesia,4896,Boss Mobil Main Court,2026-11-30,20:00 - 21:00,350000,Booked
 2318_4896_21:00,2318,Vamos Arena Indonesia,4896,Boss Mobil Main Court,2026-11-30,21:00 - 22:00,350000,Available
 2318_4896_22:00,2318,Vamos Arena Indonesia,4896,Boss Mobil Main Court,2026-11-30,22:00 - 23:00,199000,Available
-2318_4896_23:00,2318,Vamos Arena Indonesia,4896,Boss Mobil Main Court,2026-11-30,23:00 - 00:00,199000,Available
 2318_10175_11:00,2318,Vamos Arena Indonesia,10175,BIOAQUA Indoor 3,2026-11-30,11:00 - 12:00,199000,Available
 2318_10175_12:00,2318,Vamos Arena Indonesia,10175,BIOAQUA Indoor 3,2026-11-30,12:00 - 13:00,199000,Available
 2318_10175_13:00,2318,Vamos Arena Indonesia,10175,BIOAQUA Indoor 3,2026-11-30,13:00 - 14:00,199000,Available
@@ -6217,7 +6059,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2318_10175_20:00,2318,Vamos Arena Indonesia,10175,BIOAQUA Indoor 3,2026-11-30,20:00 - 21:00,350000,Booked
 2318_10175_21:00,2318,Vamos Arena Indonesia,10175,BIOAQUA Indoor 3,2026-11-30,21:00 - 22:00,350000,Available
 2318_10175_22:00,2318,Vamos Arena Indonesia,10175,BIOAQUA Indoor 3,2026-11-30,22:00 - 23:00,199000,Available
-2318_10175_23:00,2318,Vamos Arena Indonesia,10175,BIOAQUA Indoor 3,2026-11-30,23:00 - 00:00,199000,Available
 2318_10176_11:00,2318,Vamos Arena Indonesia,10176,AQUVIVA Indoor 4,2026-11-30,11:00 - 12:00,199000,Available
 2318_10176_12:00,2318,Vamos Arena Indonesia,10176,AQUVIVA Indoor 4,2026-11-30,12:00 - 13:00,199000,Available
 2318_10176_13:00,2318,Vamos Arena Indonesia,10176,AQUVIVA Indoor 4,2026-11-30,13:00 - 14:00,199000,Available
@@ -6230,7 +6071,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2318_10176_20:00,2318,Vamos Arena Indonesia,10176,AQUVIVA Indoor 4,2026-11-30,20:00 - 21:00,350000,Booked
 2318_10176_21:00,2318,Vamos Arena Indonesia,10176,AQUVIVA Indoor 4,2026-11-30,21:00 - 22:00,350000,Available
 2318_10176_22:00,2318,Vamos Arena Indonesia,10176,AQUVIVA Indoor 4,2026-11-30,22:00 - 23:00,199000,Available
-2318_10176_23:00,2318,Vamos Arena Indonesia,10176,AQUVIVA Indoor 4,2026-11-30,23:00 - 00:00,199000,Available
 2318_10177_11:00,2318,Vamos Arena Indonesia,10177,BALIHAI Indoor 5,2026-11-30,11:00 - 12:00,199000,Available
 2318_10177_12:00,2318,Vamos Arena Indonesia,10177,BALIHAI Indoor 5,2026-11-30,12:00 - 13:00,199000,Available
 2318_10177_13:00,2318,Vamos Arena Indonesia,10177,BALIHAI Indoor 5,2026-11-30,13:00 - 14:00,199000,Available
@@ -6243,7 +6083,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2318_10177_20:00,2318,Vamos Arena Indonesia,10177,BALIHAI Indoor 5,2026-11-30,20:00 - 21:00,350000,Booked
 2318_10177_21:00,2318,Vamos Arena Indonesia,10177,BALIHAI Indoor 5,2026-11-30,21:00 - 22:00,350000,Available
 2318_10177_22:00,2318,Vamos Arena Indonesia,10177,BALIHAI Indoor 5,2026-11-30,22:00 - 23:00,199000,Available
-2318_10177_23:00,2318,Vamos Arena Indonesia,10177,BALIHAI Indoor 5,2026-11-30,23:00 - 00:00,199000,Available
 2318_10178_11:00,2318,Vamos Arena Indonesia,10178,ELITE SKIN Indoor 6,2026-11-30,11:00 - 12:00,199000,Available
 2318_10178_12:00,2318,Vamos Arena Indonesia,10178,ELITE SKIN Indoor 6,2026-11-30,12:00 - 13:00,199000,Available
 2318_10178_13:00,2318,Vamos Arena Indonesia,10178,ELITE SKIN Indoor 6,2026-11-30,13:00 - 14:00,199000,Available
@@ -6256,7 +6095,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2318_10178_20:00,2318,Vamos Arena Indonesia,10178,ELITE SKIN Indoor 6,2026-11-30,20:00 - 21:00,350000,Booked
 2318_10178_21:00,2318,Vamos Arena Indonesia,10178,ELITE SKIN Indoor 6,2026-11-30,21:00 - 22:00,350000,Available
 2318_10178_22:00,2318,Vamos Arena Indonesia,10178,ELITE SKIN Indoor 6,2026-11-30,22:00 - 23:00,199000,Available
-2318_10178_23:00,2318,Vamos Arena Indonesia,10178,ELITE SKIN Indoor 6,2026-11-30,23:00 - 00:00,199000,Available
 2318_10173_11:00,2318,Vamos Arena Indonesia,10173,CIMB OCTO Indoor 7,2026-11-30,11:00 - 12:00,199000,Available
 2318_10173_12:00,2318,Vamos Arena Indonesia,10173,CIMB OCTO Indoor 7,2026-11-30,12:00 - 13:00,199000,Available
 2318_10173_13:00,2318,Vamos Arena Indonesia,10173,CIMB OCTO Indoor 7,2026-11-30,13:00 - 14:00,199000,Available
@@ -6269,7 +6107,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2318_10173_20:00,2318,Vamos Arena Indonesia,10173,CIMB OCTO Indoor 7,2026-11-30,20:00 - 21:00,350000,Booked
 2318_10173_21:00,2318,Vamos Arena Indonesia,10173,CIMB OCTO Indoor 7,2026-11-30,21:00 - 22:00,350000,Available
 2318_10173_22:00,2318,Vamos Arena Indonesia,10173,CIMB OCTO Indoor 7,2026-11-30,22:00 - 23:00,199000,Available
-2318_10173_23:00,2318,Vamos Arena Indonesia,10173,CIMB OCTO Indoor 7,2026-11-30,23:00 - 00:00,199000,Available
 2318_10174_11:00,2318,Vamos Arena Indonesia,10174,CIMB OCTO Indoor 8,2026-11-30,11:00 - 12:00,199000,Available
 2318_10174_12:00,2318,Vamos Arena Indonesia,10174,CIMB OCTO Indoor 8,2026-11-30,12:00 - 13:00,199000,Available
 2318_10174_13:00,2318,Vamos Arena Indonesia,10174,CIMB OCTO Indoor 8,2026-11-30,13:00 - 14:00,199000,Available
@@ -6282,7 +6119,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2318_10174_20:00,2318,Vamos Arena Indonesia,10174,CIMB OCTO Indoor 8,2026-11-30,20:00 - 21:00,350000,Booked
 2318_10174_21:00,2318,Vamos Arena Indonesia,10174,CIMB OCTO Indoor 8,2026-11-30,21:00 - 22:00,350000,Available
 2318_10174_22:00,2318,Vamos Arena Indonesia,10174,CIMB OCTO Indoor 8,2026-11-30,22:00 - 23:00,199000,Available
-2318_10174_23:00,2318,Vamos Arena Indonesia,10174,CIMB OCTO Indoor 8,2026-11-30,23:00 - 00:00,199000,Available
 3802_9395_11:00,3802,Dash Padel House,9395,Court A,2026-11-30,11:00 - 12:00,149000,Available
 3802_9395_12:00,3802,Dash Padel House,9395,Court A,2026-11-30,12:00 - 13:00,149000,Available
 3802_9395_13:00,3802,Dash Padel House,9395,Court A,2026-11-30,13:00 - 14:00,149000,Booked
@@ -6538,7 +6374,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1542_6003_20:00,1542,Stone Padel - Citra Garden City,6003,Court 1,2026-11-30,20:00 - 21:00,200000,Booked
 1542_6003_21:00,1542,Stone Padel - Citra Garden City,6003,Court 1,2026-11-30,21:00 - 22:00,200000,Available
 1542_6003_22:00,1542,Stone Padel - Citra Garden City,6003,Court 1,2026-11-30,22:00 - 23:00,100000,Available
-1542_6003_23:00,1542,Stone Padel - Citra Garden City,6003,Court 1,2026-11-30,23:00 - 00:00,100000,Available
 1542_6004_11:00,1542,Stone Padel - Citra Garden City,6004,Court 2,2026-11-30,11:00 - 12:00,100000,Available
 1542_6004_12:00,1542,Stone Padel - Citra Garden City,6004,Court 2,2026-11-30,12:00 - 13:00,100000,Available
 1542_6004_13:00,1542,Stone Padel - Citra Garden City,6004,Court 2,2026-11-30,13:00 - 14:00,100000,Available
@@ -6551,7 +6386,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1542_6004_20:00,1542,Stone Padel - Citra Garden City,6004,Court 2,2026-11-30,20:00 - 21:00,200000,Booked
 1542_6004_21:00,1542,Stone Padel - Citra Garden City,6004,Court 2,2026-11-30,21:00 - 22:00,200000,Available
 1542_6004_22:00,1542,Stone Padel - Citra Garden City,6004,Court 2,2026-11-30,22:00 - 23:00,100000,Available
-1542_6004_23:00,1542,Stone Padel - Citra Garden City,6004,Court 2,2026-11-30,23:00 - 00:00,100000,Available
 1542_6005_11:00,1542,Stone Padel - Citra Garden City,6005,Court 3,2026-11-30,11:00 - 12:00,100000,Available
 1542_6005_12:00,1542,Stone Padel - Citra Garden City,6005,Court 3,2026-11-30,12:00 - 13:00,100000,Available
 1542_6005_13:00,1542,Stone Padel - Citra Garden City,6005,Court 3,2026-11-30,13:00 - 14:00,100000,Available
@@ -6564,7 +6398,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1542_6005_20:00,1542,Stone Padel - Citra Garden City,6005,Court 3,2026-11-30,20:00 - 21:00,200000,Available
 1542_6005_21:00,1542,Stone Padel - Citra Garden City,6005,Court 3,2026-11-30,21:00 - 22:00,200000,Available
 1542_6005_22:00,1542,Stone Padel - Citra Garden City,6005,Court 3,2026-11-30,22:00 - 23:00,100000,Available
-1542_6005_23:00,1542,Stone Padel - Citra Garden City,6005,Court 3,2026-11-30,23:00 - 00:00,100000,Available
 1542_3115_11:00,1542,Stone Padel - Citra Garden City,3115,Private Court,2026-11-30,11:00 - 12:00,100000,Available
 1542_3115_12:00,1542,Stone Padel - Citra Garden City,3115,Private Court,2026-11-30,12:00 - 13:00,100000,Available
 1542_3115_13:00,1542,Stone Padel - Citra Garden City,3115,Private Court,2026-11-30,13:00 - 14:00,100000,Available
@@ -6577,7 +6410,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1542_3115_20:00,1542,Stone Padel - Citra Garden City,3115,Private Court,2026-11-30,20:00 - 21:00,200000,Available
 1542_3115_21:00,1542,Stone Padel - Citra Garden City,3115,Private Court,2026-11-30,21:00 - 22:00,200000,Available
 1542_3115_22:00,1542,Stone Padel - Citra Garden City,3115,Private Court,2026-11-30,22:00 - 23:00,100000,Booked
-1542_3115_23:00,1542,Stone Padel - Citra Garden City,3115,Private Court,2026-11-30,23:00 - 00:00,100000,Booked
 1542_13784_12:00,1542,Stone Padel - Citra Garden City,13784,Table 1 Non Smoking,2026-11-30,12:00 - 14:00,100000,Available
 1542_13784_14:00,1542,Stone Padel - Citra Garden City,13784,Table 1 Non Smoking,2026-11-30,14:00 - 16:00,100000,Available
 1542_13784_16:00,1542,Stone Padel - Citra Garden City,13784,Table 1 Non Smoking,2026-11-30,16:00 - 18:00,100000,Available
@@ -6676,7 +6508,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2779_6299_20:00,2779,Zplay Padel,6299,Zplay Padel,2026-11-30,20:00 - 21:00,145000,Booked
 2779_6299_21:00,2779,Zplay Padel,6299,Zplay Padel,2026-11-30,21:00 - 22:00,145000,Booked
 2779_6299_22:00,2779,Zplay Padel,6299,Zplay Padel,2026-11-30,22:00 - 23:00,145000,Available
-2779_6299_23:00,2779,Zplay Padel,6299,Zplay Padel,2026-11-30,23:00 - 00:00,145000,Available
 2779_8046_11:00,2779,Zplay Padel,8046,Lapangan Pickle 1,2026-11-30,11:00 - 12:00,65000,Available
 2779_8046_12:00,2779,Zplay Padel,8046,Lapangan Pickle 1,2026-11-30,12:00 - 13:00,65000,Available
 2779_8046_13:00,2779,Zplay Padel,8046,Lapangan Pickle 1,2026-11-30,13:00 - 14:00,65000,Available
@@ -6689,7 +6520,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2779_8046_20:00,2779,Zplay Padel,8046,Lapangan Pickle 1,2026-11-30,20:00 - 21:00,80000,Available
 2779_8046_21:00,2779,Zplay Padel,8046,Lapangan Pickle 1,2026-11-30,21:00 - 22:00,80000,Available
 2779_8046_22:00,2779,Zplay Padel,8046,Lapangan Pickle 1,2026-11-30,22:00 - 23:00,80000,Available
-2779_8046_23:00,2779,Zplay Padel,8046,Lapangan Pickle 1,2026-11-30,23:00 - 00:00,80000,Available
 2779_8047_11:00,2779,Zplay Padel,8047,Lapangan Pickle 2,2026-11-30,11:00 - 12:00,65000,Available
 2779_8047_12:00,2779,Zplay Padel,8047,Lapangan Pickle 2,2026-11-30,12:00 - 13:00,65000,Available
 2779_8047_13:00,2779,Zplay Padel,8047,Lapangan Pickle 2,2026-11-30,13:00 - 14:00,65000,Available
@@ -6702,7 +6532,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2779_8047_20:00,2779,Zplay Padel,8047,Lapangan Pickle 2,2026-11-30,20:00 - 21:00,80000,Available
 2779_8047_21:00,2779,Zplay Padel,8047,Lapangan Pickle 2,2026-11-30,21:00 - 22:00,80000,Available
 2779_8047_22:00,2779,Zplay Padel,8047,Lapangan Pickle 2,2026-11-30,22:00 - 23:00,80000,Available
-2779_8047_23:00,2779,Zplay Padel,8047,Lapangan Pickle 2,2026-11-30,23:00 - 00:00,80000,Available
 1268_3728_11:00,1268,Max Padel,3728,Court M,2026-11-30,11:00 - 12:00,125000,Available
 1268_3728_12:00,1268,Max Padel,3728,Court M,2026-11-30,12:00 - 13:00,125000,Available
 1268_3728_13:00,1268,Max Padel,3728,Court M,2026-11-30,13:00 - 14:00,125000,Available
@@ -6715,7 +6544,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1268_3728_20:00,1268,Max Padel,3728,Court M,2026-11-30,20:00 - 21:00,300000,Booked
 1268_3728_21:00,1268,Max Padel,3728,Court M,2026-11-30,21:00 - 22:00,300000,Available
 1268_3728_22:00,1268,Max Padel,3728,Court M,2026-11-30,22:00 - 23:00,125000,Available
-1268_3728_23:00,1268,Max Padel,3728,Court M,2026-11-30,23:00 - 00:00,125000,Available
 1268_3729_11:00,1268,Max Padel,3729,Court A,2026-11-30,11:00 - 12:00,125000,Available
 1268_3729_12:00,1268,Max Padel,3729,Court A,2026-11-30,12:00 - 13:00,125000,Available
 1268_3729_13:00,1268,Max Padel,3729,Court A,2026-11-30,13:00 - 14:00,125000,Available
@@ -6728,7 +6556,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1268_3729_20:00,1268,Max Padel,3729,Court A,2026-11-30,20:00 - 21:00,300000,Booked
 1268_3729_21:00,1268,Max Padel,3729,Court A,2026-11-30,21:00 - 22:00,300000,Available
 1268_3729_22:00,1268,Max Padel,3729,Court A,2026-11-30,22:00 - 23:00,125000,Available
-1268_3729_23:00,1268,Max Padel,3729,Court A,2026-11-30,23:00 - 00:00,125000,Available
 1268_3730_11:00,1268,Max Padel,3730,Court X,2026-11-30,11:00 - 12:00,125000,Available
 1268_3730_12:00,1268,Max Padel,3730,Court X,2026-11-30,12:00 - 13:00,125000,Available
 1268_3730_13:00,1268,Max Padel,3730,Court X,2026-11-30,13:00 - 14:00,125000,Available
@@ -6741,7 +6568,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1268_3730_20:00,1268,Max Padel,3730,Court X,2026-11-30,20:00 - 21:00,300000,Booked
 1268_3730_21:00,1268,Max Padel,3730,Court X,2026-11-30,21:00 - 22:00,300000,Available
 1268_3730_22:00,1268,Max Padel,3730,Court X,2026-11-30,22:00 - 23:00,125000,Available
-1268_3730_23:00,1268,Max Padel,3730,Court X,2026-11-30,23:00 - 00:00,125000,Available
 1268_2393_11:00,1268,Max Padel,2393,Court 1,2026-11-30,11:00 - 12:00,125000,Available
 1268_2393_12:00,1268,Max Padel,2393,Court 1,2026-11-30,12:00 - 13:00,125000,Available
 1268_2393_13:00,1268,Max Padel,2393,Court 1,2026-11-30,13:00 - 14:00,125000,Available
@@ -6754,7 +6580,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1268_2393_20:00,1268,Max Padel,2393,Court 1,2026-11-30,20:00 - 21:00,250000,Available
 1268_2393_21:00,1268,Max Padel,2393,Court 1,2026-11-30,21:00 - 22:00,250000,Available
 1268_2393_22:00,1268,Max Padel,2393,Court 1,2026-11-30,22:00 - 23:00,125000,Available
-1268_2393_23:00,1268,Max Padel,2393,Court 1,2026-11-30,23:00 - 00:00,125000,Available
 1268_2394_11:00,1268,Max Padel,2394,Court 2,2026-11-30,11:00 - 12:00,125000,Available
 1268_2394_12:00,1268,Max Padel,2394,Court 2,2026-11-30,12:00 - 13:00,125000,Available
 1268_2394_13:00,1268,Max Padel,2394,Court 2,2026-11-30,13:00 - 14:00,125000,Available
@@ -6767,7 +6592,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1268_2394_20:00,1268,Max Padel,2394,Court 2,2026-11-30,20:00 - 21:00,250000,Available
 1268_2394_21:00,1268,Max Padel,2394,Court 2,2026-11-30,21:00 - 22:00,250000,Available
 1268_2394_22:00,1268,Max Padel,2394,Court 2,2026-11-30,22:00 - 23:00,125000,Available
-1268_2394_23:00,1268,Max Padel,2394,Court 2,2026-11-30,23:00 - 00:00,125000,Available
 1268_2395_11:00,1268,Max Padel,2395,Court 3,2026-11-30,11:00 - 12:00,125000,Available
 1268_2395_12:00,1268,Max Padel,2395,Court 3,2026-11-30,12:00 - 13:00,125000,Available
 1268_2395_13:00,1268,Max Padel,2395,Court 3,2026-11-30,13:00 - 14:00,125000,Available
@@ -6780,7 +6604,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1268_2395_20:00,1268,Max Padel,2395,Court 3,2026-11-30,20:00 - 21:00,250000,Available
 1268_2395_21:00,1268,Max Padel,2395,Court 3,2026-11-30,21:00 - 22:00,250000,Available
 1268_2395_22:00,1268,Max Padel,2395,Court 3,2026-11-30,22:00 - 23:00,125000,Available
-1268_2395_23:00,1268,Max Padel,2395,Court 3,2026-11-30,23:00 - 00:00,125000,Available
 1268_2396_11:00,1268,Max Padel,2396,Court 4,2026-11-30,11:00 - 12:00,125000,Available
 1268_2396_12:00,1268,Max Padel,2396,Court 4,2026-11-30,12:00 - 13:00,125000,Available
 1268_2396_13:00,1268,Max Padel,2396,Court 4,2026-11-30,13:00 - 14:00,125000,Available
@@ -6793,7 +6616,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1268_2396_20:00,1268,Max Padel,2396,Court 4,2026-11-30,20:00 - 21:00,250000,Available
 1268_2396_21:00,1268,Max Padel,2396,Court 4,2026-11-30,21:00 - 22:00,250000,Available
 1268_2396_22:00,1268,Max Padel,2396,Court 4,2026-11-30,22:00 - 23:00,125000,Available
-1268_2396_23:00,1268,Max Padel,2396,Court 4,2026-11-30,23:00 - 00:00,125000,Available
 1679_4888_11:00,1679,IPC Padel Club Kedoya,4888,1 Blue,2026-11-30,11:00 - 12:00,150000,Available
 1679_4888_12:00,1679,IPC Padel Club Kedoya,4888,1 Blue,2026-11-30,12:00 - 13:00,150000,Available
 1679_4888_13:00,1679,IPC Padel Club Kedoya,4888,1 Blue,2026-11-30,13:00 - 14:00,150000,Available
@@ -6806,7 +6628,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1679_4888_20:00,1679,IPC Padel Club Kedoya,4888,1 Blue,2026-11-30,20:00 - 21:00,200000,Booked
 1679_4888_21:00,1679,IPC Padel Club Kedoya,4888,1 Blue,2026-11-30,21:00 - 22:00,200000,Available
 1679_4888_22:00,1679,IPC Padel Club Kedoya,4888,1 Blue,2026-11-30,22:00 - 23:00,150000,Available
-1679_4888_23:00,1679,IPC Padel Club Kedoya,4888,1 Blue,2026-11-30,23:00 - 00:00,150000,Available
 1679_6870_11:00,1679,IPC Padel Club Kedoya,6870,2 Blue,2026-11-30,11:00 - 12:00,150000,Available
 1679_6870_12:00,1679,IPC Padel Club Kedoya,6870,2 Blue,2026-11-30,12:00 - 13:00,150000,Available
 1679_6870_13:00,1679,IPC Padel Club Kedoya,6870,2 Blue,2026-11-30,13:00 - 14:00,150000,Available
@@ -6819,7 +6640,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1679_6870_20:00,1679,IPC Padel Club Kedoya,6870,2 Blue,2026-11-30,20:00 - 21:00,200000,Booked
 1679_6870_21:00,1679,IPC Padel Club Kedoya,6870,2 Blue,2026-11-30,21:00 - 22:00,200000,Booked
 1679_6870_22:00,1679,IPC Padel Club Kedoya,6870,2 Blue,2026-11-30,22:00 - 23:00,150000,Available
-1679_6870_23:00,1679,IPC Padel Club Kedoya,6870,2 Blue,2026-11-30,23:00 - 00:00,150000,Available
 1679_6871_11:00,1679,IPC Padel Club Kedoya,6871,3 Green,2026-11-30,11:00 - 12:00,150000,Available
 1679_6871_12:00,1679,IPC Padel Club Kedoya,6871,3 Green,2026-11-30,12:00 - 13:00,150000,Available
 1679_6871_13:00,1679,IPC Padel Club Kedoya,6871,3 Green,2026-11-30,13:00 - 14:00,150000,Available
@@ -6832,7 +6652,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1679_6871_20:00,1679,IPC Padel Club Kedoya,6871,3 Green,2026-11-30,20:00 - 21:00,200000,Booked
 1679_6871_21:00,1679,IPC Padel Club Kedoya,6871,3 Green,2026-11-30,21:00 - 22:00,200000,Available
 1679_6871_22:00,1679,IPC Padel Club Kedoya,6871,3 Green,2026-11-30,22:00 - 23:00,150000,Available
-1679_6871_23:00,1679,IPC Padel Club Kedoya,6871,3 Green,2026-11-30,23:00 - 00:00,150000,Available
 1679_6872_11:00,1679,IPC Padel Club Kedoya,6872,4 Green,2026-11-30,11:00 - 12:00,150000,Available
 1679_6872_12:00,1679,IPC Padel Club Kedoya,6872,4 Green,2026-11-30,12:00 - 13:00,150000,Available
 1679_6872_13:00,1679,IPC Padel Club Kedoya,6872,4 Green,2026-11-30,13:00 - 14:00,150000,Available
@@ -6845,7 +6664,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1679_6872_20:00,1679,IPC Padel Club Kedoya,6872,4 Green,2026-11-30,20:00 - 21:00,200000,Booked
 1679_6872_21:00,1679,IPC Padel Club Kedoya,6872,4 Green,2026-11-30,21:00 - 22:00,200000,Booked
 1679_6872_22:00,1679,IPC Padel Club Kedoya,6872,4 Green,2026-11-30,22:00 - 23:00,150000,Available
-1679_6872_23:00,1679,IPC Padel Club Kedoya,6872,4 Green,2026-11-30,23:00 - 00:00,150000,Available
 1679_6873_11:00,1679,IPC Padel Club Kedoya,6873,5 Terracotta,2026-11-30,11:00 - 12:00,150000,Available
 1679_6873_12:00,1679,IPC Padel Club Kedoya,6873,5 Terracotta,2026-11-30,12:00 - 13:00,150000,Available
 1679_6873_13:00,1679,IPC Padel Club Kedoya,6873,5 Terracotta,2026-11-30,13:00 - 14:00,150000,Available
@@ -6858,7 +6676,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1679_6873_20:00,1679,IPC Padel Club Kedoya,6873,5 Terracotta,2026-11-30,20:00 - 21:00,200000,Booked
 1679_6873_21:00,1679,IPC Padel Club Kedoya,6873,5 Terracotta,2026-11-30,21:00 - 22:00,200000,Available
 1679_6873_22:00,1679,IPC Padel Club Kedoya,6873,5 Terracotta,2026-11-30,22:00 - 23:00,150000,Available
-1679_6873_23:00,1679,IPC Padel Club Kedoya,6873,5 Terracotta,2026-11-30,23:00 - 00:00,150000,Available
 1679_6874_11:00,1679,IPC Padel Club Kedoya,6874,6 Terracotta,2026-11-30,11:00 - 12:00,150000,Available
 1679_6874_12:00,1679,IPC Padel Club Kedoya,6874,6 Terracotta,2026-11-30,12:00 - 13:00,150000,Available
 1679_6874_13:00,1679,IPC Padel Club Kedoya,6874,6 Terracotta,2026-11-30,13:00 - 14:00,150000,Available
@@ -6871,7 +6688,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1679_6874_20:00,1679,IPC Padel Club Kedoya,6874,6 Terracotta,2026-11-30,20:00 - 21:00,200000,Available
 1679_6874_21:00,1679,IPC Padel Club Kedoya,6874,6 Terracotta,2026-11-30,21:00 - 22:00,200000,Available
 1679_6874_22:00,1679,IPC Padel Club Kedoya,6874,6 Terracotta,2026-11-30,22:00 - 23:00,150000,Available
-1679_6874_23:00,1679,IPC Padel Club Kedoya,6874,6 Terracotta,2026-11-30,23:00 - 00:00,150000,Available
 1679_6875_11:00,1679,IPC Padel Club Kedoya,6875,7 Pink,2026-11-30,11:00 - 12:00,150000,Available
 1679_6875_12:00,1679,IPC Padel Club Kedoya,6875,7 Pink,2026-11-30,12:00 - 13:00,150000,Available
 1679_6875_13:00,1679,IPC Padel Club Kedoya,6875,7 Pink,2026-11-30,13:00 - 14:00,150000,Available
@@ -6884,7 +6700,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1679_6875_20:00,1679,IPC Padel Club Kedoya,6875,7 Pink,2026-11-30,20:00 - 21:00,200000,Available
 1679_6875_21:00,1679,IPC Padel Club Kedoya,6875,7 Pink,2026-11-30,21:00 - 22:00,200000,Available
 1679_6875_22:00,1679,IPC Padel Club Kedoya,6875,7 Pink,2026-11-30,22:00 - 23:00,150000,Available
-1679_6875_23:00,1679,IPC Padel Club Kedoya,6875,7 Pink,2026-11-30,23:00 - 00:00,150000,Available
 1679_6876_11:00,1679,IPC Padel Club Kedoya,6876,8 Pink,2026-11-30,11:00 - 12:00,150000,Available
 1679_6876_12:00,1679,IPC Padel Club Kedoya,6876,8 Pink,2026-11-30,12:00 - 13:00,150000,Available
 1679_6876_13:00,1679,IPC Padel Club Kedoya,6876,8 Pink,2026-11-30,13:00 - 14:00,150000,Available
@@ -6897,7 +6712,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1679_6876_20:00,1679,IPC Padel Club Kedoya,6876,8 Pink,2026-11-30,20:00 - 21:00,200000,Booked
 1679_6876_21:00,1679,IPC Padel Club Kedoya,6876,8 Pink,2026-11-30,21:00 - 22:00,200000,Booked
 1679_6876_22:00,1679,IPC Padel Club Kedoya,6876,8 Pink,2026-11-30,22:00 - 23:00,150000,Available
-1679_6876_23:00,1679,IPC Padel Club Kedoya,6876,8 Pink,2026-11-30,23:00 - 00:00,150000,Available
 2401_5107_11:00,2401,World Padel,5107,Alpha Court,2026-11-30,11:00 - 12:00,125000,Available
 2401_5107_12:00,2401,World Padel,5107,Alpha Court,2026-11-30,12:00 - 13:00,100000,Available
 2401_5107_13:00,2401,World Padel,5107,Alpha Court,2026-11-30,13:00 - 14:00,100000,Available
@@ -6943,7 +6757,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2983_6954_20:00,2983,YOLO Padel and Lifestyle Slipi,6954,Court 1,2026-11-30,20:00 - 21:00,275000,Booked
 2983_6954_21:00,2983,YOLO Padel and Lifestyle Slipi,6954,Court 1,2026-11-30,21:00 - 22:00,275000,Booked
 2983_6954_22:00,2983,YOLO Padel and Lifestyle Slipi,6954,Court 1,2026-11-30,22:00 - 23:00,275000,Available
-2983_6954_23:00,2983,YOLO Padel and Lifestyle Slipi,6954,Court 1,2026-11-30,23:00 - 00:00,375000,Available
 2983_6955_11:00,2983,YOLO Padel and Lifestyle Slipi,6955,Court 2,2026-11-30,11:00 - 12:00,150000,Available
 2983_6955_12:00,2983,YOLO Padel and Lifestyle Slipi,6955,Court 2,2026-11-30,12:00 - 13:00,150000,Available
 2983_6955_13:00,2983,YOLO Padel and Lifestyle Slipi,6955,Court 2,2026-11-30,13:00 - 14:00,150000,Available
@@ -6956,7 +6769,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2983_6955_20:00,2983,YOLO Padel and Lifestyle Slipi,6955,Court 2,2026-11-30,20:00 - 21:00,275000,Booked
 2983_6955_21:00,2983,YOLO Padel and Lifestyle Slipi,6955,Court 2,2026-11-30,21:00 - 22:00,275000,Booked
 2983_6955_22:00,2983,YOLO Padel and Lifestyle Slipi,6955,Court 2,2026-11-30,22:00 - 23:00,275000,Available
-2983_6955_23:00,2983,YOLO Padel and Lifestyle Slipi,6955,Court 2,2026-11-30,23:00 - 00:00,375000,Available
 3815_9419_11:00,3815,Citra Padel Club,9419,Court 1,2026-11-30,11:00 - 12:00,150000,Available
 3815_9419_12:00,3815,Citra Padel Club,9419,Court 1,2026-11-30,12:00 - 13:00,100000,Available
 3815_9419_13:00,3815,Citra Padel Club,9419,Court 1,2026-11-30,13:00 - 14:00,100000,Available
@@ -7265,7 +7077,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3351_8504_18:00,3351,DAAN MOGOT PADEL COURT,8504,Court 1,2026-11-30,18:00 - 20:00,500000,Available
 3351_8504_20:00,3351,DAAN MOGOT PADEL COURT,8504,Court 1,2026-11-30,20:00 - 22:00,500000,Available
 3351_8504_22:00,3351,DAAN MOGOT PADEL COURT,8504,Court 1,2026-11-30,22:00 - 23:00,175000,Available
-3351_8504_23:00,3351,DAAN MOGOT PADEL COURT,8504,Court 1,2026-11-30,23:00 - 00:00,175000,Available
 3351_8505_11:00,3351,DAAN MOGOT PADEL COURT,8505,Court 2,2026-11-30,11:00 - 12:00,125000,Available
 3351_8505_12:00,3351,DAAN MOGOT PADEL COURT,8505,Court 2,2026-11-30,12:00 - 13:00,125000,Available
 3351_8505_13:00,3351,DAAN MOGOT PADEL COURT,8505,Court 2,2026-11-30,13:00 - 14:00,125000,Available
@@ -7276,7 +7087,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3351_8505_18:00,3351,DAAN MOGOT PADEL COURT,8505,Court 2,2026-11-30,18:00 - 20:00,500000,Available
 3351_8505_20:00,3351,DAAN MOGOT PADEL COURT,8505,Court 2,2026-11-30,20:00 - 22:00,500000,Available
 3351_8505_22:00,3351,DAAN MOGOT PADEL COURT,8505,Court 2,2026-11-30,22:00 - 23:00,175000,Available
-3351_8505_23:00,3351,DAAN MOGOT PADEL COURT,8505,Court 2,2026-11-30,23:00 - 00:00,175000,Available
 3351_8506_11:00,3351,DAAN MOGOT PADEL COURT,8506,Court 3,2026-11-30,11:00 - 12:00,125000,Available
 3351_8506_12:00,3351,DAAN MOGOT PADEL COURT,8506,Court 3,2026-11-30,12:00 - 13:00,125000,Available
 3351_8506_13:00,3351,DAAN MOGOT PADEL COURT,8506,Court 3,2026-11-30,13:00 - 14:00,125000,Available
@@ -7287,7 +7097,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3351_8506_18:00,3351,DAAN MOGOT PADEL COURT,8506,Court 3,2026-11-30,18:00 - 20:00,500000,Available
 3351_8506_20:00,3351,DAAN MOGOT PADEL COURT,8506,Court 3,2026-11-30,20:00 - 22:00,500000,Booked
 3351_8506_22:00,3351,DAAN MOGOT PADEL COURT,8506,Court 3,2026-11-30,22:00 - 23:00,175000,Booked
-3351_8506_23:00,3351,DAAN MOGOT PADEL COURT,8506,Court 3,2026-11-30,23:00 - 00:00,175000,Booked
 3351_8507_11:00,3351,DAAN MOGOT PADEL COURT,8507,Court 4,2026-11-30,11:00 - 12:00,125000,Available
 3351_8507_12:00,3351,DAAN MOGOT PADEL COURT,8507,Court 4,2026-11-30,12:00 - 13:00,125000,Available
 3351_8507_13:00,3351,DAAN MOGOT PADEL COURT,8507,Court 4,2026-11-30,13:00 - 14:00,125000,Available
@@ -7298,7 +7107,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3351_8507_18:00,3351,DAAN MOGOT PADEL COURT,8507,Court 4,2026-11-30,18:00 - 20:00,500000,Available
 3351_8507_20:00,3351,DAAN MOGOT PADEL COURT,8507,Court 4,2026-11-30,20:00 - 22:00,500000,Booked
 3351_8507_22:00,3351,DAAN MOGOT PADEL COURT,8507,Court 4,2026-11-30,22:00 - 23:00,175000,Available
-3351_8507_23:00,3351,DAAN MOGOT PADEL COURT,8507,Court 4,2026-11-30,23:00 - 00:00,175000,Available
 3351_8508_11:00,3351,DAAN MOGOT PADEL COURT,8508,Court 5,2026-11-30,11:00 - 12:00,125000,Available
 3351_8508_12:00,3351,DAAN MOGOT PADEL COURT,8508,Court 5,2026-11-30,12:00 - 13:00,125000,Available
 3351_8508_13:00,3351,DAAN MOGOT PADEL COURT,8508,Court 5,2026-11-30,13:00 - 14:00,125000,Available
@@ -7309,7 +7117,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3351_8508_18:00,3351,DAAN MOGOT PADEL COURT,8508,Court 5,2026-11-30,18:00 - 20:00,500000,Available
 3351_8508_20:00,3351,DAAN MOGOT PADEL COURT,8508,Court 5,2026-11-30,20:00 - 22:00,500000,Booked
 3351_8508_22:00,3351,DAAN MOGOT PADEL COURT,8508,Court 5,2026-11-30,22:00 - 23:00,175000,Available
-3351_8508_23:00,3351,DAAN MOGOT PADEL COURT,8508,Court 5,2026-11-30,23:00 - 00:00,175000,Available
 3351_8509_11:00,3351,DAAN MOGOT PADEL COURT,8509,Court 6,2026-11-30,11:00 - 12:00,125000,Available
 3351_8509_12:00,3351,DAAN MOGOT PADEL COURT,8509,Court 6,2026-11-30,12:00 - 13:00,125000,Available
 3351_8509_13:00,3351,DAAN MOGOT PADEL COURT,8509,Court 6,2026-11-30,13:00 - 14:00,125000,Available
@@ -7320,7 +7127,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3351_8509_18:00,3351,DAAN MOGOT PADEL COURT,8509,Court 6,2026-11-30,18:00 - 20:00,500000,Available
 3351_8509_20:00,3351,DAAN MOGOT PADEL COURT,8509,Court 6,2026-11-30,20:00 - 22:00,500000,Booked
 3351_8509_22:00,3351,DAAN MOGOT PADEL COURT,8509,Court 6,2026-11-30,22:00 - 23:00,175000,Available
-3351_8509_23:00,3351,DAAN MOGOT PADEL COURT,8509,Court 6,2026-11-30,23:00 - 00:00,175000,Available
 3351_13353_11:00,3351,DAAN MOGOT PADEL COURT,13353,Mahjong,2026-11-30,11:00 - 12:00,50000,Available
 3351_13353_12:00,3351,DAAN MOGOT PADEL COURT,13353,Mahjong,2026-11-30,12:00 - 13:00,50000,Available
 3351_13353_13:00,3351,DAAN MOGOT PADEL COURT,13353,Mahjong,2026-11-30,13:00 - 14:00,50000,Available
@@ -7333,7 +7139,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3351_13353_20:00,3351,DAAN MOGOT PADEL COURT,13353,Mahjong,2026-11-30,20:00 - 21:00,50000,Available
 3351_13353_21:00,3351,DAAN MOGOT PADEL COURT,13353,Mahjong,2026-11-30,21:00 - 22:00,50000,Available
 3351_13353_22:00,3351,DAAN MOGOT PADEL COURT,13353,Mahjong,2026-11-30,22:00 - 23:00,50000,Available
-3351_13353_23:00,3351,DAAN MOGOT PADEL COURT,13353,Mahjong,2026-11-30,23:00 - 00:00,50000,Available
 2140_4413_11:00,2140,RacketGo Citra 5,4413,FANTECH BLUE ( 1 ),2026-11-30,11:00 - 12:00,125000,Available
 2140_4413_12:00,2140,RacketGo Citra 5,4413,FANTECH BLUE ( 1 ),2026-11-30,12:00 - 13:00,125000,Available
 2140_4413_13:00,2140,RacketGo Citra 5,4413,FANTECH BLUE ( 1 ),2026-11-30,13:00 - 14:00,125000,Available
@@ -7346,7 +7151,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2140_4413_20:00,2140,RacketGo Citra 5,4413,FANTECH BLUE ( 1 ),2026-11-30,20:00 - 21:00,190000,Booked
 2140_4413_21:00,2140,RacketGo Citra 5,4413,FANTECH BLUE ( 1 ),2026-11-30,21:00 - 22:00,190000,Booked
 2140_4413_22:00,2140,RacketGo Citra 5,4413,FANTECH BLUE ( 1 ),2026-11-30,22:00 - 23:00,125000,Available
-2140_4413_23:00,2140,RacketGo Citra 5,4413,FANTECH BLUE ( 1 ),2026-11-30,23:00 - 00:00,125000,Available
 2140_4414_11:00,2140,RacketGo Citra 5,4414,TEH PUCUK GREEN (2),2026-11-30,11:00 - 12:00,125000,Available
 2140_4414_12:00,2140,RacketGo Citra 5,4414,TEH PUCUK GREEN (2),2026-11-30,12:00 - 13:00,125000,Available
 2140_4414_13:00,2140,RacketGo Citra 5,4414,TEH PUCUK GREEN (2),2026-11-30,13:00 - 14:00,125000,Available
@@ -7359,7 +7163,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2140_4414_20:00,2140,RacketGo Citra 5,4414,TEH PUCUK GREEN (2),2026-11-30,20:00 - 21:00,190000,Booked
 2140_4414_21:00,2140,RacketGo Citra 5,4414,TEH PUCUK GREEN (2),2026-11-30,21:00 - 22:00,190000,Booked
 2140_4414_22:00,2140,RacketGo Citra 5,4414,TEH PUCUK GREEN (2),2026-11-30,22:00 - 23:00,125000,Available
-2140_4414_23:00,2140,RacketGo Citra 5,4414,TEH PUCUK GREEN (2),2026-11-30,23:00 - 00:00,125000,Available
 2140_4422_11:00,2140,RacketGo Citra 5,4422,TELOON PINK (3),2026-11-30,11:00 - 12:00,125000,Available
 2140_4422_12:00,2140,RacketGo Citra 5,4422,TELOON PINK (3),2026-11-30,12:00 - 13:00,125000,Available
 2140_4422_13:00,2140,RacketGo Citra 5,4422,TELOON PINK (3),2026-11-30,13:00 - 14:00,125000,Available
@@ -7372,7 +7175,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2140_4422_20:00,2140,RacketGo Citra 5,4422,TELOON PINK (3),2026-11-30,20:00 - 21:00,190000,Booked
 2140_4422_21:00,2140,RacketGo Citra 5,4422,TELOON PINK (3),2026-11-30,21:00 - 22:00,190000,Booked
 2140_4422_22:00,2140,RacketGo Citra 5,4422,TELOON PINK (3),2026-11-30,22:00 - 23:00,125000,Available
-2140_4422_23:00,2140,RacketGo Citra 5,4422,TELOON PINK (3),2026-11-30,23:00 - 00:00,125000,Available
 2140_4423_11:00,2140,RacketGo Citra 5,4423,TERRACOTA (4),2026-11-30,11:00 - 12:00,125000,Available
 2140_4423_12:00,2140,RacketGo Citra 5,4423,TERRACOTA (4),2026-11-30,12:00 - 13:00,125000,Available
 2140_4423_13:00,2140,RacketGo Citra 5,4423,TERRACOTA (4),2026-11-30,13:00 - 14:00,125000,Available
@@ -7385,7 +7187,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2140_4423_20:00,2140,RacketGo Citra 5,4423,TERRACOTA (4),2026-11-30,20:00 - 21:00,190000,Booked
 2140_4423_21:00,2140,RacketGo Citra 5,4423,TERRACOTA (4),2026-11-30,21:00 - 22:00,190000,Booked
 2140_4423_22:00,2140,RacketGo Citra 5,4423,TERRACOTA (4),2026-11-30,22:00 - 23:00,125000,Available
-2140_4423_23:00,2140,RacketGo Citra 5,4423,TERRACOTA (4),2026-11-30,23:00 - 00:00,125000,Available
 3551_8764_11:00,3551,MAISON de PADEL,8764,PADEL VIP COURT,2026-11-30,11:00 - 12:00,200000,Available
 3551_8764_12:00,3551,MAISON de PADEL,8764,PADEL VIP COURT,2026-11-30,12:00 - 13:00,200000,Available
 3551_8764_13:00,3551,MAISON de PADEL,8764,PADEL VIP COURT,2026-11-30,13:00 - 14:00,200000,Available
@@ -7409,7 +7210,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2353_4974_20:00,2353,The Level 9 Padel,4974,V I P -  Wimbledon,2026-11-30,20:00 - 21:00,150000,Available
 2353_4974_21:00,2353,The Level 9 Padel,4974,V I P -  Wimbledon,2026-11-30,21:00 - 22:00,150000,Available
 2353_4974_22:00,2353,The Level 9 Padel,4974,V I P -  Wimbledon,2026-11-30,22:00 - 23:00,150000,Available
-2353_4974_23:00,2353,The Level 9 Padel,4974,V I P -  Wimbledon,2026-11-30,23:00 - 00:00,150000,Available
 2353_4975_11:00,2353,The Level 9 Padel,4975,V I P - Roland Garros,2026-11-30,11:00 - 12:00,125000,Available
 2353_4975_12:00,2353,The Level 9 Padel,4975,V I P - Roland Garros,2026-11-30,12:00 - 13:00,125000,Available
 2353_4975_13:00,2353,The Level 9 Padel,4975,V I P - Roland Garros,2026-11-30,13:00 - 14:00,125000,Available
@@ -7422,7 +7222,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2353_4975_20:00,2353,The Level 9 Padel,4975,V I P - Roland Garros,2026-11-30,20:00 - 21:00,150000,Available
 2353_4975_21:00,2353,The Level 9 Padel,4975,V I P - Roland Garros,2026-11-30,21:00 - 22:00,150000,Available
 2353_4975_22:00,2353,The Level 9 Padel,4975,V I P - Roland Garros,2026-11-30,22:00 - 23:00,150000,Available
-2353_4975_23:00,2353,The Level 9 Padel,4975,V I P - Roland Garros,2026-11-30,23:00 - 00:00,150000,Available
 2353_5029_11:00,2353,The Level 9 Padel,5029,Court A,2026-11-30,11:00 - 12:00,125000,Available
 2353_5029_12:00,2353,The Level 9 Padel,5029,Court A,2026-11-30,12:00 - 13:00,125000,Available
 2353_5029_13:00,2353,The Level 9 Padel,5029,Court A,2026-11-30,13:00 - 14:00,125000,Available
@@ -7435,7 +7234,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2353_5029_20:00,2353,The Level 9 Padel,5029,Court A,2026-11-30,20:00 - 21:00,150000,Available
 2353_5029_21:00,2353,The Level 9 Padel,5029,Court A,2026-11-30,21:00 - 22:00,150000,Available
 2353_5029_22:00,2353,The Level 9 Padel,5029,Court A,2026-11-30,22:00 - 23:00,150000,Available
-2353_5029_23:00,2353,The Level 9 Padel,5029,Court A,2026-11-30,23:00 - 00:00,150000,Available
 2353_5030_11:00,2353,The Level 9 Padel,5030,Court B,2026-11-30,11:00 - 12:00,125000,Available
 2353_5030_12:00,2353,The Level 9 Padel,5030,Court B,2026-11-30,12:00 - 13:00,125000,Available
 2353_5030_13:00,2353,The Level 9 Padel,5030,Court B,2026-11-30,13:00 - 14:00,125000,Available
@@ -7448,7 +7246,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2353_5030_20:00,2353,The Level 9 Padel,5030,Court B,2026-11-30,20:00 - 21:00,150000,Available
 2353_5030_21:00,2353,The Level 9 Padel,5030,Court B,2026-11-30,21:00 - 22:00,150000,Available
 2353_5030_22:00,2353,The Level 9 Padel,5030,Court B,2026-11-30,22:00 - 23:00,150000,Available
-2353_5030_23:00,2353,The Level 9 Padel,5030,Court B,2026-11-30,23:00 - 00:00,150000,Available
 2353_5053_11:00,2353,The Level 9 Padel,5053,Court C,2026-11-30,11:00 - 12:00,125000,Available
 2353_5053_12:00,2353,The Level 9 Padel,5053,Court C,2026-11-30,12:00 - 13:00,125000,Available
 2353_5053_13:00,2353,The Level 9 Padel,5053,Court C,2026-11-30,13:00 - 14:00,125000,Available
@@ -7461,7 +7258,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2353_5053_20:00,2353,The Level 9 Padel,5053,Court C,2026-11-30,20:00 - 21:00,150000,Available
 2353_5053_21:00,2353,The Level 9 Padel,5053,Court C,2026-11-30,21:00 - 22:00,150000,Available
 2353_5053_22:00,2353,The Level 9 Padel,5053,Court C,2026-11-30,22:00 - 23:00,150000,Available
-2353_5053_23:00,2353,The Level 9 Padel,5053,Court C,2026-11-30,23:00 - 00:00,150000,Available
 2353_5067_11:00,2353,The Level 9 Padel,5067,Court D,2026-11-30,11:00 - 12:00,125000,Available
 2353_5067_12:00,2353,The Level 9 Padel,5067,Court D,2026-11-30,12:00 - 13:00,125000,Available
 2353_5067_13:00,2353,The Level 9 Padel,5067,Court D,2026-11-30,13:00 - 14:00,125000,Available
@@ -7474,7 +7270,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2353_5067_20:00,2353,The Level 9 Padel,5067,Court D,2026-11-30,20:00 - 21:00,150000,Available
 2353_5067_21:00,2353,The Level 9 Padel,5067,Court D,2026-11-30,21:00 - 22:00,150000,Available
 2353_5067_22:00,2353,The Level 9 Padel,5067,Court D,2026-11-30,22:00 - 23:00,150000,Available
-2353_5067_23:00,2353,The Level 9 Padel,5067,Court D,2026-11-30,23:00 - 00:00,150000,Available
 2353_5071_11:00,2353,The Level 9 Padel,5071,Court E > High Roof Membrane,2026-11-30,11:00 - 12:00,125000,Available
 2353_5071_12:00,2353,The Level 9 Padel,5071,Court E > High Roof Membrane,2026-11-30,12:00 - 13:00,125000,Available
 2353_5071_13:00,2353,The Level 9 Padel,5071,Court E > High Roof Membrane,2026-11-30,13:00 - 14:00,125000,Available
@@ -7487,7 +7282,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2353_5071_20:00,2353,The Level 9 Padel,5071,Court E > High Roof Membrane,2026-11-30,20:00 - 21:00,150000,Available
 2353_5071_21:00,2353,The Level 9 Padel,5071,Court E > High Roof Membrane,2026-11-30,21:00 - 22:00,150000,Available
 2353_5071_22:00,2353,The Level 9 Padel,5071,Court E > High Roof Membrane,2026-11-30,22:00 - 23:00,150000,Available
-2353_5071_23:00,2353,The Level 9 Padel,5071,Court E > High Roof Membrane,2026-11-30,23:00 - 00:00,150000,Available
 2353_5072_11:00,2353,The Level 9 Padel,5072,Court F > High Roof Membrane,2026-11-30,11:00 - 12:00,125000,Available
 2353_5072_12:00,2353,The Level 9 Padel,5072,Court F > High Roof Membrane,2026-11-30,12:00 - 13:00,125000,Available
 2353_5072_13:00,2353,The Level 9 Padel,5072,Court F > High Roof Membrane,2026-11-30,13:00 - 14:00,125000,Available
@@ -7500,7 +7294,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2353_5072_20:00,2353,The Level 9 Padel,5072,Court F > High Roof Membrane,2026-11-30,20:00 - 21:00,150000,Booked
 2353_5072_21:00,2353,The Level 9 Padel,5072,Court F > High Roof Membrane,2026-11-30,21:00 - 22:00,150000,Booked
 2353_5072_22:00,2353,The Level 9 Padel,5072,Court F > High Roof Membrane,2026-11-30,22:00 - 23:00,150000,Available
-2353_5072_23:00,2353,The Level 9 Padel,5072,Court F > High Roof Membrane,2026-11-30,23:00 - 00:00,150000,Available
 2353_5073_11:00,2353,The Level 9 Padel,5073,Court G,2026-11-30,11:00 - 12:00,125000,Available
 2353_5073_12:00,2353,The Level 9 Padel,5073,Court G,2026-11-30,12:00 - 13:00,125000,Available
 2353_5073_13:00,2353,The Level 9 Padel,5073,Court G,2026-11-30,13:00 - 14:00,125000,Available
@@ -7513,7 +7306,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2353_5073_20:00,2353,The Level 9 Padel,5073,Court G,2026-11-30,20:00 - 21:00,150000,Booked
 2353_5073_21:00,2353,The Level 9 Padel,5073,Court G,2026-11-30,21:00 - 22:00,150000,Booked
 2353_5073_22:00,2353,The Level 9 Padel,5073,Court G,2026-11-30,22:00 - 23:00,150000,Available
-2353_5073_23:00,2353,The Level 9 Padel,5073,Court G,2026-11-30,23:00 - 00:00,150000,Available
 2353_5076_11:00,2353,The Level 9 Padel,5076,Court H,2026-11-30,11:00 - 12:00,125000,Available
 2353_5076_12:00,2353,The Level 9 Padel,5076,Court H,2026-11-30,12:00 - 13:00,125000,Available
 2353_5076_13:00,2353,The Level 9 Padel,5076,Court H,2026-11-30,13:00 - 14:00,125000,Available
@@ -7526,7 +7318,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2353_5076_20:00,2353,The Level 9 Padel,5076,Court H,2026-11-30,20:00 - 21:00,150000,Booked
 2353_5076_21:00,2353,The Level 9 Padel,5076,Court H,2026-11-30,21:00 - 22:00,150000,Booked
 2353_5076_22:00,2353,The Level 9 Padel,5076,Court H,2026-11-30,22:00 - 23:00,150000,Available
-2353_5076_23:00,2353,The Level 9 Padel,5076,Court H,2026-11-30,23:00 - 00:00,150000,Available
 2353_5077_11:00,2353,The Level 9 Padel,5077,Court K,2026-11-30,11:00 - 12:00,125000,Available
 2353_5077_12:00,2353,The Level 9 Padel,5077,Court K,2026-11-30,12:00 - 13:00,125000,Available
 2353_5077_13:00,2353,The Level 9 Padel,5077,Court K,2026-11-30,13:00 - 14:00,125000,Available
@@ -7539,7 +7330,6 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2353_5077_20:00,2353,The Level 9 Padel,5077,Court K,2026-11-30,20:00 - 21:00,150000,Available
 2353_5077_21:00,2353,The Level 9 Padel,5077,Court K,2026-11-30,21:00 - 22:00,150000,Available
 2353_5077_22:00,2353,The Level 9 Padel,5077,Court K,2026-11-30,22:00 - 23:00,150000,Available
-2353_5077_23:00,2353,The Level 9 Padel,5077,Court K,2026-11-30,23:00 - 00:00,150000,Available
 2780_6318_11:00,2780,PPC - Puri Padel Club,6318,Private Court PADELSTUDIO,2026-11-30,11:00 - 12:00,225000,Available
 2780_6318_12:00,2780,PPC - Puri Padel Club,6318,Private Court PADELSTUDIO,2026-11-30,12:00 - 13:00,170000,Available
 2780_6318_13:00,2780,PPC - Puri Padel Club,6318,Private Court PADELSTUDIO,2026-11-30,13:00 - 14:00,170000,Available
@@ -7823,3 +7613,213 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 3249_11724_19:00,3249,OLA PADEL CLUB,11724,Meja 2,2026-11-30,19:00 - 20:00,100000,Available
 3249_11724_20:00,3249,OLA PADEL CLUB,11724,Meja 2,2026-11-30,20:00 - 21:00,100000,Available
 3249_11724_21:00,3249,OLA PADEL CLUB,11724,Meja 2,2026-11-30,21:00 - 22:00,100000,Available
+3064_7631_22:00,3064,Country Club | Padel & Lounge,7631,Court 1,2026-11-30,22:00 - 23:00,188000,Available
+3064_7706_22:00,3064,Country Club | Padel & Lounge,7706,Court 2,2026-11-30,22:00 - 23:00,188000,Available
+2958_6927_22:00,2958,Go 2 Padel,6927,Court 1 (Blue),2026-11-30,22:00 - 23:00,100000,Available
+2958_7798_22:00,2958,Go 2 Padel,7798,Court 2 (Pink),2026-11-30,22:00 - 23:00,100000,Available
+3358_8176_22:00,3358,Kaia Padel Reserve,8176,Court A (Green),2026-11-30,22:00 - 23:00,99000,Available
+3358_8176_23:00,3358,Kaia Padel Reserve,8176,Court A (Green),2026-11-30,23:00 - 00:00,99000,Available
+3358_8193_22:00,3358,Kaia Padel Reserve,8193,Court B (Terracotta),2026-11-30,22:00 - 23:00,99000,Available
+3358_8193_23:00,3358,Kaia Padel Reserve,8193,Court B (Terracotta),2026-11-30,23:00 - 00:00,99000,Available
+3358_8194_22:00,3358,Kaia Padel Reserve,8194,Court C (Green),2026-11-30,22:00 - 23:00,99000,Available
+3358_8194_23:00,3358,Kaia Padel Reserve,8194,Court C (Green),2026-11-30,23:00 - 00:00,99000,Available
+3358_8195_22:00,3358,Kaia Padel Reserve,8195,Court D (Terracotta),2026-11-30,22:00 - 23:00,99000,Available
+3358_8195_23:00,3358,Kaia Padel Reserve,8195,Court D (Terracotta),2026-11-30,23:00 - 00:00,99000,Available
+3358_8196_22:00,3358,Kaia Padel Reserve,8196,Court E (Green),2026-11-30,22:00 - 23:00,99000,Available
+3358_8196_23:00,3358,Kaia Padel Reserve,8196,Court E (Green),2026-11-30,23:00 - 00:00,99000,Available
+3358_13643_22:00,3358,Kaia Padel Reserve,13643,Mahjong A,2026-11-30,22:00 - 23:00,50000,Available
+3358_13643_23:00,3358,Kaia Padel Reserve,13643,Mahjong A,2026-11-30,23:00 - 00:00,50000,Available
+3358_13644_22:00,3358,Kaia Padel Reserve,13644,Mahjong B,2026-11-30,22:00 - 23:00,50000,Available
+3358_13644_23:00,3358,Kaia Padel Reserve,13644,Mahjong B,2026-11-30,23:00 - 00:00,50000,Available
+4411_11013_22:00,4411,Deuce Arena,11013,Padel Court A,2026-11-30,22:00 - 23:00,120000,Available
+4411_11617_22:00,4411,Deuce Arena,11617,Padel Court B,2026-11-30,22:00 - 23:00,120000,Available
+4411_11618_22:00,4411,Deuce Arena,11618,Padel Court C,2026-11-30,22:00 - 23:00,120000,Available
+4411_11621_22:00,4411,Deuce Arena,11621,Doubles Court 1,2026-11-30,22:00 - 23:00,250000,Available
+4411_11622_22:00,4411,Deuce Arena,11622,Doubles Court 2,2026-11-30,22:00 - 23:00,250000,Available
+4411_11619_22:00,4411,Deuce Arena,11619,Singles Court 1,2026-11-30,22:00 - 23:00,200000,Available
+4411_11620_22:00,4411,Deuce Arena,11620,Singles Court 2,2026-11-30,22:00 - 23:00,200000,Available
+2110_4356_22:00,2110,Hobi Padel Meruya,4356,Court 1,2026-11-30,22:00 - 23:00,118000,Available
+2110_4356_23:00,2110,Hobi Padel Meruya,4356,Court 1,2026-11-30,23:00 - 00:00,118000,Available
+2110_6157_22:00,2110,Hobi Padel Meruya,6157,Court 2,2026-11-30,22:00 - 23:00,118000,Available
+2110_6157_23:00,2110,Hobi Padel Meruya,6157,Court 2,2026-11-30,23:00 - 00:00,118000,Available
+2110_6158_22:00,2110,Hobi Padel Meruya,6158,Court 3,2026-11-30,22:00 - 23:00,118000,Available
+2110_6158_23:00,2110,Hobi Padel Meruya,6158,Court 3,2026-11-30,23:00 - 00:00,118000,Available
+2110_6159_22:00,2110,Hobi Padel Meruya,6159,Court 4,2026-11-30,22:00 - 23:00,118000,Available
+2110_6159_23:00,2110,Hobi Padel Meruya,6159,Court 4,2026-11-30,23:00 - 00:00,118000,Available
+3308_8017_23:00,3308,Angke Padel,8017,Court A,2026-11-30,23:00 - 00:00,75000,Available
+3308_8333_23:00,3308,Angke Padel,8333,Court B,2026-11-30,23:00 - 00:00,75000,Available
+3308_8334_23:00,3308,Angke Padel,8334,Court C,2026-11-30,23:00 - 00:00,75000,Available
+3308_8335_23:00,3308,Angke Padel,8335,Court D,2026-11-30,23:00 - 00:00,75000,Available
+3308_8336_23:00,3308,Angke Padel,8336,Court E,2026-11-30,23:00 - 00:00,75000,Available
+3308_8337_23:00,3308,Angke Padel,8337,Court F,2026-11-30,23:00 - 00:00,75000,Available
+3232_8048_23:00,3232,Powerhouse Padel AZURE Taman Surya,8048,Court A,2026-11-30,23:00 - 00:00,75000,Available
+3232_8132_23:00,3232,Powerhouse Padel AZURE Taman Surya,8132,Court B,2026-11-30,23:00 - 00:00,75000,Available
+3232_8133_23:00,3232,Powerhouse Padel AZURE Taman Surya,8133,Court C,2026-11-30,23:00 - 00:00,75000,Available
+3232_8134_23:00,3232,Powerhouse Padel AZURE Taman Surya,8134,Court D,2026-11-30,23:00 - 00:00,75000,Available
+3416_8364_23:00,3416,Cosmo Padel,8364,Court 1,2026-11-30,23:00 - 00:00,128000,Available
+3416_8865_23:00,3416,Cosmo Padel,8865,Court 2,2026-11-30,23:00 - 00:00,128000,Available
+3387_8243_23:00,3387,Tangkas Padel,8243,Court 1,2026-11-30,23:00 - 00:00,99000,Available
+3387_8244_23:00,3387,Tangkas Padel,8244,Court 2,2026-11-30,23:00 - 00:00,99000,Available
+3387_8245_23:00,3387,Tangkas Padel,8245,Court 3,2026-11-30,23:00 - 00:00,99000,Available
+1368_2569_23:00,1368,Vlocity Arena,2569,Tennis 1,2026-11-30,23:00 - 00:00,330000,Available
+1368_2593_23:00,1368,Vlocity Arena,2593,Tennis 2,2026-11-30,23:00 - 00:00,330000,Available
+1368_2597_23:00,1368,Vlocity Arena,2597,Padel 1,2026-11-30,23:00 - 00:00,112000,Available
+1368_2598_23:00,1368,Vlocity Arena,2598,Padel 2,2026-11-30,23:00 - 00:00,112000,Available
+1368_2599_23:00,1368,Vlocity Arena,2599,Padel 3,2026-11-30,23:00 - 00:00,112000,Available
+1368_2600_23:00,1368,Vlocity Arena,2600,Padel 4,2026-11-30,23:00 - 00:00,112000,Available
+1368_2601_23:00,1368,Vlocity Arena,2601,Padel 5,2026-11-30,23:00 - 00:00,112000,Available
+1368_2595_23:00,1368,Vlocity Arena,2595,Badminton 1,2026-11-30,23:00 - 00:00,78000,Available
+1368_2594_23:00,1368,Vlocity Arena,2594,Badminton 2,2026-11-30,23:00 - 00:00,78000,Available
+1368_14844_23:00,1368,Vlocity Arena,14844,Badminton Elite 1,2026-11-30,23:00 - 00:00,78000,Available
+1368_14845_23:00,1368,Vlocity Arena,14845,Badminton Elite 2,2026-11-30,23:00 - 00:00,78000,Available
+2906_6677_23:00,2906,Padel Quarter,6677,Elite Court,2026-11-30,23:00 - 00:00,90000,Available
+2906_6678_23:00,2906,Padel Quarter,6678,Court 1,2026-11-30,23:00 - 00:00,80000,Booked
+2906_6679_23:00,2906,Padel Quarter,6679,Court 2,2026-11-30,23:00 - 00:00,80000,Available
+2906_6680_23:00,2906,Padel Quarter,6680,Court 3,2026-11-30,23:00 - 00:00,80000,Available
+2415_5095_23:00,2415,Padelin,5095,Court 1,2026-11-30,23:00 - 00:00,100000,Available
+2415_7551_23:00,2415,Padelin,7551,Court 2,2026-11-30,23:00 - 00:00,100000,Available
+2415_7552_23:00,2415,Padelin,7552,Court 3,2026-11-30,23:00 - 00:00,100000,Available
+2415_14534_23:00,2415,Padelin,14534,Mahjong 1,2026-11-30,23:00 - 00:00,48000,Available
+4103_10155_23:00,4103,Golcindo Padel,10155,Court 1,2026-11-30,23:00 - 00:00,75000,Available
+4103_10156_23:00,4103,Golcindo Padel,10156,Court 2,2026-11-30,23:00 - 00:00,75000,Available
+2334_8120_23:00,2334,Playfieldcourt - Palmerah,8120,Maincourt - Basket,2026-11-30,23:00 - 00:00,275000,Booked
+2334_8123_23:00,2334,Playfieldcourt - Palmerah,8123,Maincourt - Volley,2026-11-30,23:00 - 00:00,275000,Booked
+2334_8121_23:00,2334,Playfieldcourt - Palmerah,8121,Sidecourt - Basket,2026-11-30,23:00 - 00:00,220000,Booked
+2334_8122_23:00,2334,Playfieldcourt - Palmerah,8122,Padel Court,2026-11-30,23:00 - 00:00,100000,Booked
+2667_5975_23:00,2667,Paddle Padel,5975,Court Left,2026-11-30,23:00 - 00:00,75000,Available
+2667_5976_23:00,2667,Paddle Padel,5976,Court Right,2026-11-30,23:00 - 00:00,75000,Available
+2792_6416_23:00,2792,Donkey Padel,6416,Court 1,2026-11-30,23:00 - 00:00,99000,Available
+2792_6439_23:00,2792,Donkey Padel,6439,Court 2,2026-11-30,23:00 - 00:00,99000,Available
+3854_10231_23:00,3854,Malta Padel Club,10231,Court 1,2026-11-30,23:00 - 00:00,150700,Available
+3854_10232_23:00,3854,Malta Padel Club,10232,Court 2,2026-11-30,23:00 - 00:00,150700,Available
+3854_10233_23:00,3854,Malta Padel Club,10233,Court 3,2026-11-30,23:00 - 00:00,150700,Available
+3854_9463_23:00,3854,Malta Padel Club,9463,Centre Court,2026-11-30,23:00 - 00:00,150700,Available
+3854_10234_23:00,3854,Malta Padel Club,10234,Court 5,2026-11-30,23:00 - 00:00,150700,Available
+1262_2281_23:00,1262,EZ Padel Tomang,2281,Court A,2026-11-30,23:00 - 00:00,100000,Available
+1262_2479_23:00,1262,EZ Padel Tomang,2479,Court B,2026-11-30,23:00 - 00:00,100000,Available
+1262_2480_23:00,1262,EZ Padel Tomang,2480,Court C,2026-11-30,23:00 - 00:00,100000,Available
+1262_2481_23:00,1262,EZ Padel Tomang,2481,Court D,2026-11-30,23:00 - 00:00,100000,Available
+2246_5096_23:00,2246,Padeloo,5096,Court 1,2026-11-30,23:00 - 00:00,195000,Available
+2246_9263_23:00,2246,Padeloo,9263,Court 2,2026-11-30,23:00 - 00:00,195000,Available
+2246_9264_23:00,2246,Padeloo,9264,Court 3,2026-11-30,23:00 - 00:00,195000,Available
+3270_7870_23:00,3270,Padel En Pilar,7870,Court 1,2026-11-30,23:00 - 00:00,150000,Available
+3270_7871_23:00,3270,Padel En Pilar,7871,Court 2,2026-11-30,23:00 - 00:00,150000,Available
+3270_7872_23:00,3270,Padel En Pilar,7872,Court 3,2026-11-30,23:00 - 00:00,150000,Available
+3270_7873_23:00,3270,Padel En Pilar,7873,Court 4,2026-11-30,23:00 - 00:00,150000,Available
+3270_7874_23:00,3270,Padel En Pilar,7874,Court 5,2026-11-30,23:00 - 00:00,150000,Available
+1406_2702_23:00,1406,Boss Padel - Kedoya,2702,Le Minerale ( Court 1 ),2026-11-30,23:00 - 00:00,150000,Available
+1406_2780_23:00,1406,Boss Padel - Kedoya,2780,My BCA  ( Court 2 ),2026-11-30,23:00 - 00:00,150000,Available
+1406_2781_23:00,1406,Boss Padel - Kedoya,2781,BRImo ( Court 3 ),2026-11-30,23:00 - 00:00,150000,Available
+1406_2782_23:00,1406,Boss Padel - Kedoya,2782,Tolak Linu ( Court 4 ),2026-11-30,23:00 - 00:00,100000,Available
+1406_2783_23:00,1406,Boss Padel - Kedoya,2783,C+ Collagen ( Court 5 ),2026-11-30,23:00 - 00:00,100000,Available
+1922_4080_23:00,1922,Kobana Padel,4080,Court 1,2026-11-30,23:00 - 00:00,240000,Available
+1922_4272_23:00,1922,Kobana Padel,4272,Court 2,2026-11-30,23:00 - 00:00,240000,Available
+1922_4273_23:00,1922,Kobana Padel,4273,Court 3,2026-11-30,23:00 - 00:00,240000,Available
+5090_13565_23:00,5090,Playfieldcourt Padel Srengseng,13565,Lap padel 1,2026-11-30,23:00 - 00:00,150000,Available
+5090_13566_23:00,5090,Playfieldcourt Padel Srengseng,13566,Lap padel 2,2026-11-30,23:00 - 00:00,150000,Available
+1563_3171_23:00,1563,Daily Court,3171,Tennis Outdoor Court,2026-11-30,23:00 - 00:00,210000,Available
+1563_3645_23:00,1563,Daily Court,3645,Padel - A,2026-11-30,23:00 - 00:00,100000,Available
+1563_3174_23:00,1563,Daily Court,3174,Padel - B,2026-11-30,23:00 - 00:00,100000,Available
+1563_3175_23:00,1563,Daily Court,3175,Padel - C,2026-11-30,23:00 - 00:00,100000,Available
+1563_3176_23:00,1563,Daily Court,3176,Padel - D,2026-11-30,23:00 - 00:00,100000,Available
+1563_3177_23:00,1563,Daily Court,3177,Padel - E,2026-11-30,23:00 - 00:00,100000,Available
+2997_7157_23:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7157,Court 1 Padel,2026-11-30,23:00 - 00:00,199000,Available
+2997_7158_23:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7158,Court 2 Padel (Center Court),2026-11-30,23:00 - 00:00,199000,Available
+2997_7159_23:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7159,Court 3 Padel,2026-11-30,23:00 - 00:00,199000,Available
+2997_7160_23:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7160,Court 4 Padel,2026-11-30,23:00 - 00:00,199000,Available
+2997_7161_23:00,2997,"KALMA Social Club - Jl. Panjang, Kedoya",7161,Private Indoor Pickleball Court,2026-11-30,23:00 - 00:00,150000,Available
+3236_7926_23:00,3236,Kore Padel,7926,Centre Court,2026-11-30,23:00 - 00:00,200000,Available
+3236_12630_23:00,3236,Kore Padel,12630,COURT 2,2026-11-30,23:00 - 00:00,200000,Available
+3236_12634_23:00,3236,Kore Padel,12634,COURT 3,2026-11-30,23:00 - 00:00,200000,Available
+3236_12635_23:00,3236,Kore Padel,12635,COURT 4,2026-11-30,23:00 - 00:00,200000,Available
+3236_12636_23:00,3236,Kore Padel,12636,COURT 5,2026-11-30,23:00 - 00:00,200000,Available
+3738_9239_23:00,3738,EL WILLY PADEL,9239,Court 1,2026-11-30,23:00 - 00:00,250000,Available
+3738_9240_23:00,3738,EL WILLY PADEL,9240,Court 2,2026-11-30,23:00 - 00:00,250000,Available
+4047_10008_23:00,4047,Dale Padel,10008,Court A,2026-11-30,23:00 - 00:00,150000,Available
+4047_11193_23:00,4047,Dale Padel,11193,Court B - VIP,2026-11-30,23:00 - 00:00,175000,Available
+1303_2415_23:00,1303,Padel at largo - Kedoya,2415,Pristine,2026-11-30,23:00 - 00:00,150000,Available
+1303_2416_23:00,1303,Padel at largo - Kedoya,2416,Court 2,2026-11-30,23:00 - 00:00,150000,Available
+1303_2417_23:00,1303,Padel at largo - Kedoya,2417,Court 3,2026-11-30,23:00 - 00:00,150000,Available
+1303_13940_23:00,1303,Padel at largo - Kedoya,13940,Table 1,2026-11-30,23:00 - 00:00,80000,Available
+332_6129_23:00,332,Fighter Hall,6129,Padel Court,2026-11-30,23:00 - 00:00,100000,Available
+332_487_23:00,332,Fighter Hall,487,Hall 1,2026-11-30,23:00 - 00:00,80000,Available
+332_488_23:00,332,Fighter Hall,488,Hall 2,2026-11-30,23:00 - 00:00,80000,Available
+332_489_23:00,332,Fighter Hall,489,Hall 3,2026-11-30,23:00 - 00:00,80000,Available
+332_490_23:00,332,Fighter Hall,490,Hall 4,2026-11-30,23:00 - 00:00,80000,Available
+332_491_23:00,332,Fighter Hall,491,Hall 5,2026-11-30,23:00 - 00:00,80000,Available
+1064_1908_23:00,1064,Avion Sports Center,1908,Field A,2026-11-30,23:00 - 00:00,1000000,Available
+1064_2352_23:00,1064,Avion Sports Center,2352,Field B,2026-11-30,23:00 - 00:00,1000000,Available
+1064_1885_23:00,1064,Avion Sports Center,1885,Biru 1,2026-11-30,23:00 - 00:00,250000,Available
+1064_2354_23:00,1064,Avion Sports Center,2354,Biru 2,2026-11-30,23:00 - 00:00,250000,Available
+1064_2355_23:00,1064,Avion Sports Center,2355,Biru 3,2026-11-30,23:00 - 00:00,250000,Available
+1064_2356_23:00,1064,Avion Sports Center,2356,Biru 4,2026-11-30,23:00 - 00:00,250000,Available
+1064_1879_23:00,1064,Avion Sports Center,1879,Hijau 1,2026-11-30,23:00 - 00:00,250000,Booked
+1064_1880_23:00,1064,Avion Sports Center,1880,Hijau 2,2026-11-30,23:00 - 00:00,250000,Booked
+2235_4832_23:00,2235,Padre Padel Duri Kosambi,4832,Court 1 - Terracotta,2026-11-30,23:00 - 00:00,125000,Available
+2235_5602_23:00,2235,Padre Padel Duri Kosambi,5602,Court 2 - Blue,2026-11-30,23:00 - 00:00,125000,Available
+2235_5603_23:00,2235,Padre Padel Duri Kosambi,5603,Court 3 - Blue,2026-11-30,23:00 - 00:00,125000,Available
+2235_5604_23:00,2235,Padre Padel Duri Kosambi,5604,Court 4 - Terracotta,2026-11-30,23:00 - 00:00,125000,Available
+1812_3895_23:00,1812,Terra Padel Court,3895,Court A,2026-11-30,23:00 - 00:00,99000,Available
+1812_7091_23:00,1812,Terra Padel Court,7091,Court B,2026-11-30,23:00 - 00:00,99000,Available
+4452_11654_23:00,4452,Athena Arena,11654,Lapangan 1,2026-11-30,23:00 - 00:00,150000,Available
+4452_11732_23:00,4452,Athena Arena,11732,Lapangan 2,2026-11-30,23:00 - 00:00,150000,Available
+4452_11733_23:00,4452,Athena Arena,11733,Lapangan 3,2026-11-30,23:00 - 00:00,150000,Available
+2318_13415_23:00,2318,Vamos Arena Indonesia,13415,Mahjong Table 1,2026-11-30,23:00 - 00:00,100000,Available
+2318_13416_23:00,2318,Vamos Arena Indonesia,13416,Mahjong Table 2,2026-11-30,23:00 - 00:00,100000,Available
+2318_13417_23:00,2318,Vamos Arena Indonesia,13417,Mahjong Table 3,2026-11-30,23:00 - 00:00,100000,Available
+2318_4891_23:00,2318,Vamos Arena Indonesia,4891,OCTO CIMB Outdoor,2026-11-30,23:00 - 00:00,350000,Available
+2318_4892_23:00,2318,Vamos Arena Indonesia,4892,CIMB OCTO Indoor 1,2026-11-30,23:00 - 00:00,199000,Available
+2318_10172_23:00,2318,Vamos Arena Indonesia,10172,CIMB OCTO Indoor 2,2026-11-30,23:00 - 00:00,199000,Available
+2318_4896_23:00,2318,Vamos Arena Indonesia,4896,Boss Mobil Main Court,2026-11-30,23:00 - 00:00,199000,Available
+2318_10175_23:00,2318,Vamos Arena Indonesia,10175,BIOAQUA Indoor 3,2026-11-30,23:00 - 00:00,199000,Available
+2318_10176_23:00,2318,Vamos Arena Indonesia,10176,AQUVIVA Indoor 4,2026-11-30,23:00 - 00:00,199000,Available
+2318_10177_23:00,2318,Vamos Arena Indonesia,10177,BALIHAI Indoor 5,2026-11-30,23:00 - 00:00,199000,Available
+2318_10178_23:00,2318,Vamos Arena Indonesia,10178,ELITE SKIN Indoor 6,2026-11-30,23:00 - 00:00,199000,Available
+2318_10173_23:00,2318,Vamos Arena Indonesia,10173,CIMB OCTO Indoor 7,2026-11-30,23:00 - 00:00,199000,Available
+2318_10174_23:00,2318,Vamos Arena Indonesia,10174,CIMB OCTO Indoor 8,2026-11-30,23:00 - 00:00,199000,Available
+1542_6003_23:00,1542,Stone Padel - Citra Garden City,6003,Court 1,2026-11-30,23:00 - 00:00,100000,Available
+1542_6004_23:00,1542,Stone Padel - Citra Garden City,6004,Court 2,2026-11-30,23:00 - 00:00,100000,Available
+1542_6005_23:00,1542,Stone Padel - Citra Garden City,6005,Court 3,2026-11-30,23:00 - 00:00,100000,Available
+1542_3115_23:00,1542,Stone Padel - Citra Garden City,3115,Private Court,2026-11-30,23:00 - 00:00,100000,Booked
+2779_6299_23:00,2779,Zplay Padel,6299,Zplay Padel,2026-11-30,23:00 - 00:00,145000,Available
+2779_8046_23:00,2779,Zplay Padel,8046,Lapangan Pickle 1,2026-11-30,23:00 - 00:00,80000,Available
+2779_8047_23:00,2779,Zplay Padel,8047,Lapangan Pickle 2,2026-11-30,23:00 - 00:00,80000,Available
+1268_3728_23:00,1268,Max Padel,3728,Court M,2026-11-30,23:00 - 00:00,125000,Available
+1268_3729_23:00,1268,Max Padel,3729,Court A,2026-11-30,23:00 - 00:00,125000,Available
+1268_3730_23:00,1268,Max Padel,3730,Court X,2026-11-30,23:00 - 00:00,125000,Available
+1268_2393_23:00,1268,Max Padel,2393,Court 1,2026-11-30,23:00 - 00:00,125000,Available
+1268_2394_23:00,1268,Max Padel,2394,Court 2,2026-11-30,23:00 - 00:00,125000,Available
+1268_2395_23:00,1268,Max Padel,2395,Court 3,2026-11-30,23:00 - 00:00,125000,Available
+1268_2396_23:00,1268,Max Padel,2396,Court 4,2026-11-30,23:00 - 00:00,125000,Available
+1679_4888_23:00,1679,IPC Padel Club Kedoya,4888,1 Blue,2026-11-30,23:00 - 00:00,150000,Available
+1679_6870_23:00,1679,IPC Padel Club Kedoya,6870,2 Blue,2026-11-30,23:00 - 00:00,150000,Available
+1679_6871_23:00,1679,IPC Padel Club Kedoya,6871,3 Green,2026-11-30,23:00 - 00:00,150000,Available
+1679_6872_23:00,1679,IPC Padel Club Kedoya,6872,4 Green,2026-11-30,23:00 - 00:00,150000,Available
+1679_6873_23:00,1679,IPC Padel Club Kedoya,6873,5 Terracotta,2026-11-30,23:00 - 00:00,150000,Available
+1679_6874_23:00,1679,IPC Padel Club Kedoya,6874,6 Terracotta,2026-11-30,23:00 - 00:00,150000,Available
+1679_6875_23:00,1679,IPC Padel Club Kedoya,6875,7 Pink,2026-11-30,23:00 - 00:00,150000,Available
+1679_6876_23:00,1679,IPC Padel Club Kedoya,6876,8 Pink,2026-11-30,23:00 - 00:00,150000,Available
+2983_6954_23:00,2983,YOLO Padel and Lifestyle Slipi,6954,Court 1,2026-11-30,23:00 - 00:00,375000,Available
+2983_6955_23:00,2983,YOLO Padel and Lifestyle Slipi,6955,Court 2,2026-11-30,23:00 - 00:00,375000,Available
+3351_8504_23:00,3351,DAAN MOGOT PADEL COURT,8504,Court 1,2026-11-30,23:00 - 00:00,175000,Available
+3351_8505_23:00,3351,DAAN MOGOT PADEL COURT,8505,Court 2,2026-11-30,23:00 - 00:00,175000,Available
+3351_8506_23:00,3351,DAAN MOGOT PADEL COURT,8506,Court 3,2026-11-30,23:00 - 00:00,175000,Booked
+3351_8507_23:00,3351,DAAN MOGOT PADEL COURT,8507,Court 4,2026-11-30,23:00 - 00:00,175000,Available
+3351_8508_23:00,3351,DAAN MOGOT PADEL COURT,8508,Court 5,2026-11-30,23:00 - 00:00,175000,Available
+3351_8509_23:00,3351,DAAN MOGOT PADEL COURT,8509,Court 6,2026-11-30,23:00 - 00:00,175000,Available
+3351_13353_23:00,3351,DAAN MOGOT PADEL COURT,13353,Mahjong,2026-11-30,23:00 - 00:00,50000,Available
+2140_4413_23:00,2140,RacketGo Citra 5,4413,FANTECH BLUE ( 1 ),2026-11-30,23:00 - 00:00,125000,Available
+2140_4414_23:00,2140,RacketGo Citra 5,4414,TEH PUCUK GREEN (2),2026-11-30,23:00 - 00:00,125000,Available
+2140_4422_23:00,2140,RacketGo Citra 5,4422,TELOON PINK (3),2026-11-30,23:00 - 00:00,125000,Available
+2140_4423_23:00,2140,RacketGo Citra 5,4423,TERRACOTA (4),2026-11-30,23:00 - 00:00,125000,Available
+2353_4974_23:00,2353,The Level 9 Padel,4974,V I P -  Wimbledon,2026-11-30,23:00 - 00:00,150000,Available
+2353_4975_23:00,2353,The Level 9 Padel,4975,V I P - Roland Garros,2026-11-30,23:00 - 00:00,150000,Available
+2353_5029_23:00,2353,The Level 9 Padel,5029,Court A,2026-11-30,23:00 - 00:00,150000,Available
+2353_5030_23:00,2353,The Level 9 Padel,5030,Court B,2026-11-30,23:00 - 00:00,150000,Available
+2353_5053_23:00,2353,The Level 9 Padel,5053,Court C,2026-11-30,23:00 - 00:00,150000,Available
+2353_5067_23:00,2353,The Level 9 Padel,5067,Court D,2026-11-30,23:00 - 00:00,150000,Available
+2353_5071_23:00,2353,The Level 9 Padel,5071,Court E > High Roof Membrane,2026-11-30,23:00 - 00:00,150000,Available
+2353_5072_23:00,2353,The Level 9 Padel,5072,Court F > High Roof Membrane,2026-11-30,23:00 - 00:00,150000,Available
+2353_5073_23:00,2353,The Level 9 Padel,5073,Court G,2026-11-30,23:00 - 00:00,150000,Available
+2353_5076_23:00,2353,The Level 9 Padel,5076,Court H,2026-11-30,23:00 - 00:00,150000,Available
+2353_5077_23:00,2353,The Level 9 Padel,5077,Court K,2026-11-30,23:00 - 00:00,150000,Available
