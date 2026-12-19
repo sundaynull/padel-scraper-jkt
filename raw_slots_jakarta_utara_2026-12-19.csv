@@ -3829,73 +3829,60 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1697_3473_20:00,1697,Urban Racquet Club,3473,Padel A,2026-12-19,20:00 - 21:00,99000,Available
 1697_3473_21:00,1697,Urban Racquet Club,3473,Padel A,2026-12-19,21:00 - 22:00,99000,Available
 1697_3473_22:00,1697,Urban Racquet Club,3473,Padel A,2026-12-19,22:00 - 23:00,99000,Available
-1697_3473_23:00,1697,Urban Racquet Club,3473,Padel A,2026-12-19,23:00 - 00:00,99000,Available
 1697_3572_18:00,1697,Urban Racquet Club,3572,Padel B,2026-12-19,18:00 - 19:00,99000,Booked
 1697_3572_19:00,1697,Urban Racquet Club,3572,Padel B,2026-12-19,19:00 - 20:00,99000,Booked
 1697_3572_20:00,1697,Urban Racquet Club,3572,Padel B,2026-12-19,20:00 - 21:00,99000,Available
 1697_3572_21:00,1697,Urban Racquet Club,3572,Padel B,2026-12-19,21:00 - 22:00,99000,Available
 1697_3572_22:00,1697,Urban Racquet Club,3572,Padel B,2026-12-19,22:00 - 23:00,99000,Available
-1697_3572_23:00,1697,Urban Racquet Club,3572,Padel B,2026-12-19,23:00 - 00:00,99000,Available
 1697_3573_18:00,1697,Urban Racquet Club,3573,Padel C,2026-12-19,18:00 - 19:00,99000,Available
 1697_3573_19:00,1697,Urban Racquet Club,3573,Padel C,2026-12-19,19:00 - 20:00,99000,Available
 1697_3573_20:00,1697,Urban Racquet Club,3573,Padel C,2026-12-19,20:00 - 21:00,99000,Available
 1697_3573_21:00,1697,Urban Racquet Club,3573,Padel C,2026-12-19,21:00 - 22:00,99000,Available
 1697_3573_22:00,1697,Urban Racquet Club,3573,Padel C,2026-12-19,22:00 - 23:00,99000,Available
-1697_3573_23:00,1697,Urban Racquet Club,3573,Padel C,2026-12-19,23:00 - 00:00,99000,Available
 1697_3574_18:00,1697,Urban Racquet Club,3574,Padel D,2026-12-19,18:00 - 19:00,99000,Booked
 1697_3574_19:00,1697,Urban Racquet Club,3574,Padel D,2026-12-19,19:00 - 20:00,99000,Booked
 1697_3574_20:00,1697,Urban Racquet Club,3574,Padel D,2026-12-19,20:00 - 21:00,99000,Booked
 1697_3574_21:00,1697,Urban Racquet Club,3574,Padel D,2026-12-19,21:00 - 22:00,99000,Booked
 1697_3574_22:00,1697,Urban Racquet Club,3574,Padel D,2026-12-19,22:00 - 23:00,99000,Available
-1697_3574_23:00,1697,Urban Racquet Club,3574,Padel D,2026-12-19,23:00 - 00:00,99000,Available
 1697_3575_18:00,1697,Urban Racquet Club,3575,Padel E,2026-12-19,18:00 - 19:00,99000,Available
 1697_3575_19:00,1697,Urban Racquet Club,3575,Padel E,2026-12-19,19:00 - 20:00,99000,Available
 1697_3575_20:00,1697,Urban Racquet Club,3575,Padel E,2026-12-19,20:00 - 21:00,99000,Available
 1697_3575_21:00,1697,Urban Racquet Club,3575,Padel E,2026-12-19,21:00 - 22:00,99000,Available
 1697_3575_22:00,1697,Urban Racquet Club,3575,Padel E,2026-12-19,22:00 - 23:00,99000,Available
-1697_3575_23:00,1697,Urban Racquet Club,3575,Padel E,2026-12-19,23:00 - 00:00,99000,Available
 1697_3576_18:00,1697,Urban Racquet Club,3576,Padel F,2026-12-19,18:00 - 19:00,99000,Available
 1697_3576_19:00,1697,Urban Racquet Club,3576,Padel F,2026-12-19,19:00 - 20:00,99000,Booked
 1697_3576_20:00,1697,Urban Racquet Club,3576,Padel F,2026-12-19,20:00 - 21:00,99000,Booked
 1697_3576_21:00,1697,Urban Racquet Club,3576,Padel F,2026-12-19,21:00 - 22:00,99000,Booked
 1697_3576_22:00,1697,Urban Racquet Club,3576,Padel F,2026-12-19,22:00 - 23:00,99000,Available
-1697_3576_23:00,1697,Urban Racquet Club,3576,Padel F,2026-12-19,23:00 - 00:00,99000,Available
 1697_3577_18:00,1697,Urban Racquet Club,3577,Tennis 1,2026-12-19,18:00 - 20:00,700000,Available
 1697_3577_20:00,1697,Urban Racquet Club,3577,Tennis 1,2026-12-19,20:00 - 22:00,700000,Available
 1697_3577_22:00,1697,Urban Racquet Club,3577,Tennis 1,2026-12-19,22:00 - 23:00,200000,Booked
-1697_3577_23:00,1697,Urban Racquet Club,3577,Tennis 1,2026-12-19,23:00 - 00:00,200000,Available
 1697_3474_18:00,1697,Urban Racquet Club,3474,Tennis 2,2026-12-19,18:00 - 20:00,700000,Available
 1697_3474_20:00,1697,Urban Racquet Club,3474,Tennis 2,2026-12-19,20:00 - 22:00,700000,Available
 1697_3474_22:00,1697,Urban Racquet Club,3474,Tennis 2,2026-12-19,22:00 - 23:00,200000,Available
-1697_3474_23:00,1697,Urban Racquet Club,3474,Tennis 2,2026-12-19,23:00 - 00:00,200000,Available
 1697_3578_18:00,1697,Urban Racquet Club,3578,Tennis 3,2026-12-19,18:00 - 20:00,700000,Booked
 1697_3578_20:00,1697,Urban Racquet Club,3578,Tennis 3,2026-12-19,20:00 - 22:00,700000,Available
 1697_3578_22:00,1697,Urban Racquet Club,3578,Tennis 3,2026-12-19,22:00 - 23:00,200000,Available
-1697_3578_23:00,1697,Urban Racquet Club,3578,Tennis 3,2026-12-19,23:00 - 00:00,200000,Available
 4179_10310_18:00,4179,The Raquette Temple Sunter,10310,Tennis Court,2026-12-19,18:00 - 19:00,400000,Booked
 4179_10310_19:00,4179,The Raquette Temple Sunter,10310,Tennis Court,2026-12-19,19:00 - 20:00,400000,Booked
 4179_10310_20:00,4179,The Raquette Temple Sunter,10310,Tennis Court,2026-12-19,20:00 - 21:00,400000,Booked
 4179_10310_21:00,4179,The Raquette Temple Sunter,10310,Tennis Court,2026-12-19,21:00 - 22:00,400000,Booked
 4179_10310_22:00,4179,The Raquette Temple Sunter,10310,Tennis Court,2026-12-19,22:00 - 23:00,400000,Available
-4179_10310_23:00,4179,The Raquette Temple Sunter,10310,Tennis Court,2026-12-19,23:00 - 00:00,400000,Available
 4179_10313_18:00,4179,The Raquette Temple Sunter,10313,Padel Court,2026-12-19,18:00 - 19:00,250000,Available
 4179_10313_19:00,4179,The Raquette Temple Sunter,10313,Padel Court,2026-12-19,19:00 - 20:00,250000,Available
 4179_10313_20:00,4179,The Raquette Temple Sunter,10313,Padel Court,2026-12-19,20:00 - 21:00,250000,Available
 4179_10313_21:00,4179,The Raquette Temple Sunter,10313,Padel Court,2026-12-19,21:00 - 22:00,250000,Available
 4179_10313_22:00,4179,The Raquette Temple Sunter,10313,Padel Court,2026-12-19,22:00 - 23:00,250000,Available
-4179_10313_23:00,4179,The Raquette Temple Sunter,10313,Padel Court,2026-12-19,23:00 - 00:00,250000,Available
 4179_15524_18:00,4179,The Raquette Temple Sunter,15524,Tenis Meja 1,2026-12-19,18:00 - 19:00,100000,Available
 4179_15524_19:00,4179,The Raquette Temple Sunter,15524,Tenis Meja 1,2026-12-19,19:00 - 20:00,100000,Available
 4179_15524_20:00,4179,The Raquette Temple Sunter,15524,Tenis Meja 1,2026-12-19,20:00 - 21:00,100000,Available
 4179_15524_21:00,4179,The Raquette Temple Sunter,15524,Tenis Meja 1,2026-12-19,21:00 - 22:00,100000,Available
 4179_15524_22:00,4179,The Raquette Temple Sunter,15524,Tenis Meja 1,2026-12-19,22:00 - 23:00,100000,Available
-4179_15524_23:00,4179,The Raquette Temple Sunter,15524,Tenis Meja 1,2026-12-19,23:00 - 00:00,100000,Available
 4179_15631_18:00,4179,The Raquette Temple Sunter,15631,Tenis Meja 2,2026-12-19,18:00 - 19:00,100000,Available
 4179_15631_19:00,4179,The Raquette Temple Sunter,15631,Tenis Meja 2,2026-12-19,19:00 - 20:00,100000,Available
 4179_15631_20:00,4179,The Raquette Temple Sunter,15631,Tenis Meja 2,2026-12-19,20:00 - 21:00,100000,Available
 4179_15631_21:00,4179,The Raquette Temple Sunter,15631,Tenis Meja 2,2026-12-19,21:00 - 22:00,100000,Available
 4179_15631_22:00,4179,The Raquette Temple Sunter,15631,Tenis Meja 2,2026-12-19,22:00 - 23:00,100000,Available
-4179_15631_23:00,4179,The Raquette Temple Sunter,15631,Tenis Meja 2,2026-12-19,23:00 - 00:00,100000,Available
 2422_5202_18:00,2422,Nordic Courts,5202,Tennis 1,2026-12-19,18:00 - 19:00,250000,Booked
 2422_5202_19:00,2422,Nordic Courts,5202,Tennis 1,2026-12-19,19:00 - 20:00,250000,Available
 2422_5202_20:00,2422,Nordic Courts,5202,Tennis 1,2026-12-19,20:00 - 21:00,250000,Available
@@ -3928,163 +3915,136 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 1450_2867_20:00,1450,MXL Ground,2867,Tennis A,2026-12-19,20:00 - 21:00,250000,Available
 1450_2867_21:00,1450,MXL Ground,2867,Tennis A,2026-12-19,21:00 - 22:00,250000,Available
 1450_2867_22:00,1450,MXL Ground,2867,Tennis A,2026-12-19,22:00 - 23:00,150000,Booked
-1450_2867_23:00,1450,MXL Ground,2867,Tennis A,2026-12-19,23:00 - 00:00,150000,Booked
 1450_2870_18:00,1450,MXL Ground,2870,Tennis B,2026-12-19,18:00 - 19:00,250000,Booked
 1450_2870_19:00,1450,MXL Ground,2870,Tennis B,2026-12-19,19:00 - 20:00,250000,Booked
 1450_2870_20:00,1450,MXL Ground,2870,Tennis B,2026-12-19,20:00 - 21:00,250000,Booked
 1450_2870_21:00,1450,MXL Ground,2870,Tennis B,2026-12-19,21:00 - 22:00,250000,Booked
 1450_2870_22:00,1450,MXL Ground,2870,Tennis B,2026-12-19,22:00 - 23:00,150000,Available
-1450_2870_23:00,1450,MXL Ground,2870,Tennis B,2026-12-19,23:00 - 00:00,150000,Available
 1450_2869_18:00,1450,MXL Ground,2869,Padel 1,2026-12-19,18:00 - 19:00,88000,Booked
 1450_2869_19:00,1450,MXL Ground,2869,Padel 1,2026-12-19,19:00 - 20:00,88000,Booked
 1450_2869_20:00,1450,MXL Ground,2869,Padel 1,2026-12-19,20:00 - 21:00,88000,Available
 1450_2869_21:00,1450,MXL Ground,2869,Padel 1,2026-12-19,21:00 - 22:00,88000,Available
 1450_2869_22:00,1450,MXL Ground,2869,Padel 1,2026-12-19,22:00 - 23:00,88000,Available
-1450_2869_23:00,1450,MXL Ground,2869,Padel 1,2026-12-19,23:00 - 00:00,88000,Available
 1450_2871_18:00,1450,MXL Ground,2871,Padel 2,2026-12-19,18:00 - 19:00,88000,Booked
 1450_2871_19:00,1450,MXL Ground,2871,Padel 2,2026-12-19,19:00 - 20:00,88000,Booked
 1450_2871_20:00,1450,MXL Ground,2871,Padel 2,2026-12-19,20:00 - 21:00,88000,Available
 1450_2871_21:00,1450,MXL Ground,2871,Padel 2,2026-12-19,21:00 - 22:00,88000,Available
 1450_2871_22:00,1450,MXL Ground,2871,Padel 2,2026-12-19,22:00 - 23:00,88000,Available
-1450_2871_23:00,1450,MXL Ground,2871,Padel 2,2026-12-19,23:00 - 00:00,88000,Available
 1450_2872_18:00,1450,MXL Ground,2872,Padel 3 VIP,2026-12-19,18:00 - 19:00,99000,Booked
 1450_2872_19:00,1450,MXL Ground,2872,Padel 3 VIP,2026-12-19,19:00 - 20:00,99000,Booked
 1450_2872_20:00,1450,MXL Ground,2872,Padel 3 VIP,2026-12-19,20:00 - 21:00,99000,Available
 1450_2872_21:00,1450,MXL Ground,2872,Padel 3 VIP,2026-12-19,21:00 - 22:00,99000,Available
 1450_2872_22:00,1450,MXL Ground,2872,Padel 3 VIP,2026-12-19,22:00 - 23:00,99000,Available
-1450_2872_23:00,1450,MXL Ground,2872,Padel 3 VIP,2026-12-19,23:00 - 00:00,99000,Available
 1336_2483_18:00,1336,Olympus Prime Sports Center - Bandengan,2483,Tennis Indoor 1 - Tribune,2026-12-19,18:00 - 19:00,275000,Booked
 1336_2483_19:00,1336,Olympus Prime Sports Center - Bandengan,2483,Tennis Indoor 1 - Tribune,2026-12-19,19:00 - 20:00,275000,Booked
 1336_2483_20:00,1336,Olympus Prime Sports Center - Bandengan,2483,Tennis Indoor 1 - Tribune,2026-12-19,20:00 - 21:00,275000,Booked
 1336_2483_21:00,1336,Olympus Prime Sports Center - Bandengan,2483,Tennis Indoor 1 - Tribune,2026-12-19,21:00 - 22:00,275000,Booked
 1336_2483_22:00,1336,Olympus Prime Sports Center - Bandengan,2483,Tennis Indoor 1 - Tribune,2026-12-19,22:00 - 23:00,275000,Available
-1336_2483_23:00,1336,Olympus Prime Sports Center - Bandengan,2483,Tennis Indoor 1 - Tribune,2026-12-19,23:00 - 00:00,275000,Available
 1336_2495_18:00,1336,Olympus Prime Sports Center - Bandengan,2495,Tennis Indoor 2 - Tribune,2026-12-19,18:00 - 19:00,275000,Booked
 1336_2495_19:00,1336,Olympus Prime Sports Center - Bandengan,2495,Tennis Indoor 2 - Tribune,2026-12-19,19:00 - 20:00,275000,Booked
 1336_2495_20:00,1336,Olympus Prime Sports Center - Bandengan,2495,Tennis Indoor 2 - Tribune,2026-12-19,20:00 - 21:00,275000,Available
 1336_2495_21:00,1336,Olympus Prime Sports Center - Bandengan,2495,Tennis Indoor 2 - Tribune,2026-12-19,21:00 - 22:00,275000,Available
 1336_2495_22:00,1336,Olympus Prime Sports Center - Bandengan,2495,Tennis Indoor 2 - Tribune,2026-12-19,22:00 - 23:00,275000,Available
-1336_2495_23:00,1336,Olympus Prime Sports Center - Bandengan,2495,Tennis Indoor 2 - Tribune,2026-12-19,23:00 - 00:00,275000,Available
 1336_2496_18:00,1336,Olympus Prime Sports Center - Bandengan,2496,Tennis Outdoor 3,2026-12-19,18:00 - 19:00,195000,Available
 1336_2496_19:00,1336,Olympus Prime Sports Center - Bandengan,2496,Tennis Outdoor 3,2026-12-19,19:00 - 20:00,195000,Available
 1336_2496_20:00,1336,Olympus Prime Sports Center - Bandengan,2496,Tennis Outdoor 3,2026-12-19,20:00 - 21:00,195000,Available
 1336_2496_21:00,1336,Olympus Prime Sports Center - Bandengan,2496,Tennis Outdoor 3,2026-12-19,21:00 - 22:00,195000,Available
 1336_2496_22:00,1336,Olympus Prime Sports Center - Bandengan,2496,Tennis Outdoor 3,2026-12-19,22:00 - 23:00,195000,Available
-1336_2496_23:00,1336,Olympus Prime Sports Center - Bandengan,2496,Tennis Outdoor 3,2026-12-19,23:00 - 00:00,195000,Available
 1336_2497_18:00,1336,Olympus Prime Sports Center - Bandengan,2497,Tennis Outdoor 4,2026-12-19,18:00 - 19:00,195000,Available
 1336_2497_19:00,1336,Olympus Prime Sports Center - Bandengan,2497,Tennis Outdoor 4,2026-12-19,19:00 - 20:00,195000,Booked
 1336_2497_20:00,1336,Olympus Prime Sports Center - Bandengan,2497,Tennis Outdoor 4,2026-12-19,20:00 - 21:00,195000,Booked
 1336_2497_21:00,1336,Olympus Prime Sports Center - Bandengan,2497,Tennis Outdoor 4,2026-12-19,21:00 - 22:00,195000,Available
 1336_2497_22:00,1336,Olympus Prime Sports Center - Bandengan,2497,Tennis Outdoor 4,2026-12-19,22:00 - 23:00,195000,Available
-1336_2497_23:00,1336,Olympus Prime Sports Center - Bandengan,2497,Tennis Outdoor 4,2026-12-19,23:00 - 00:00,195000,Available
 1336_2498_18:00,1336,Olympus Prime Sports Center - Bandengan,2498,Tennis Outdoor 5,2026-12-19,18:00 - 19:00,195000,Booked
 1336_2498_19:00,1336,Olympus Prime Sports Center - Bandengan,2498,Tennis Outdoor 5,2026-12-19,19:00 - 20:00,195000,Available
 1336_2498_20:00,1336,Olympus Prime Sports Center - Bandengan,2498,Tennis Outdoor 5,2026-12-19,20:00 - 21:00,195000,Available
 1336_2498_21:00,1336,Olympus Prime Sports Center - Bandengan,2498,Tennis Outdoor 5,2026-12-19,21:00 - 22:00,195000,Available
 1336_2498_22:00,1336,Olympus Prime Sports Center - Bandengan,2498,Tennis Outdoor 5,2026-12-19,22:00 - 23:00,195000,Available
-1336_2498_23:00,1336,Olympus Prime Sports Center - Bandengan,2498,Tennis Outdoor 5,2026-12-19,23:00 - 00:00,195000,Available
 1336_2499_18:00,1336,Olympus Prime Sports Center - Bandengan,2499,Tennis Outdoor 6,2026-12-19,18:00 - 19:00,195000,Booked
 1336_2499_19:00,1336,Olympus Prime Sports Center - Bandengan,2499,Tennis Outdoor 6,2026-12-19,19:00 - 20:00,195000,Available
 1336_2499_20:00,1336,Olympus Prime Sports Center - Bandengan,2499,Tennis Outdoor 6,2026-12-19,20:00 - 21:00,195000,Booked
 1336_2499_21:00,1336,Olympus Prime Sports Center - Bandengan,2499,Tennis Outdoor 6,2026-12-19,21:00 - 22:00,195000,Available
 1336_2499_22:00,1336,Olympus Prime Sports Center - Bandengan,2499,Tennis Outdoor 6,2026-12-19,22:00 - 23:00,195000,Available
-1336_2499_23:00,1336,Olympus Prime Sports Center - Bandengan,2499,Tennis Outdoor 6,2026-12-19,23:00 - 00:00,195000,Available
 1336_2500_18:00,1336,Olympus Prime Sports Center - Bandengan,2500,Padel Indoor White A,2026-12-19,18:00 - 19:00,180000,Booked
 1336_2500_19:00,1336,Olympus Prime Sports Center - Bandengan,2500,Padel Indoor White A,2026-12-19,19:00 - 20:00,180000,Booked
 1336_2500_20:00,1336,Olympus Prime Sports Center - Bandengan,2500,Padel Indoor White A,2026-12-19,20:00 - 21:00,180000,Available
 1336_2500_21:00,1336,Olympus Prime Sports Center - Bandengan,2500,Padel Indoor White A,2026-12-19,21:00 - 22:00,180000,Available
 1336_2500_22:00,1336,Olympus Prime Sports Center - Bandengan,2500,Padel Indoor White A,2026-12-19,22:00 - 23:00,180000,Available
-1336_2500_23:00,1336,Olympus Prime Sports Center - Bandengan,2500,Padel Indoor White A,2026-12-19,23:00 - 00:00,180000,Available
 1336_2501_18:00,1336,Olympus Prime Sports Center - Bandengan,2501,Padel Indoor White B,2026-12-19,18:00 - 19:00,180000,Available
 1336_2501_19:00,1336,Olympus Prime Sports Center - Bandengan,2501,Padel Indoor White B,2026-12-19,19:00 - 20:00,180000,Available
 1336_2501_20:00,1336,Olympus Prime Sports Center - Bandengan,2501,Padel Indoor White B,2026-12-19,20:00 - 21:00,180000,Available
 1336_2501_21:00,1336,Olympus Prime Sports Center - Bandengan,2501,Padel Indoor White B,2026-12-19,21:00 - 22:00,180000,Available
 1336_2501_22:00,1336,Olympus Prime Sports Center - Bandengan,2501,Padel Indoor White B,2026-12-19,22:00 - 23:00,180000,Available
-1336_2501_23:00,1336,Olympus Prime Sports Center - Bandengan,2501,Padel Indoor White B,2026-12-19,23:00 - 00:00,180000,Available
 1336_2502_18:00,1336,Olympus Prime Sports Center - Bandengan,2502,Padel Indoor Black C,2026-12-19,18:00 - 19:00,180000,Available
 1336_2502_19:00,1336,Olympus Prime Sports Center - Bandengan,2502,Padel Indoor Black C,2026-12-19,19:00 - 20:00,180000,Available
 1336_2502_20:00,1336,Olympus Prime Sports Center - Bandengan,2502,Padel Indoor Black C,2026-12-19,20:00 - 21:00,180000,Available
 1336_2502_21:00,1336,Olympus Prime Sports Center - Bandengan,2502,Padel Indoor Black C,2026-12-19,21:00 - 22:00,180000,Available
 1336_2502_22:00,1336,Olympus Prime Sports Center - Bandengan,2502,Padel Indoor Black C,2026-12-19,22:00 - 23:00,180000,Available
-1336_2502_23:00,1336,Olympus Prime Sports Center - Bandengan,2502,Padel Indoor Black C,2026-12-19,23:00 - 00:00,180000,Available
 1336_2503_18:00,1336,Olympus Prime Sports Center - Bandengan,2503,Padel Indoor Black D,2026-12-19,18:00 - 19:00,180000,Available
 1336_2503_19:00,1336,Olympus Prime Sports Center - Bandengan,2503,Padel Indoor Black D,2026-12-19,19:00 - 20:00,180000,Available
 1336_2503_20:00,1336,Olympus Prime Sports Center - Bandengan,2503,Padel Indoor Black D,2026-12-19,20:00 - 21:00,180000,Available
 1336_2503_21:00,1336,Olympus Prime Sports Center - Bandengan,2503,Padel Indoor Black D,2026-12-19,21:00 - 22:00,180000,Available
 1336_2503_22:00,1336,Olympus Prime Sports Center - Bandengan,2503,Padel Indoor Black D,2026-12-19,22:00 - 23:00,180000,Available
-1336_2503_23:00,1336,Olympus Prime Sports Center - Bandengan,2503,Padel Indoor Black D,2026-12-19,23:00 - 00:00,180000,Available
 1336_2504_18:00,1336,Olympus Prime Sports Center - Bandengan,2504,Pickleball Semi Indoor Court 1,2026-12-19,18:00 - 19:00,200000,Available
 1336_2504_19:00,1336,Olympus Prime Sports Center - Bandengan,2504,Pickleball Semi Indoor Court 1,2026-12-19,19:00 - 20:00,200000,Available
 1336_2504_20:00,1336,Olympus Prime Sports Center - Bandengan,2504,Pickleball Semi Indoor Court 1,2026-12-19,20:00 - 21:00,200000,Available
 1336_2504_21:00,1336,Olympus Prime Sports Center - Bandengan,2504,Pickleball Semi Indoor Court 1,2026-12-19,21:00 - 22:00,200000,Available
 1336_2504_22:00,1336,Olympus Prime Sports Center - Bandengan,2504,Pickleball Semi Indoor Court 1,2026-12-19,22:00 - 23:00,200000,Available
-1336_2504_23:00,1336,Olympus Prime Sports Center - Bandengan,2504,Pickleball Semi Indoor Court 1,2026-12-19,23:00 - 00:00,200000,Available
 1336_2505_18:00,1336,Olympus Prime Sports Center - Bandengan,2505,Pickleball Semi Indoor Court 2,2026-12-19,18:00 - 19:00,200000,Available
 1336_2505_19:00,1336,Olympus Prime Sports Center - Bandengan,2505,Pickleball Semi Indoor Court 2,2026-12-19,19:00 - 20:00,200000,Available
 1336_2505_20:00,1336,Olympus Prime Sports Center - Bandengan,2505,Pickleball Semi Indoor Court 2,2026-12-19,20:00 - 21:00,200000,Available
 1336_2505_21:00,1336,Olympus Prime Sports Center - Bandengan,2505,Pickleball Semi Indoor Court 2,2026-12-19,21:00 - 22:00,200000,Available
 1336_2505_22:00,1336,Olympus Prime Sports Center - Bandengan,2505,Pickleball Semi Indoor Court 2,2026-12-19,22:00 - 23:00,200000,Available
-1336_2505_23:00,1336,Olympus Prime Sports Center - Bandengan,2505,Pickleball Semi Indoor Court 2,2026-12-19,23:00 - 00:00,200000,Available
 2765_6232_18:00,2765,Fivestar Signature Club,6232,Court 1,2026-12-19,18:00 - 19:00,250000,Booked
 2765_6232_19:00,2765,Fivestar Signature Club,6232,Court 1,2026-12-19,19:00 - 20:00,250000,Booked
 2765_6232_20:00,2765,Fivestar Signature Club,6232,Court 1,2026-12-19,20:00 - 21:00,250000,Booked
 2765_6232_21:00,2765,Fivestar Signature Club,6232,Court 1,2026-12-19,21:00 - 22:00,250000,Booked
 2765_6232_22:00,2765,Fivestar Signature Club,6232,Court 1,2026-12-19,22:00 - 23:00,75000,Booked
-2765_6232_23:00,2765,Fivestar Signature Club,6232,Court 1,2026-12-19,23:00 - 00:00,75000,Available
 2765_6289_18:00,2765,Fivestar Signature Club,6289,Court UniversalBPR,2026-12-19,18:00 - 19:00,250000,Booked
 2765_6289_19:00,2765,Fivestar Signature Club,6289,Court UniversalBPR,2026-12-19,19:00 - 20:00,250000,Booked
 2765_6289_20:00,2765,Fivestar Signature Club,6289,Court UniversalBPR,2026-12-19,20:00 - 21:00,250000,Booked
 2765_6289_21:00,2765,Fivestar Signature Club,6289,Court UniversalBPR,2026-12-19,21:00 - 22:00,250000,Booked
 2765_6289_22:00,2765,Fivestar Signature Club,6289,Court UniversalBPR,2026-12-19,22:00 - 23:00,75000,Booked
-2765_6289_23:00,2765,Fivestar Signature Club,6289,Court UniversalBPR,2026-12-19,23:00 - 00:00,75000,Available
 2765_6290_18:00,2765,Fivestar Signature Club,6290,Court 3,2026-12-19,18:00 - 19:00,250000,Booked
 2765_6290_19:00,2765,Fivestar Signature Club,6290,Court 3,2026-12-19,19:00 - 20:00,250000,Booked
 2765_6290_20:00,2765,Fivestar Signature Club,6290,Court 3,2026-12-19,20:00 - 21:00,250000,Booked
 2765_6290_21:00,2765,Fivestar Signature Club,6290,Court 3,2026-12-19,21:00 - 22:00,250000,Available
 2765_6290_22:00,2765,Fivestar Signature Club,6290,Court 3,2026-12-19,22:00 - 23:00,75000,Available
-2765_6290_23:00,2765,Fivestar Signature Club,6290,Court 3,2026-12-19,23:00 - 00:00,75000,Available
 2765_6291_18:00,2765,Fivestar Signature Club,6291,Court Haier,2026-12-19,18:00 - 19:00,250000,Booked
 2765_6291_19:00,2765,Fivestar Signature Club,6291,Court Haier,2026-12-19,19:00 - 20:00,250000,Booked
 2765_6291_20:00,2765,Fivestar Signature Club,6291,Court Haier,2026-12-19,20:00 - 21:00,250000,Booked
 2765_6291_21:00,2765,Fivestar Signature Club,6291,Court Haier,2026-12-19,21:00 - 22:00,250000,Available
 2765_6291_22:00,2765,Fivestar Signature Club,6291,Court Haier,2026-12-19,22:00 - 23:00,75000,Available
-2765_6291_23:00,2765,Fivestar Signature Club,6291,Court Haier,2026-12-19,23:00 - 00:00,75000,Available
 2765_11352_18:00,2765,Fivestar Signature Club,11352,Court VIP,2026-12-19,18:00 - 19:00,750000,Booked
 2765_11352_19:00,2765,Fivestar Signature Club,11352,Court VIP,2026-12-19,19:00 - 20:00,750000,Booked
 2765_11352_20:00,2765,Fivestar Signature Club,11352,Court VIP,2026-12-19,20:00 - 21:00,750000,Booked
 2765_11352_21:00,2765,Fivestar Signature Club,11352,Court VIP,2026-12-19,21:00 - 22:00,750000,Available
 2765_11352_22:00,2765,Fivestar Signature Club,11352,Court VIP,2026-12-19,22:00 - 23:00,750000,Available
-2765_11352_23:00,2765,Fivestar Signature Club,11352,Court VIP,2026-12-19,23:00 - 00:00,750000,Available
 2765_12427_18:00,2765,Fivestar Signature Club,12427,Mahjong 1,2026-12-19,18:00 - 19:00,50000,Booked
 2765_12427_19:00,2765,Fivestar Signature Club,12427,Mahjong 1,2026-12-19,19:00 - 20:00,50000,Available
 2765_12427_20:00,2765,Fivestar Signature Club,12427,Mahjong 1,2026-12-19,20:00 - 21:00,50000,Available
 2765_12427_21:00,2765,Fivestar Signature Club,12427,Mahjong 1,2026-12-19,21:00 - 22:00,50000,Available
 2765_12427_22:00,2765,Fivestar Signature Club,12427,Mahjong 1,2026-12-19,22:00 - 23:00,50000,Available
-2765_12427_23:00,2765,Fivestar Signature Club,12427,Mahjong 1,2026-12-19,23:00 - 00:00,50000,Available
 2765_12428_18:00,2765,Fivestar Signature Club,12428,Mahjong 2,2026-12-19,18:00 - 19:00,50000,Booked
 2765_12428_19:00,2765,Fivestar Signature Club,12428,Mahjong 2,2026-12-19,19:00 - 20:00,50000,Available
 2765_12428_20:00,2765,Fivestar Signature Club,12428,Mahjong 2,2026-12-19,20:00 - 21:00,50000,Available
 2765_12428_21:00,2765,Fivestar Signature Club,12428,Mahjong 2,2026-12-19,21:00 - 22:00,50000,Available
 2765_12428_22:00,2765,Fivestar Signature Club,12428,Mahjong 2,2026-12-19,22:00 - 23:00,50000,Available
-2765_12428_23:00,2765,Fivestar Signature Club,12428,Mahjong 2,2026-12-19,23:00 - 00:00,50000,Available
 2765_12429_18:00,2765,Fivestar Signature Club,12429,Mahjong 3,2026-12-19,18:00 - 19:00,50000,Booked
 2765_12429_19:00,2765,Fivestar Signature Club,12429,Mahjong 3,2026-12-19,19:00 - 20:00,50000,Booked
 2765_12429_20:00,2765,Fivestar Signature Club,12429,Mahjong 3,2026-12-19,20:00 - 21:00,50000,Available
 2765_12429_21:00,2765,Fivestar Signature Club,12429,Mahjong 3,2026-12-19,21:00 - 22:00,50000,Available
 2765_12429_22:00,2765,Fivestar Signature Club,12429,Mahjong 3,2026-12-19,22:00 - 23:00,50000,Available
-2765_12429_23:00,2765,Fivestar Signature Club,12429,Mahjong 3,2026-12-19,23:00 - 00:00,50000,Available
 2765_12430_18:00,2765,Fivestar Signature Club,12430,Mahjong 4,2026-12-19,18:00 - 19:00,50000,Booked
 2765_12430_19:00,2765,Fivestar Signature Club,12430,Mahjong 4,2026-12-19,19:00 - 20:00,50000,Booked
 2765_12430_20:00,2765,Fivestar Signature Club,12430,Mahjong 4,2026-12-19,20:00 - 21:00,50000,Booked
 2765_12430_21:00,2765,Fivestar Signature Club,12430,Mahjong 4,2026-12-19,21:00 - 22:00,50000,Booked
 2765_12430_22:00,2765,Fivestar Signature Club,12430,Mahjong 4,2026-12-19,22:00 - 23:00,50000,Available
-2765_12430_23:00,2765,Fivestar Signature Club,12430,Mahjong 4,2026-12-19,23:00 - 00:00,50000,Available
 2765_12431_18:00,2765,Fivestar Signature Club,12431,Mahjong 5,2026-12-19,18:00 - 19:00,50000,Booked
 2765_12431_19:00,2765,Fivestar Signature Club,12431,Mahjong 5,2026-12-19,19:00 - 20:00,50000,Booked
 2765_12431_20:00,2765,Fivestar Signature Club,12431,Mahjong 5,2026-12-19,20:00 - 21:00,50000,Booked
 2765_12431_21:00,2765,Fivestar Signature Club,12431,Mahjong 5,2026-12-19,21:00 - 22:00,50000,Available
 2765_12431_22:00,2765,Fivestar Signature Club,12431,Mahjong 5,2026-12-19,22:00 - 23:00,50000,Available
-2765_12431_23:00,2765,Fivestar Signature Club,12431,Mahjong 5,2026-12-19,23:00 - 00:00,50000,Available
 3627_8972_18:00,3627,Gading Mas Racquet Club,8972,Padel 1,2026-12-19,18:00 - 19:00,150000,Booked
 3627_8972_19:00,3627,Gading Mas Racquet Club,8972,Padel 1,2026-12-19,19:00 - 20:00,150000,Available
 3627_8972_20:00,3627,Gading Mas Racquet Club,8972,Padel 1,2026-12-19,20:00 - 21:00,150000,Available
@@ -4125,133 +4085,111 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 2124_4392_20:00,2124,MSC Padel Sunter,4392,Lapangan 1,2026-12-19,20:00 - 21:00,50000,Available
 2124_4392_21:00,2124,MSC Padel Sunter,4392,Lapangan 1,2026-12-19,21:00 - 22:00,50000,Available
 2124_4392_22:00,2124,MSC Padel Sunter,4392,Lapangan 1,2026-12-19,22:00 - 23:00,50000,Available
-2124_4392_23:00,2124,MSC Padel Sunter,4392,Lapangan 1,2026-12-19,23:00 - 00:00,50000,Available
 2124_4435_18:00,2124,MSC Padel Sunter,4435,Lapangan 2,2026-12-19,18:00 - 19:00,50000,Available
 2124_4435_19:00,2124,MSC Padel Sunter,4435,Lapangan 2,2026-12-19,19:00 - 20:00,50000,Available
 2124_4435_20:00,2124,MSC Padel Sunter,4435,Lapangan 2,2026-12-19,20:00 - 21:00,50000,Available
 2124_4435_21:00,2124,MSC Padel Sunter,4435,Lapangan 2,2026-12-19,21:00 - 22:00,50000,Available
 2124_4435_22:00,2124,MSC Padel Sunter,4435,Lapangan 2,2026-12-19,22:00 - 23:00,50000,Available
-2124_4435_23:00,2124,MSC Padel Sunter,4435,Lapangan 2,2026-12-19,23:00 - 00:00,50000,Available
 1579_3199_18:00,1579,Ultradome Padel Tennis Lounge,3199,T1,2026-12-19,18:00 - 19:00,275000,Booked
 1579_3199_19:00,1579,Ultradome Padel Tennis Lounge,3199,T1,2026-12-19,19:00 - 20:00,275000,Booked
 1579_3199_20:00,1579,Ultradome Padel Tennis Lounge,3199,T1,2026-12-19,20:00 - 21:00,275000,Booked
 1579_3199_21:00,1579,Ultradome Padel Tennis Lounge,3199,T1,2026-12-19,21:00 - 22:00,275000,Available
 1579_3199_22:00,1579,Ultradome Padel Tennis Lounge,3199,T1,2026-12-19,22:00 - 23:00,125000,Booked
-1579_3199_23:00,1579,Ultradome Padel Tennis Lounge,3199,T1,2026-12-19,23:00 - 00:00,125000,Booked
 1579_3328_18:00,1579,Ultradome Padel Tennis Lounge,3328,T2,2026-12-19,18:00 - 19:00,275000,Booked
 1579_3328_19:00,1579,Ultradome Padel Tennis Lounge,3328,T2,2026-12-19,19:00 - 20:00,275000,Booked
 1579_3328_20:00,1579,Ultradome Padel Tennis Lounge,3328,T2,2026-12-19,20:00 - 21:00,275000,Booked
 1579_3328_21:00,1579,Ultradome Padel Tennis Lounge,3328,T2,2026-12-19,21:00 - 22:00,275000,Booked
 1579_3328_22:00,1579,Ultradome Padel Tennis Lounge,3328,T2,2026-12-19,22:00 - 23:00,125000,Booked
-1579_3328_23:00,1579,Ultradome Padel Tennis Lounge,3328,T2,2026-12-19,23:00 - 00:00,125000,Available
 1579_3329_18:00,1579,Ultradome Padel Tennis Lounge,3329,T3,2026-12-19,18:00 - 19:00,275000,Booked
 1579_3329_19:00,1579,Ultradome Padel Tennis Lounge,3329,T3,2026-12-19,19:00 - 20:00,275000,Booked
 1579_3329_20:00,1579,Ultradome Padel Tennis Lounge,3329,T3,2026-12-19,20:00 - 21:00,275000,Booked
 1579_3329_21:00,1579,Ultradome Padel Tennis Lounge,3329,T3,2026-12-19,21:00 - 22:00,275000,Available
 1579_3329_22:00,1579,Ultradome Padel Tennis Lounge,3329,T3,2026-12-19,22:00 - 23:00,125000,Booked
-1579_3329_23:00,1579,Ultradome Padel Tennis Lounge,3329,T3,2026-12-19,23:00 - 00:00,125000,Booked
 1579_3330_18:00,1579,Ultradome Padel Tennis Lounge,3330,T4,2026-12-19,18:00 - 19:00,275000,Booked
 1579_3330_19:00,1579,Ultradome Padel Tennis Lounge,3330,T4,2026-12-19,19:00 - 20:00,275000,Booked
 1579_3330_20:00,1579,Ultradome Padel Tennis Lounge,3330,T4,2026-12-19,20:00 - 21:00,275000,Booked
 1579_3330_21:00,1579,Ultradome Padel Tennis Lounge,3330,T4,2026-12-19,21:00 - 22:00,275000,Available
 1579_3330_22:00,1579,Ultradome Padel Tennis Lounge,3330,T4,2026-12-19,22:00 - 23:00,125000,Booked
-1579_3330_23:00,1579,Ultradome Padel Tennis Lounge,3330,T4,2026-12-19,23:00 - 00:00,125000,Booked
 1579_3246_18:00,1579,Ultradome Padel Tennis Lounge,3246,P1,2026-12-19,18:00 - 19:00,170000,Available
 1579_3246_19:00,1579,Ultradome Padel Tennis Lounge,3246,P1,2026-12-19,19:00 - 20:00,170000,Available
 1579_3246_20:00,1579,Ultradome Padel Tennis Lounge,3246,P1,2026-12-19,20:00 - 21:00,170000,Available
 1579_3246_21:00,1579,Ultradome Padel Tennis Lounge,3246,P1,2026-12-19,21:00 - 22:00,170000,Available
 1579_3246_22:00,1579,Ultradome Padel Tennis Lounge,3246,P1,2026-12-19,22:00 - 23:00,99000,Available
-1579_3246_23:00,1579,Ultradome Padel Tennis Lounge,3246,P1,2026-12-19,23:00 - 00:00,99000,Available
 1579_3331_18:00,1579,Ultradome Padel Tennis Lounge,3331,P2,2026-12-19,18:00 - 19:00,170000,Available
 1579_3331_19:00,1579,Ultradome Padel Tennis Lounge,3331,P2,2026-12-19,19:00 - 20:00,170000,Available
 1579_3331_20:00,1579,Ultradome Padel Tennis Lounge,3331,P2,2026-12-19,20:00 - 21:00,170000,Available
 1579_3331_21:00,1579,Ultradome Padel Tennis Lounge,3331,P2,2026-12-19,21:00 - 22:00,170000,Available
 1579_3331_22:00,1579,Ultradome Padel Tennis Lounge,3331,P2,2026-12-19,22:00 - 23:00,99000,Available
-1579_3331_23:00,1579,Ultradome Padel Tennis Lounge,3331,P2,2026-12-19,23:00 - 00:00,99000,Available
 1579_3332_18:00,1579,Ultradome Padel Tennis Lounge,3332,P3,2026-12-19,18:00 - 19:00,170000,Available
 1579_3332_19:00,1579,Ultradome Padel Tennis Lounge,3332,P3,2026-12-19,19:00 - 20:00,170000,Available
 1579_3332_20:00,1579,Ultradome Padel Tennis Lounge,3332,P3,2026-12-19,20:00 - 21:00,170000,Available
 1579_3332_21:00,1579,Ultradome Padel Tennis Lounge,3332,P3,2026-12-19,21:00 - 22:00,170000,Available
 1579_3332_22:00,1579,Ultradome Padel Tennis Lounge,3332,P3,2026-12-19,22:00 - 23:00,99000,Available
-1579_3332_23:00,1579,Ultradome Padel Tennis Lounge,3332,P3,2026-12-19,23:00 - 00:00,99000,Available
 1579_3333_18:00,1579,Ultradome Padel Tennis Lounge,3333,P4,2026-12-19,18:00 - 19:00,170000,Available
 1579_3333_19:00,1579,Ultradome Padel Tennis Lounge,3333,P4,2026-12-19,19:00 - 20:00,170000,Available
 1579_3333_20:00,1579,Ultradome Padel Tennis Lounge,3333,P4,2026-12-19,20:00 - 21:00,170000,Available
 1579_3333_21:00,1579,Ultradome Padel Tennis Lounge,3333,P4,2026-12-19,21:00 - 22:00,170000,Available
 1579_3333_22:00,1579,Ultradome Padel Tennis Lounge,3333,P4,2026-12-19,22:00 - 23:00,99000,Available
-1579_3333_23:00,1579,Ultradome Padel Tennis Lounge,3333,P4,2026-12-19,23:00 - 00:00,99000,Available
 1579_3334_18:00,1579,Ultradome Padel Tennis Lounge,3334,P5,2026-12-19,18:00 - 19:00,170000,Available
 1579_3334_19:00,1579,Ultradome Padel Tennis Lounge,3334,P5,2026-12-19,19:00 - 20:00,170000,Available
 1579_3334_20:00,1579,Ultradome Padel Tennis Lounge,3334,P5,2026-12-19,20:00 - 21:00,170000,Available
 1579_3334_21:00,1579,Ultradome Padel Tennis Lounge,3334,P5,2026-12-19,21:00 - 22:00,170000,Available
 1579_3334_22:00,1579,Ultradome Padel Tennis Lounge,3334,P5,2026-12-19,22:00 - 23:00,99000,Available
-1579_3334_23:00,1579,Ultradome Padel Tennis Lounge,3334,P5,2026-12-19,23:00 - 00:00,99000,Available
 1579_12192_18:00,1579,Ultradome Padel Tennis Lounge,12192,Mahjong Table 1 (automatic),2026-12-19,18:00 - 19:00,100000,Available
 1579_12192_19:00,1579,Ultradome Padel Tennis Lounge,12192,Mahjong Table 1 (automatic),2026-12-19,19:00 - 20:00,100000,Available
 1579_12192_20:00,1579,Ultradome Padel Tennis Lounge,12192,Mahjong Table 1 (automatic),2026-12-19,20:00 - 21:00,100000,Available
 1579_12192_21:00,1579,Ultradome Padel Tennis Lounge,12192,Mahjong Table 1 (automatic),2026-12-19,21:00 - 22:00,100000,Available
 1579_12192_22:00,1579,Ultradome Padel Tennis Lounge,12192,Mahjong Table 1 (automatic),2026-12-19,22:00 - 23:00,100000,Available
-1579_12192_23:00,1579,Ultradome Padel Tennis Lounge,12192,Mahjong Table 1 (automatic),2026-12-19,23:00 - 00:00,100000,Available
 1579_12193_18:00,1579,Ultradome Padel Tennis Lounge,12193,Mahjong Table 2 (automatic),2026-12-19,18:00 - 19:00,100000,Available
 1579_12193_19:00,1579,Ultradome Padel Tennis Lounge,12193,Mahjong Table 2 (automatic),2026-12-19,19:00 - 20:00,100000,Available
 1579_12193_20:00,1579,Ultradome Padel Tennis Lounge,12193,Mahjong Table 2 (automatic),2026-12-19,20:00 - 21:00,100000,Available
 1579_12193_21:00,1579,Ultradome Padel Tennis Lounge,12193,Mahjong Table 2 (automatic),2026-12-19,21:00 - 22:00,100000,Available
 1579_12193_22:00,1579,Ultradome Padel Tennis Lounge,12193,Mahjong Table 2 (automatic),2026-12-19,22:00 - 23:00,100000,Available
-1579_12193_23:00,1579,Ultradome Padel Tennis Lounge,12193,Mahjong Table 2 (automatic),2026-12-19,23:00 - 00:00,100000,Available
 1579_12191_18:00,1579,Ultradome Padel Tennis Lounge,12191,Mahjong Table (manual),2026-12-19,18:00 - 19:00,50000,Available
 1579_12191_19:00,1579,Ultradome Padel Tennis Lounge,12191,Mahjong Table (manual),2026-12-19,19:00 - 20:00,50000,Available
 1579_12191_20:00,1579,Ultradome Padel Tennis Lounge,12191,Mahjong Table (manual),2026-12-19,20:00 - 21:00,50000,Available
 1579_12191_21:00,1579,Ultradome Padel Tennis Lounge,12191,Mahjong Table (manual),2026-12-19,21:00 - 22:00,50000,Available
 1579_12191_22:00,1579,Ultradome Padel Tennis Lounge,12191,Mahjong Table (manual),2026-12-19,22:00 - 23:00,50000,Available
-1579_12191_23:00,1579,Ultradome Padel Tennis Lounge,12191,Mahjong Table (manual),2026-12-19,23:00 - 00:00,50000,Available
 4675_12166_18:00,4675,Padre Padel Kelapa Gading,12166,Court 1 - Green,2026-12-19,18:00 - 19:00,175000,Available
 4675_12166_19:00,4675,Padre Padel Kelapa Gading,12166,Court 1 - Green,2026-12-19,19:00 - 20:00,175000,Available
 4675_12166_20:00,4675,Padre Padel Kelapa Gading,12166,Court 1 - Green,2026-12-19,20:00 - 21:00,175000,Available
 4675_12166_21:00,4675,Padre Padel Kelapa Gading,12166,Court 1 - Green,2026-12-19,21:00 - 22:00,175000,Available
 4675_12166_22:00,4675,Padre Padel Kelapa Gading,12166,Court 1 - Green,2026-12-19,22:00 - 23:00,150000,Available
-4675_12166_23:00,4675,Padre Padel Kelapa Gading,12166,Court 1 - Green,2026-12-19,23:00 - 00:00,150000,Available
 4675_12167_18:00,4675,Padre Padel Kelapa Gading,12167,Court 2 - Terracotta.,2026-12-19,18:00 - 19:00,175000,Available
 4675_12167_19:00,4675,Padre Padel Kelapa Gading,12167,Court 2 - Terracotta.,2026-12-19,19:00 - 20:00,175000,Available
 4675_12167_20:00,4675,Padre Padel Kelapa Gading,12167,Court 2 - Terracotta.,2026-12-19,20:00 - 21:00,175000,Available
 4675_12167_21:00,4675,Padre Padel Kelapa Gading,12167,Court 2 - Terracotta.,2026-12-19,21:00 - 22:00,175000,Available
 4675_12167_22:00,4675,Padre Padel Kelapa Gading,12167,Court 2 - Terracotta.,2026-12-19,22:00 - 23:00,150000,Available
-4675_12167_23:00,4675,Padre Padel Kelapa Gading,12167,Court 2 - Terracotta.,2026-12-19,23:00 - 00:00,150000,Available
 4675_12168_18:00,4675,Padre Padel Kelapa Gading,12168,Court 3 - Blue.,2026-12-19,18:00 - 19:00,175000,Available
 4675_12168_19:00,4675,Padre Padel Kelapa Gading,12168,Court 3 - Blue.,2026-12-19,19:00 - 20:00,175000,Available
 4675_12168_20:00,4675,Padre Padel Kelapa Gading,12168,Court 3 - Blue.,2026-12-19,20:00 - 21:00,175000,Available
 4675_12168_21:00,4675,Padre Padel Kelapa Gading,12168,Court 3 - Blue.,2026-12-19,21:00 - 22:00,175000,Available
 4675_12168_22:00,4675,Padre Padel Kelapa Gading,12168,Court 3 - Blue.,2026-12-19,22:00 - 23:00,150000,Available
-4675_12168_23:00,4675,Padre Padel Kelapa Gading,12168,Court 3 - Blue.,2026-12-19,23:00 - 00:00,150000,Available
 4675_12169_18:00,4675,Padre Padel Kelapa Gading,12169,Court 4 - Pink,2026-12-19,18:00 - 19:00,175000,Available
 4675_12169_19:00,4675,Padre Padel Kelapa Gading,12169,Court 4 - Pink,2026-12-19,19:00 - 20:00,175000,Available
 4675_12169_20:00,4675,Padre Padel Kelapa Gading,12169,Court 4 - Pink,2026-12-19,20:00 - 21:00,175000,Available
 4675_12169_21:00,4675,Padre Padel Kelapa Gading,12169,Court 4 - Pink,2026-12-19,21:00 - 22:00,175000,Available
 4675_12169_22:00,4675,Padre Padel Kelapa Gading,12169,Court 4 - Pink,2026-12-19,22:00 - 23:00,150000,Available
-4675_12169_23:00,4675,Padre Padel Kelapa Gading,12169,Court 4 - Pink,2026-12-19,23:00 - 00:00,150000,Available
 4675_12170_18:00,4675,Padre Padel Kelapa Gading,12170,Court 5 - Pink,2026-12-19,18:00 - 19:00,175000,Available
 4675_12170_19:00,4675,Padre Padel Kelapa Gading,12170,Court 5 - Pink,2026-12-19,19:00 - 20:00,175000,Available
 4675_12170_20:00,4675,Padre Padel Kelapa Gading,12170,Court 5 - Pink,2026-12-19,20:00 - 21:00,175000,Available
 4675_12170_21:00,4675,Padre Padel Kelapa Gading,12170,Court 5 - Pink,2026-12-19,21:00 - 22:00,175000,Available
 4675_12170_22:00,4675,Padre Padel Kelapa Gading,12170,Court 5 - Pink,2026-12-19,22:00 - 23:00,150000,Available
-4675_12170_23:00,4675,Padre Padel Kelapa Gading,12170,Court 5 - Pink,2026-12-19,23:00 - 00:00,150000,Available
 4675_12171_18:00,4675,Padre Padel Kelapa Gading,12171,Court 6 - Black.,2026-12-19,18:00 - 19:00,175000,Available
 4675_12171_19:00,4675,Padre Padel Kelapa Gading,12171,Court 6 - Black.,2026-12-19,19:00 - 20:00,175000,Available
 4675_12171_20:00,4675,Padre Padel Kelapa Gading,12171,Court 6 - Black.,2026-12-19,20:00 - 21:00,175000,Available
 4675_12171_21:00,4675,Padre Padel Kelapa Gading,12171,Court 6 - Black.,2026-12-19,21:00 - 22:00,175000,Available
 4675_12171_22:00,4675,Padre Padel Kelapa Gading,12171,Court 6 - Black.,2026-12-19,22:00 - 23:00,150000,Available
-4675_12171_23:00,4675,Padre Padel Kelapa Gading,12171,Court 6 - Black.,2026-12-19,23:00 - 00:00,150000,Available
 4675_12172_18:00,4675,Padre Padel Kelapa Gading,12172,Court 7 - Black,2026-12-19,18:00 - 19:00,175000,Available
 4675_12172_19:00,4675,Padre Padel Kelapa Gading,12172,Court 7 - Black,2026-12-19,19:00 - 20:00,175000,Available
 4675_12172_20:00,4675,Padre Padel Kelapa Gading,12172,Court 7 - Black,2026-12-19,20:00 - 21:00,175000,Available
 4675_12172_21:00,4675,Padre Padel Kelapa Gading,12172,Court 7 - Black,2026-12-19,21:00 - 22:00,175000,Available
 4675_12172_22:00,4675,Padre Padel Kelapa Gading,12172,Court 7 - Black,2026-12-19,22:00 - 23:00,150000,Available
-4675_12172_23:00,4675,Padre Padel Kelapa Gading,12172,Court 7 - Black,2026-12-19,23:00 - 00:00,150000,Available
 4675_12173_18:00,4675,Padre Padel Kelapa Gading,12173,Court 8 - Black,2026-12-19,18:00 - 19:00,175000,Available
 4675_12173_19:00,4675,Padre Padel Kelapa Gading,12173,Court 8 - Black,2026-12-19,19:00 - 20:00,175000,Available
 4675_12173_20:00,4675,Padre Padel Kelapa Gading,12173,Court 8 - Black,2026-12-19,20:00 - 21:00,175000,Available
 4675_12173_21:00,4675,Padre Padel Kelapa Gading,12173,Court 8 - Black,2026-12-19,21:00 - 22:00,175000,Available
 4675_12173_22:00,4675,Padre Padel Kelapa Gading,12173,Court 8 - Black,2026-12-19,22:00 - 23:00,150000,Available
-4675_12173_23:00,4675,Padre Padel Kelapa Gading,12173,Court 8 - Black,2026-12-19,23:00 - 00:00,150000,Available
 1595_4242_18:00,1595,El Patio Padel - Pluit,4242,Court 1,2026-12-19,18:00 - 20:00,198000,Booked
 1595_4242_20:00,1595,El Patio Padel - Pluit,4242,Court 1,2026-12-19,20:00 - 22:00,198000,Available
 1595_4243_18:00,1595,El Patio Padel - Pluit,4243,Court 2,2026-12-19,18:00 - 20:00,198000,Booked
@@ -5524,3 +5462,65 @@ slot_key,venue_id,venue_name,field_id,field_name,date,time_slot,price,status
 5373_14921_19:00,5373,Ancol Wellness Club,14921,Court 3,2026-12-19,19:00 - 20:00,350000,Available
 5373_14921_20:00,5373,Ancol Wellness Club,14921,Court 3,2026-12-19,20:00 - 21:00,350000,Available
 5373_14921_21:00,5373,Ancol Wellness Club,14921,Court 3,2026-12-19,21:00 - 22:00,350000,Available
+1697_3473_23:00,1697,Urban Racquet Club,3473,Padel A,2026-12-19,23:00 - 00:00,99000,Available
+1697_3572_23:00,1697,Urban Racquet Club,3572,Padel B,2026-12-19,23:00 - 00:00,99000,Available
+1697_3573_23:00,1697,Urban Racquet Club,3573,Padel C,2026-12-19,23:00 - 00:00,99000,Available
+1697_3574_23:00,1697,Urban Racquet Club,3574,Padel D,2026-12-19,23:00 - 00:00,99000,Available
+1697_3575_23:00,1697,Urban Racquet Club,3575,Padel E,2026-12-19,23:00 - 00:00,99000,Available
+1697_3576_23:00,1697,Urban Racquet Club,3576,Padel F,2026-12-19,23:00 - 00:00,99000,Available
+1697_3577_23:00,1697,Urban Racquet Club,3577,Tennis 1,2026-12-19,23:00 - 00:00,200000,Available
+1697_3474_23:00,1697,Urban Racquet Club,3474,Tennis 2,2026-12-19,23:00 - 00:00,200000,Available
+1697_3578_23:00,1697,Urban Racquet Club,3578,Tennis 3,2026-12-19,23:00 - 00:00,200000,Available
+4179_10310_23:00,4179,The Raquette Temple Sunter,10310,Tennis Court,2026-12-19,23:00 - 00:00,400000,Available
+4179_10313_23:00,4179,The Raquette Temple Sunter,10313,Padel Court,2026-12-19,23:00 - 00:00,250000,Available
+4179_15524_23:00,4179,The Raquette Temple Sunter,15524,Tenis Meja 1,2026-12-19,23:00 - 00:00,100000,Available
+4179_15631_23:00,4179,The Raquette Temple Sunter,15631,Tenis Meja 2,2026-12-19,23:00 - 00:00,100000,Available
+1450_2867_23:00,1450,MXL Ground,2867,Tennis A,2026-12-19,23:00 - 00:00,150000,Booked
+1450_2870_23:00,1450,MXL Ground,2870,Tennis B,2026-12-19,23:00 - 00:00,150000,Booked
+1450_2869_23:00,1450,MXL Ground,2869,Padel 1,2026-12-19,23:00 - 00:00,88000,Available
+1450_2871_23:00,1450,MXL Ground,2871,Padel 2,2026-12-19,23:00 - 00:00,88000,Available
+1450_2872_23:00,1450,MXL Ground,2872,Padel 3 VIP,2026-12-19,23:00 - 00:00,99000,Booked
+1336_2483_23:00,1336,Olympus Prime Sports Center - Bandengan,2483,Tennis Indoor 1 - Tribune,2026-12-19,23:00 - 00:00,275000,Available
+1336_2495_23:00,1336,Olympus Prime Sports Center - Bandengan,2495,Tennis Indoor 2 - Tribune,2026-12-19,23:00 - 00:00,275000,Available
+1336_2496_23:00,1336,Olympus Prime Sports Center - Bandengan,2496,Tennis Outdoor 3,2026-12-19,23:00 - 00:00,195000,Available
+1336_2497_23:00,1336,Olympus Prime Sports Center - Bandengan,2497,Tennis Outdoor 4,2026-12-19,23:00 - 00:00,195000,Available
+1336_2498_23:00,1336,Olympus Prime Sports Center - Bandengan,2498,Tennis Outdoor 5,2026-12-19,23:00 - 00:00,195000,Available
+1336_2499_23:00,1336,Olympus Prime Sports Center - Bandengan,2499,Tennis Outdoor 6,2026-12-19,23:00 - 00:00,195000,Available
+1336_2500_23:00,1336,Olympus Prime Sports Center - Bandengan,2500,Padel Indoor White A,2026-12-19,23:00 - 00:00,180000,Available
+1336_2501_23:00,1336,Olympus Prime Sports Center - Bandengan,2501,Padel Indoor White B,2026-12-19,23:00 - 00:00,180000,Available
+1336_2502_23:00,1336,Olympus Prime Sports Center - Bandengan,2502,Padel Indoor Black C,2026-12-19,23:00 - 00:00,180000,Available
+1336_2503_23:00,1336,Olympus Prime Sports Center - Bandengan,2503,Padel Indoor Black D,2026-12-19,23:00 - 00:00,180000,Available
+1336_2504_23:00,1336,Olympus Prime Sports Center - Bandengan,2504,Pickleball Semi Indoor Court 1,2026-12-19,23:00 - 00:00,200000,Available
+1336_2505_23:00,1336,Olympus Prime Sports Center - Bandengan,2505,Pickleball Semi Indoor Court 2,2026-12-19,23:00 - 00:00,200000,Available
+2765_6232_23:00,2765,Fivestar Signature Club,6232,Court 1,2026-12-19,23:00 - 00:00,75000,Available
+2765_6289_23:00,2765,Fivestar Signature Club,6289,Court UniversalBPR,2026-12-19,23:00 - 00:00,75000,Available
+2765_6290_23:00,2765,Fivestar Signature Club,6290,Court 3,2026-12-19,23:00 - 00:00,75000,Available
+2765_6291_23:00,2765,Fivestar Signature Club,6291,Court Haier,2026-12-19,23:00 - 00:00,75000,Booked
+2765_11352_23:00,2765,Fivestar Signature Club,11352,Court VIP,2026-12-19,23:00 - 00:00,750000,Booked
+2765_12427_23:00,2765,Fivestar Signature Club,12427,Mahjong 1,2026-12-19,23:00 - 00:00,50000,Available
+2765_12428_23:00,2765,Fivestar Signature Club,12428,Mahjong 2,2026-12-19,23:00 - 00:00,50000,Available
+2765_12429_23:00,2765,Fivestar Signature Club,12429,Mahjong 3,2026-12-19,23:00 - 00:00,50000,Available
+2765_12430_23:00,2765,Fivestar Signature Club,12430,Mahjong 4,2026-12-19,23:00 - 00:00,50000,Available
+2765_12431_23:00,2765,Fivestar Signature Club,12431,Mahjong 5,2026-12-19,23:00 - 00:00,50000,Booked
+2124_4392_23:00,2124,MSC Padel Sunter,4392,Lapangan 1,2026-12-19,23:00 - 00:00,50000,Available
+2124_4435_23:00,2124,MSC Padel Sunter,4435,Lapangan 2,2026-12-19,23:00 - 00:00,50000,Available
+1579_3199_23:00,1579,Ultradome Padel Tennis Lounge,3199,T1,2026-12-19,23:00 - 00:00,125000,Booked
+1579_3328_23:00,1579,Ultradome Padel Tennis Lounge,3328,T2,2026-12-19,23:00 - 00:00,125000,Available
+1579_3329_23:00,1579,Ultradome Padel Tennis Lounge,3329,T3,2026-12-19,23:00 - 00:00,125000,Booked
+1579_3330_23:00,1579,Ultradome Padel Tennis Lounge,3330,T4,2026-12-19,23:00 - 00:00,125000,Booked
+1579_3246_23:00,1579,Ultradome Padel Tennis Lounge,3246,P1,2026-12-19,23:00 - 00:00,99000,Available
+1579_3331_23:00,1579,Ultradome Padel Tennis Lounge,3331,P2,2026-12-19,23:00 - 00:00,99000,Available
+1579_3332_23:00,1579,Ultradome Padel Tennis Lounge,3332,P3,2026-12-19,23:00 - 00:00,99000,Available
+1579_3333_23:00,1579,Ultradome Padel Tennis Lounge,3333,P4,2026-12-19,23:00 - 00:00,99000,Available
+1579_3334_23:00,1579,Ultradome Padel Tennis Lounge,3334,P5,2026-12-19,23:00 - 00:00,99000,Available
+1579_12192_23:00,1579,Ultradome Padel Tennis Lounge,12192,Mahjong Table 1 (automatic),2026-12-19,23:00 - 00:00,100000,Available
+1579_12193_23:00,1579,Ultradome Padel Tennis Lounge,12193,Mahjong Table 2 (automatic),2026-12-19,23:00 - 00:00,100000,Available
+1579_12191_23:00,1579,Ultradome Padel Tennis Lounge,12191,Mahjong Table (manual),2026-12-19,23:00 - 00:00,50000,Available
+4675_12166_23:00,4675,Padre Padel Kelapa Gading,12166,Court 1 - Green,2026-12-19,23:00 - 00:00,150000,Available
+4675_12167_23:00,4675,Padre Padel Kelapa Gading,12167,Court 2 - Terracotta.,2026-12-19,23:00 - 00:00,150000,Available
+4675_12168_23:00,4675,Padre Padel Kelapa Gading,12168,Court 3 - Blue.,2026-12-19,23:00 - 00:00,150000,Available
+4675_12169_23:00,4675,Padre Padel Kelapa Gading,12169,Court 4 - Pink,2026-12-19,23:00 - 00:00,150000,Available
+4675_12170_23:00,4675,Padre Padel Kelapa Gading,12170,Court 5 - Pink,2026-12-19,23:00 - 00:00,150000,Available
+4675_12171_23:00,4675,Padre Padel Kelapa Gading,12171,Court 6 - Black.,2026-12-19,23:00 - 00:00,150000,Available
+4675_12172_23:00,4675,Padre Padel Kelapa Gading,12172,Court 7 - Black,2026-12-19,23:00 - 00:00,150000,Available
+4675_12173_23:00,4675,Padre Padel Kelapa Gading,12173,Court 8 - Black,2026-12-19,23:00 - 00:00,150000,Available
